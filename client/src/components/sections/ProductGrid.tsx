@@ -11,7 +11,7 @@ const categories = [
     title: "Homeowners",
     description: "Protect your sanctuary with comprehensive coverage designed for modern living.",
     image: homeImg,
-    size: "large", // spans 2 cols
+    size: "regular",
   },
   {
     id: "auto",
@@ -68,7 +68,7 @@ export function ProductGrid() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.6 }}
-              className={`group cursor-pointer ${category.size === "large" ? "md:col-span-2 lg:col-span-2" : ""}`}
+              className="group cursor-pointer"
             >
               <div className="relative overflow-hidden rounded-3xl aspect-[4/3] mb-6 shadow-sm group-hover:shadow-xl transition-all duration-500">
                 <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors z-10" />

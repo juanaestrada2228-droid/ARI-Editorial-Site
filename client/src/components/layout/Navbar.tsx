@@ -4,6 +4,8 @@ import { Menu, Phone } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
 
+import logo from "@assets/logo_insurance_1767311791007.png";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -17,11 +19,11 @@ export function Navbar() {
 
   return (
     <nav className="fixed top-0 w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-white/20">
-      <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="container mx-auto px-6 h-24 flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <a className="text-2xl font-bold tracking-tight text-primary font-serif">
-            ARI<span className="text-accent">.</span>
+          <a className="flex items-center">
+            <img src={logo} alt="ARI Insurance Services LLC" className="h-16 w-auto object-contain" />
           </a>
         </Link>
 

@@ -1,4 +1,5 @@
 import { Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
+import logo from "@assets/logo_insurance_1767311791007.png";
 
 export function Footer() {
   return (
@@ -6,8 +7,8 @@ export function Footer() {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 border-b border-primary-foreground/10 pb-16">
           <div className="md:col-span-1">
-             <div className="text-3xl font-bold tracking-tight font-serif mb-6">
-                ARI<span className="text-accent">.</span>
+             <div className="mb-6">
+                <img src={logo} alt="ARI Insurance Services LLC" className="h-16 w-auto brightness-0 invert" />
               </div>
               <p className="text-primary-foreground/60 leading-relaxed text-sm">
                 Providing premium insurance solutions for families and businesses in Dallas, Texas. Trust, integrity, and personalized care.
