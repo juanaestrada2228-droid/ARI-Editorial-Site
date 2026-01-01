@@ -1,0 +1,33 @@
+Core Identity:
+Build a high-end, editorial-style website for ARI Insurance Services LLC, a Dallas-based agency. The site must feel like a premium digital magazine—trustworthy, calm, and authoritative.
+Design Philosophy: Apple Editorial Minimalism
+Typography: Use a bold, confident Sans-Serif (like Inter or San Francisco) for headers. Use generous line height for body text.
+Whitespace: Use massive padding between sections to create a "breathable" luxury feel.
+Palette: Deep Navy Blue (#1D428A), Clean White (#FFFFFF), and a subtle Slate Grey (#F8F9FA). Use ARI Red (#C82333) only for the most important "Call to Action" buttons.
+UI Elements: Use soft-rounded corners (24px+), extremely subtle "glassmorphism" (background blur), and soft shadows that appear only on hover.
+Website Structure & Editorial Sections:
+Editorial Hero Section:
+Large, center-aligned typography: "Protection Tailored to Your Life."
+A high-resolution, full-width lifestyle image underneath the text, showing a modern family in a Dallas home.
+A minimal ZIP code input bar with a "Get Started" button.
+Product Grid (The "Magazine" Layout):
+Inspired by the "Categories" reference: Create a 3-column grid with high-quality photography.
+Categories: Renters, Life, Auto, and Home Insurance.
+Each card should have a small title, a short editorial description, and a text-link "Learn More →".
+The "Social Proof" Gallery (Reference: Unified UI style):
+Create a "Trusted by Families" section using card-based testimonials.
+Each card: Subtle shadow, a star rating (4.9/5), a short quote, and the client’s name/location (e.g., "Sarah M., Dallas, TX").
+Use a "staggered" grid layout for visual interest.
+Victor Zavala-Inspired Contact Section:
+A clean, 2-column contact block.
+Left: A simple form (Name, Email, Comment).
+Right: Bold "CALL US NOW" and "DIRECTIONS" buttons.
+Include "Se Habla Español!" in a refined red font.
+Integrate an embedded Google Map showing the Dallas service area.
+Footer:
+Minimalist footer with social icons (LinkedIn, X, Instagram) and the Dallas business license number.
+Technical Directives:
+Use Tailwind CSS.
+Ensure Subtle Motion: Fade-in animations as the user scrolls.
+Mobile First: The editorial layout must stack elegantly on iPhones.
+SEO: Page titles must include "Insurance Services in Dallas, TX."
