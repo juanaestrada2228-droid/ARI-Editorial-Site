@@ -1,5 +1,5 @@
 import { Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
-import logo from "@assets/logo_insurance_1767311791007.png";
+import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
 export function Footer() {
   return (

@@ -4,7 +4,7 @@ import { Menu, Phone } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
 
-import logo from "@assets/logo_insurance_1767311791007.png";
+import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
