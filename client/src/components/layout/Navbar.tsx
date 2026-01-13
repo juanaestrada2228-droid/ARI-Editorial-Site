@@ -7,6 +7,8 @@ import { useLanguage } from "@/lib/LanguageContext";
 
 import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
+import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
@@ -24,7 +26,7 @@ export function Navbar() {
         {/* Logo */}
         <Link href="/">
           <a className="flex items-center">
-            <img src={logo} alt="ARI Insurance Services LLC" className="h-16 w-auto object-contain" />
+            <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-16 w-auto object-contain" />
           </a>
         </Link>
 
