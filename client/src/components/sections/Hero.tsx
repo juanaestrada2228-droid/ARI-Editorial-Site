@@ -44,15 +44,7 @@ export function Hero() {
             {t("hero_subtitle")}
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 max-w-lg bg-white/80 backdrop-blur-md p-2 rounded-full shadow-xl ring-1 ring-black/5">
-            <div className="flex items-center px-4 flex-1">
-              <MapPin className="w-5 h-5 text-primary/40 mr-3" />
-              <Input 
-                type="text" 
-                placeholder={t("hero_zip_placeholder")}
-                className="border-none shadow-none bg-transparent h-12 text-lg placeholder:text-primary/40 focus-visible:ring-0 px-0"
-              />
-            </div>
+          <div className="flex flex-col sm:flex-row gap-4 max-w-lg">
             <Button className="h-14 px-8 rounded-full bg-accent hover:bg-accent/90 text-white text-lg font-medium transition-all hover:scale-105 shrink-0">
               {t("hero_get_started")} <ArrowRight className="ml-2 w-5 h-5" />
             </Button>

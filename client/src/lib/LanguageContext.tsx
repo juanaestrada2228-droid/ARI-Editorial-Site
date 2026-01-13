@@ -11,10 +11,9 @@ interface LanguageContextType {
 const translations = {
   en: {
     nav_home: "Home",
-    nav_personal: "Personal",
-    nav_business: "Business",
-    nav_about: "About Us",
-    nav_resources: "Resources",
+    nav_personal: "Services",
+    nav_contact: "Contact",
+    nav_blog: "Blog",
     nav_quote: "Get a Quote",
     hero_badge: "Dallas, TX Insurance Services",
     hero_title_1: "More than a policy.",
@@ -62,10 +61,9 @@ const translations = {
   },
   es: {
     nav_home: "Inicio",
-    nav_personal: "Personal",
-    nav_business: "Negocios",
-    nav_about: "Sobre Nosotros",
-    nav_resources: "Recursos",
+    nav_personal: "Servicios",
+    nav_contact: "Contacto",
+    nav_blog: "Blog",
     nav_quote: "Obtener Cotización",
     hero_badge: "Servicios de Seguros en Dallas, TX",
     hero_title_1: "Tu familia merece",
