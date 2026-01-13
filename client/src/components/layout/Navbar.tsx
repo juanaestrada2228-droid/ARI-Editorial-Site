@@ -1,20 +1,22 @@
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Phone } from "lucide-react";
+import { Menu, Phone, Globe } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
+import { useLanguage } from "@/lib/LanguageContext";
 
 import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const { language, setLanguage, t } = useLanguage();
 
   const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "Personal", href: "#personal" },
-    { name: "Business", href: "#business" },
-    { name: "About Us", href: "#about" },
-    { name: "Resources", href: "#resources" },
+    { name: t("nav_home"), href: "/" },
+    { name: t("nav_personal"), href: "#personal" },
+    { name: t("nav_business"), href: "#business" },
+    { name: t("nav_about"), href: "#about" },
+    { name: t("nav_resources"), href: "#resources" },
   ];
 
   return (
@@ -28,7 +30,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
@@ -40,42 +42,63 @@ export function Navbar() {
           ))}
         </div>
 
-        {/* CTA */}
-        <div className="hidden md:flex items-center gap-4">
+        {/* CTA & Language */}
+        <div className="hidden md:flex items-center gap-6">
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setLanguage(language === "en" ? "es" : "en")}
+            className="flex items-center gap-2 text-primary/70 hover:text-primary transition-colors"
+          >
+            <Globe className="w-4 h-4" />
+            <span className="font-semibold uppercase text-xs">{language === "en" ? "Español" : "English"}</span>
+          </Button>
+
           <a href="tel:+12133866560" className="flex items-center gap-2 text-primary font-medium text-sm hover:opacity-80">
             <Phone className="w-4 h-4" />
             (213) 386-6560
           </a>
           <Button className="bg-accent hover:bg-accent/90 text-white rounded-full px-6 font-semibold shadow-lg shadow-accent/20 transition-all hover:scale-105">
-            Get a Quote
+            {t("nav_quote")}
           </Button>
         </div>
 
         {/* Mobile Nav */}
-        <Sheet open={isOpen} onOpenChange={setIsOpen}>
-          <SheetTrigger asChild className="md:hidden">
-            <Button variant="ghost" size="icon">
-              <Menu className="w-6 h-6 text-primary" />
-            </Button>
-          </SheetTrigger>
-          <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-            <div className="flex flex-col gap-8 mt-10">
-              {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  className="text-lg font-medium text-primary hover:text-accent transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {link.name}
-                </a>
-              ))}
-              <Button className="bg-accent hover:bg-accent/90 text-white rounded-full w-full">
-                Get a Quote
+        <div className="flex items-center gap-4 lg:hidden">
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setLanguage(language === "en" ? "es" : "en")}
+            className="flex items-center gap-2"
+          >
+            <Globe className="w-4 h-4" />
+            <span className="text-xs uppercase font-bold">{language === "en" ? "ES" : "EN"}</span>
+          </Button>
+          <Sheet open={isOpen} onOpenChange={setIsOpen}>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon">
+                <Menu className="w-6 h-6 text-primary" />
               </Button>
-            </div>
-          </SheetContent>
-        </Sheet>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+              <div className="flex flex-col gap-8 mt-10">
+                {navLinks.map((link) => (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    className="text-lg font-medium text-primary hover:text-accent transition-colors"
+                    onClick={() => setIsOpen(false)}
+                  >
+                    {link.name}
+                  </a>
+                ))}
+                <Button className="bg-accent hover:bg-accent/90 text-white rounded-full w-full">
+                  {t("nav_quote")}
+                </Button>
+              </div>
+            </SheetContent>
+          </Sheet>
+        </div>
       </div>
     </nav>
   );
