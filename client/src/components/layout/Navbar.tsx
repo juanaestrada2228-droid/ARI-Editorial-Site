@@ -15,9 +15,10 @@ export function Navbar() {
 
   const navLinks = [
     { name: t("nav_home"), href: "/" },
-    { name: t("nav_personal"), href: "#services" },
-    { name: t("nav_contact"), href: "#contact" },
-    { name: t("nav_blog"), href: "#blog" },
+    { name: t("nav_about"), href: "/about" },
+    { name: t("nav_personal"), href: "/#services" },
+    { name: t("nav_contact"), href: "/#contact" },
+    { name: t("nav_blog"), href: "/#blog" },
   ];
 
   return (
