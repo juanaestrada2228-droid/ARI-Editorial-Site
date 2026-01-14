@@ -1,0 +1,43 @@
+Create a bilingual "About Us" page for ARI Insurance Services LLC using Tailwind CSS. Use an "Apple Editorial" layout with massive whitespace and high-end typography (Inter or San Francisco). Use the following text provided in the sections below, alternating between English and Spanish containers.
+
+Section 1: The Founder (Hero Story)
+
+Layout: 2 columns. Left: Professional headshot of Jorge Urrutia. Right: Editorial text.
+
+English Text: "ARI Insurance Services is an independent insurance agency owned and operated by Jorge Urrutia, a trusted insurance professional with over 25 years of experience in the insurance industry."
+
+Spanish Text: "ARI Insurance Services es una agencia de seguros independiente, propiedad y operada por Jorge Urrutia, un asesor de seguros con más de 25 años de experiencia ayudando a familias como la tuya."
+
+Section 2: Our Method (Didactic Grid)
+
+Layout: Center-aligned title with a 3-step process icon grid.
+
+Title: "Our Simple Approach / Nuestro Método"
+
+Steps (Bilingual): > 1. Listen First / Escuchar primero. 2. Explain Clearly / Explicar las cosas claras. 3. Recommend / Recomendar.
+
+Context: "Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home insurance solutions."
+
+Section 3: The Independent Advantage (The "Why Us" Section)
+
+Layout: Subtle "glassmorphism" card with a red ARI accent.
+
+Content: Highlight that we work with multiple carriers to find the best balance of coverage and value without being tied to just one company.
+
+Spanish Content: "Como agencia independiente, trabajamos con varias compañías de seguros reconocidas, lo que nos permite comparar opciones y encontrar la mejor combinación entre protección y precio."
+
+Section 4: Personal Touch (Final Callout)
+
+Design: Large typography over a soft slate background.
+
+Text: "At ARI Insurance Services, you’re not just another policy number—you’re working directly with someone who takes your protection seriously."
+
+CTA Button: "Talk to an Agent Today / Habla con un agente hoy."
+
+Technical Requirements:
+
+Use max-w-7xl for containers.
+
+Rounded corners rounded-3xl for all images and cards.
+
+Add a language toggle at the top or place English and Spanish side-by-side in distinct, elegant columns.
