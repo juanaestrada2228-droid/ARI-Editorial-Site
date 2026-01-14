@@ -22,84 +22,85 @@ export function Navbar() {
   ];
 
   return (
-    <nav className="fixed top-0 w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-white/20">
-      <div className="container mx-auto px-6 h-24 flex items-center justify-between">
-        {/* Logo */}
-        <Link href="/">
-          <a className="flex items-center">
-            <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-16 w-auto object-contain" />
-          </a>
-        </Link>
+    <nav className="fixed top-0 w-full z-50">
+      {/* Top Bar */}
+      <div className="bg-[#930018] text-white py-1.5 px-6">
+        <div className="container mx-auto flex justify-between items-center">
+          <div className="flex gap-4">
+            {/* Social Icons removed as requested */}
+          </div>
+          <div className="text-sm font-medium">
+            {t("contact_call_us")}: (213) 386-6560
+          </div>
+        </div>
+      </div>
 
-        {/* Desktop Nav */}
-        <div className="hidden lg:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className="text-sm font-medium text-primary/80 hover:text-primary transition-colors"
-            >
-              {link.name}
+      {/* Main Navbar */}
+      <div className="bg-[#F2F2F2] border-b border-gray-200 transition-all duration-300">
+        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+          {/* Logo */}
+          <Link href="/">
+            <a className="flex items-center">
+              <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-14 w-auto object-contain" />
             </a>
-          ))}
-        </div>
+          </Link>
 
-        {/* CTA & Language */}
-        <div className="hidden md:flex items-center gap-6">
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => setLanguage(language === "en" ? "es" : "en")}
-            className="flex items-center gap-2 text-primary/70 hover:text-primary transition-colors"
-          >
-            <Globe className="w-4 h-4" />
-            <span className="font-semibold uppercase text-xs">{language === "en" ? "Español" : "English"}</span>
-          </Button>
+          {/* Desktop Nav */}
+          <div className="hidden lg:flex items-center gap-10">
+            {navLinks.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                className="text-[13px] font-bold text-[#444444] hover:text-[#930018] uppercase tracking-wider transition-colors"
+              >
+                {link.name}
+              </a>
+            ))}
+            
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setLanguage(language === "en" ? "es" : "en")}
+              className="flex items-center gap-2 text-[#444444] hover:text-[#930018] transition-colors p-0 h-auto"
+            >
+              <Globe className="w-4 h-4" />
+              <span className="font-bold uppercase text-[13px]">{language === "en" ? "ES" : "EN"}</span>
+            </Button>
+          </div>
 
-          <a href="tel:+12133866560" className="flex items-center gap-2 text-primary font-medium text-sm hover:opacity-80">
-            <Phone className="w-4 h-4" />
-            (213) 386-6560
-          </a>
-          <Button className="bg-accent hover:bg-accent/90 text-white rounded-full px-6 font-semibold shadow-lg shadow-accent/20 transition-all hover:scale-105">
-            {t("nav_quote")}
-          </Button>
-        </div>
-
-        {/* Mobile Nav */}
-        <div className="flex items-center gap-4 lg:hidden">
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={() => setLanguage(language === "en" ? "es" : "en")}
-            className="flex items-center gap-2"
-          >
-            <Globe className="w-4 h-4" />
-            <span className="text-xs uppercase font-bold">{language === "en" ? "ES" : "EN"}</span>
-          </Button>
-          <Sheet open={isOpen} onOpenChange={setIsOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="w-6 h-6 text-primary" />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-              <div className="flex flex-col gap-8 mt-10">
-                {navLinks.map((link) => (
-                  <a
-                    key={link.name}
-                    href={link.href}
-                    className="text-lg font-medium text-primary hover:text-accent transition-colors"
-                    onClick={() => setIsOpen(false)}
-                  >
-                    {link.name}
-                  </a>
-                ))}
-                <Button className="bg-accent hover:bg-accent/90 text-white rounded-full w-full">
-                  {t("nav_quote")}
+          {/* Mobile Menu Trigger */}
+          <div className="lg:hidden flex items-center gap-4">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setLanguage(language === "en" ? "es" : "en")}
+              className="flex items-center gap-2 text-[#444444]"
+            >
+              <Globe className="w-4 h-4" />
+              <span className="text-xs uppercase font-bold">{language === "en" ? "ES" : "EN"}</span>
+            </Button>
+            <Sheet open={isOpen} onOpenChange={setIsOpen}>
+              <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                  <Menu className="w-6 h-6 text-[#444444]" />
                 </Button>
-              </div>
-            </SheetContent>
-          </Sheet>
+              </SheetTrigger>
+              <SheetContent side="right">
+                <div className="flex flex-col gap-6 mt-10">
+                  {navLinks.map((link) => (
+                    <a
+                      key={link.name}
+                      href={link.href}
+                      className="text-lg font-bold text-[#444444] uppercase tracking-wider"
+                      onClick={() => setIsOpen(false)}
+                    >
+                      {link.name}
+                    </a>
+                  ))}
+                </div>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </div>
     </nav>
