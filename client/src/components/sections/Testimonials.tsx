@@ -1,134 +1,179 @@
 import { motion } from "framer-motion";
-import { Star } from "lucide-react";
-import coupleImg from "@assets/generated_images/happy_couple_dallas_insurance.png";
+import { Star, ChevronLeft, ChevronRight } from "lucide-react";
+import { useState } from "react";
+import { useLanguage } from "@/lib/LanguageContext";
+import { Button } from "@/components/ui/button";
 
 const testimonials = [
   {
     id: 1,
-    rating: 4.9,
-    text: "The level of attention and care is unmatched. They truly understand the importance of delivering exceptional customer service.",
-    author: "Ricardo Shepard",
+    rating: 5,
+    textEn: "Jorge took the time to explain everything without jargon. For the first time, I understand exactly what I'm paying for. It's a total relief.",
+    textEs: "Jorge se tomó el tiempo de explicarme todo sin tecnicismos. Por primera vez, entiendo exactamente qué estoy pagando. Es un alivio total.",
+    author: "Elena G.",
     location: "Dallas, TX",
+    initials: "EG",
   },
   {
     id: 2,
-    rating: 5.0,
-    text: "Highly recommend ARI to anyone in need of a reliable partner. They made the process easy and stress-free.",
-    author: "Sarah B.",
+    rating: 5,
+    textEn: "Since they're independent, they compared options and got me better coverage for less money. Pure honesty.",
+    textEs: "Como son independientes, compararon opciones y me consiguieron mejor cobertura por menos precio. Honestidad pura.",
+    author: "Marcus T.",
     location: "Plano, TX",
-  }
+    initials: "MT",
+  },
+  {
+    id: 3,
+    rating: 5,
+    textEn: "At ARI you're not a number. You deal directly with an expert who takes your peace of mind seriously.",
+    textEs: "En ARI no eres un número. Tratas directamente con un experto que se toma en serio tu tranquilidad.",
+    author: "Ricardo M.",
+    location: "Fort Worth, TX",
+    initials: "RM",
+  },
 ];
 
-const mainTestimonial = {
-  id: 3,
-  rating: 4.9,
-  text: "I couldn't be happier with the service I received. Professional, responsive, and went above and beyond.",
-  author: "Michael T.",
-  location: "Frisco, TX",
-};
-
 export function Testimonials() {
+  const { language } = useLanguage();
+  const isEn = language === "en";
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  const handlePrev = () => {
+    setCurrentIndex((prev) => (prev === 0 ? testimonials.length - 1 : prev - 1));
+  };
+
+  const handleNext = () => {
+    setCurrentIndex((prev) => (prev === testimonials.length - 1 ? 0 : prev + 1));
+  };
+
   return (
-    <section className="py-32 bg-secondary/30 relative overflow-hidden">
-      {/* Abstract background element */}
-      <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-      
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-          
-          <div className="space-y-12">
-            <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
+    <section className="py-24 lg:py-32 bg-[#F9FAFB] relative overflow-hidden">
+      <div className="container mx-auto px-6 max-w-7xl">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mb-16"
+        >
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1D428A] mb-4">
+            {isEn ? "What Our Clients Say" : "Lo Que Dicen Nuestros Clientes"}
+          </h2>
+          <p className="text-lg text-gray-500 max-w-xl">
+            {isEn 
+              ? "Trusted by families and businesses across Dallas-Fort Worth." 
+              : "Confianza de familias y negocios en todo Dallas-Fort Worth."}
+          </p>
+        </motion.div>
+
+        {/* Navigation Arrows */}
+        <div className="flex justify-end gap-3 mb-8">
+          <Button
+            variant="outline"
+            size="icon"
+            onClick={handlePrev}
+            className="w-12 h-12 rounded-full border-gray-200 hover:bg-[#1D428A] hover:text-white hover:border-[#1D428A] transition-all"
+          >
+            <ChevronLeft className="w-5 h-5" />
+          </Button>
+          <Button
+            variant="outline"
+            size="icon"
+            onClick={handleNext}
+            className="w-12 h-12 rounded-full border-gray-200 hover:bg-[#1D428A] hover:text-white hover:border-[#1D428A] transition-all"
+          >
+            <ChevronRight className="w-5 h-5" />
+          </Button>
+        </div>
+
+        {/* Testimonial Cards - Desktop Grid */}
+        <div className="hidden md:grid md:grid-cols-3 gap-8">
+          {testimonials.map((item, index) => (
+            <motion.div
+              key={item.id}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: index * 0.1 }}
+              className="bg-white p-8 rounded-[24px] shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col"
             >
-              <span className="text-accent font-semibold tracking-wider text-sm uppercase mb-4 block">
-                Social Proof
-              </span>
-              <h2 className="text-4xl md:text-5xl font-bold text-primary mb-8 leading-tight">
-                We love hearing <br />from our families.
-              </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed max-w-md mb-10">
-                See what our customers are saying about their interactions with us. Our dedication to showing you only genuine, truthful, and comprehensive evaluations.
+              {/* Stars */}
+              <div className="flex items-center gap-1 mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <Star 
+                    key={i} 
+                    className={`w-5 h-5 ${i < item.rating ? "text-[#C82333] fill-[#C82333]" : "text-gray-300"}`} 
+                  />
+                ))}
+              </div>
+
+              {/* Quote */}
+              <p className="text-gray-700 text-base leading-relaxed mb-8 flex-grow">
+                "{isEn ? item.textEn : item.textEs}"
               </p>
 
-              {/* Specific testimonial moved underneath the text */}
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.2 }}
-                className="bg-white p-8 rounded-[2rem] shadow-xl border border-primary/5 max-w-md relative"
-              >
-                <div className="flex items-center gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className={`w-4 h-4 ${i < Math.floor(mainTestimonial.rating) ? "text-accent fill-accent" : "text-gray-300"}`} />
-                  ))}
-                  <span className="ml-2 font-bold text-primary text-sm">{mainTestimonial.rating} out of 5 stars</span>
+              {/* Author */}
+              <div className="flex items-center gap-4 pt-6 border-t border-gray-100">
+                <div className="w-12 h-12 rounded-full bg-[#1D428A] flex items-center justify-center text-white font-bold text-sm">
+                  {item.initials}
                 </div>
-                
-                <p className="text-lg font-medium text-primary mb-6 leading-snug">
-                  "{mainTestimonial.text}"
-                </p>
-                
-                <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-primary font-bold">
-                    {mainTestimonial.author.charAt(0)}
-                  </div>
-                  <div>
-                    <div className="font-bold text-primary text-sm">{mainTestimonial.author}</div>
-                    <div className="text-xs text-muted-foreground">{mainTestimonial.location}</div>
-                  </div>
+                <div>
+                  <div className="font-bold text-[#1D428A]">{item.author}</div>
+                  <div className="text-sm text-gray-500">{item.location}</div>
                 </div>
-              </motion.div>
+              </div>
             </motion.div>
+          ))}
+        </div>
 
-            {/* Happy Couple Image */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              className="relative rounded-[2.5rem] overflow-hidden shadow-2xl aspect-video max-w-md"
-            >
-              <img src={coupleImg} alt="Happy Couple" className="w-full h-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
-            </motion.div>
-          </div>
+        {/* Mobile Carousel */}
+        <div className="md:hidden">
+          <motion.div
+            key={currentIndex}
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -20 }}
+            className="bg-white p-8 rounded-[24px] shadow-sm border border-gray-100"
+          >
+            {/* Stars */}
+            <div className="flex items-center gap-1 mb-6">
+              {[...Array(5)].map((_, i) => (
+                <Star 
+                  key={i} 
+                  className={`w-5 h-5 ${i < testimonials[currentIndex].rating ? "text-[#C82333] fill-[#C82333]" : "text-gray-300"}`} 
+                />
+              ))}
+            </div>
 
-          <div className="flex flex-col gap-8">
-            {testimonials.map((item, index) => (
-              <motion.div
-                key={item.id}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.15 }}
-                className={`bg-white p-8 md:p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 border border-primary/5 ${index % 2 !== 0 ? "lg:translate-x-8" : ""}`}
-              >
-                <div className="flex items-center gap-1 mb-6">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className={`w-4 h-4 ${i < Math.floor(item.rating) ? "text-accent fill-accent" : "text-gray-300"}`} />
-                  ))}
-                  <span className="ml-2 font-bold text-primary">{item.rating} out of 5 stars</span>
-                </div>
-                
-                <p className="text-xl md:text-2xl font-medium text-primary mb-8 leading-snug">
-                  "{item.text}"
-                </p>
-                
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-primary font-bold text-lg">
-                    {item.author.charAt(0)}
-                  </div>
-                  <div>
-                    <div className="font-bold text-primary">{item.author}</div>
-                    <div className="text-sm text-muted-foreground">{item.location}</div>
-                  </div>
-                </div>
-              </motion.div>
+            {/* Quote */}
+            <p className="text-gray-700 text-base leading-relaxed mb-8">
+              "{isEn ? testimonials[currentIndex].textEn : testimonials[currentIndex].textEs}"
+            </p>
+
+            {/* Author */}
+            <div className="flex items-center gap-4 pt-6 border-t border-gray-100">
+              <div className="w-12 h-12 rounded-full bg-[#1D428A] flex items-center justify-center text-white font-bold text-sm">
+                {testimonials[currentIndex].initials}
+              </div>
+              <div>
+                <div className="font-bold text-[#1D428A]">{testimonials[currentIndex].author}</div>
+                <div className="text-sm text-gray-500">{testimonials[currentIndex].location}</div>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Dots Indicator */}
+          <div className="flex justify-center gap-2 mt-6">
+            {testimonials.map((_, index) => (
+              <button
+                key={index}
+                onClick={() => setCurrentIndex(index)}
+                className={`w-2.5 h-2.5 rounded-full transition-all ${
+                  index === currentIndex ? "bg-[#1D428A] w-6" : "bg-gray-300"
+                }`}
+              />
             ))}
           </div>
-
         </div>
       </div>
     </section>
