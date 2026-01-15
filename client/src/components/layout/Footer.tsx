@@ -1,6 +1,8 @@
 import { Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
 import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
+import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
+
 export function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground py-20">
@@ -8,7 +10,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 border-b border-primary-foreground/10 pb-16">
           <div className="md:col-span-1">
              <div className="mb-6">
-                <img src={logo} alt="ARI Insurance Services LLC" className="h-16 w-auto brightness-0 invert" />
+                <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-16 w-auto brightness-0 invert" />
               </div>
               <p className="text-primary-foreground/60 leading-relaxed text-sm">
                 Providing premium insurance solutions for families and businesses in Dallas, Texas. Trust, integrity, and personalized care.
