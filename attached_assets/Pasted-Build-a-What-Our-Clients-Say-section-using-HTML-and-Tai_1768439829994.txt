@@ -1,0 +1,19 @@
+Build a "What Our Clients Say" section using HTML and Tailwind CSS with the following specifications:
+1. Layout & Header:
+•	Center the main title: "What Our Clients Say" in bold Navy Blue (#1D428A).
+•	Center the subtitle: "Trusted by families and businesses across Dallas-Fort Worth." in a lighter slate color.
+•	Spacing: Use minimal vertical padding between the title and the subtitle, and reduce the gap between the subtitle and the testimonial cards to create a compact, sleek look.
+2. Card Design:
+•	Create a row of 3 cards that stack vertically on mobile.
+•	Cards: Pure white background, color of cards. Baby blue, withsoft rounded corners (rounded-3xl), and a very subtle shadow-sm.
+•	Quotes: Include a small red quote icon (#C82333) at the top-left and bottom-right of each card.
+•	Stars: Include a 5-star rating in ARI Red (#C82333) above the text.
+3. Content:
+•	Card 1: Title: "Maurice R., Dallas, TX". Text: "I’ve been with Jorge and ARI Insurance since 2005. He has always been a great agent to me and my family. When I had an accident, Jorge took care of everything immediately. I’ve been a faithful customer because they always provide a great service to the community."
+•	Card 2: Title: "Claudia H., Plano, TX". Text: "I came across this agency by recommendation of a friend. At first, I was hesitant after shopping around with other insurances that just wanted my money. Jorge took the time to shop around for the perfect insurance that worked for my budget. He ended up saving me money and I am very happy with the service."
+•	Card 3: Title: Javier G., Fort Worth, TX". Text: "Great company. Great service. I’ve been a customer for 8 years and they always find the best, most price-friendly policies. I highly recommend ARI Insurance Services because Jorge is amazing, very responsive, and remembers his clients by name."
+4. Footer of Cards:
+•	At the bottom of each card, place a circular blue badge with the client's initials (e.g., "MR", "CH", "JG") in white text next to their name and location.
+________________________________________
+Key Design Logic for Replit
+to use mb-2 (margin bottom 2) on the title and mt-4 (margin top 4) on the container for the testimonials. This will pull the components closer together, emulating the tight, modern editorial style seen in your reference images.
