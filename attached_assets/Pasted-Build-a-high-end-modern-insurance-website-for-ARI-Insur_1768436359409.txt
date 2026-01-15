@@ -1,0 +1,26 @@
+Build a high-end, modern insurance website for ARI Insurance Services LLC using Tailwind CSS. Shift the design from traditional editorial to a "SaaS/Modern Fintech" interface with the following specifications:
+1. Visual Identity & Palette:
+•	Colors: Primary Deep Navy Blue (#1D428A), Clean White (#FFFFFF), and ARI Red (#C82333) for high-impact CTAs.
+•	Interface: Use a "bento-box" grid layout for sections. Incorporate subtle mesh gradients in the background (Navy to soft Slate).
+•	Styling: Soft-rounded containers (32px), "Glassmorphism" effect for header and cards, and sleek micro-interactions on hover.
+2. High-Conversion Hero Section:
+•	Layout: Split layout. Left: Bold, stacked typography. Right: A multi-image collage or a high-quality "floating" card layout showing a family and a "Trust Badge" (e.g., "24/7 Expert Support").
+•	Headline: "More than a policy. Peace of mind."
+•	Subtext: "ARI Insurance is dedicated to helping families protect what matters most—making insurance personal, clear, and stress-free."
+•	CTAs: A primary Red button "Talk to an Agent Today" and a secondary ghost button "View Plans".
+3. Modern "Why Choose Us" Bento Grid:
+•	Create a 4-card grid with varied sizes. Include the following points with sleek line icons:
+o	25+ Years Experience: "Trusted local expertise since day one."
+o	Independent Choice: "Multiple top-rated carriers, one clear choice."
+o	Personal Connection: "You’re not just a policy number; you work directly with Jorge Urrutia."
+o	Clear Language: "Complex protection explained in simple terms."
+4. Product "Feature Cards" Section:
+•	Create 4 large, vertical cards for Life, Auto, Home, Renters
+•	Use a "Frosted Glass" footer on each card for the product name and a "Get a Quote →" link.
+5. Modern Social Proof (Carousel Style):
+•	A horizontal scroll section for testimonials. Each card should feature a 5-star rating, a genuine quote, and a small avatar of the client.
+•	Use the authentic text: "Jorge se tomó el tiempo de explicarme todo sin tecnicismos... Es un alivio total."
+6. Technical Specs:
+•	Responsive navigation with a glass-blur effect.
+•	Subtle scroll animations using Intersection Observer.
+•	Mobile-optimized: stack the bento grid into a single column on iPhones.

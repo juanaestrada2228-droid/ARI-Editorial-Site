@@ -5,7 +5,6 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { useLanguage } from "@/lib/LanguageContext";
 
-import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
 import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
 
@@ -24,47 +23,57 @@ export function Navbar() {
   return (
     <nav className="fixed top-0 w-full z-50">
       {/* Top Bar */}
-      <div className="bg-[#930018] text-white py-1.5 px-6">
+      <div className="bg-[#1D428A] text-white py-2 px-6">
         <div className="container mx-auto flex justify-between items-center">
-          <div className="flex gap-4">
-            {/* Social Icons removed as requested */}
+          <div className="text-sm">
+            {language === "en" ? "Serving families across Dallas-Fort Worth" : "Sirviendo a familias en Dallas-Fort Worth"}
           </div>
-          <div className="text-sm font-medium">
-            {t("contact_call_us")}: (213) 386-6560
+          <div data-testid="text-phone" className="text-sm font-medium flex items-center gap-2">
+            <Phone className="w-4 h-4" />
+            (213) 386-6560
           </div>
         </div>
       </div>
 
-      {/* Main Navbar */}
-      <div className="bg-[#F2F2F2] border-b border-gray-200 transition-all duration-300">
+      {/* Main Navbar with Glassmorphism */}
+      <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
           <Link href="/">
             <a className="flex items-center">
-              <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-14 w-auto object-contain" />
+              <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-12 w-auto object-contain" />
             </a>
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden lg:flex items-center gap-10">
-            {navLinks.map((link) => (
+          <div className="hidden lg:flex items-center gap-8">
+            {navLinks.map((link, index) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="text-[13px] font-bold text-[#444444] hover:text-[#930018] uppercase tracking-wider transition-colors"
+                data-testid={`link-nav-${index}`}
+                className="text-sm font-semibold text-[#1D428A] hover:text-[#C82333] uppercase tracking-wide transition-colors"
               >
                 {link.name}
               </a>
             ))}
-            
+          </div>
+
+          {/* Right Actions */}
+          <div className="hidden lg:flex items-center gap-4">
             <Button
               variant="ghost"
               size="sm"
+              data-testid="button-language-toggle"
               onClick={() => setLanguage(language === "en" ? "es" : "en")}
-              className="flex items-center gap-2 text-[#444444] hover:text-[#930018] transition-colors p-0 h-auto"
+              className="flex items-center gap-2 text-[#1D428A] hover:text-[#C82333] transition-colors"
             >
               <Globe className="w-4 h-4" />
-              <span className="font-bold uppercase text-[13px]">{language === "en" ? "ES" : "EN"}</span>
+              <span className="font-bold text-xs">{language === "en" ? "ES" : "EN"}</span>
+            </Button>
+            
+            <Button data-testid="button-get-quote" className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full px-6 font-semibold shadow-lg shadow-[#C82333]/20 transition-all hover:scale-105">
+              {t("nav_quote")}
             </Button>
           </div>
 
@@ -74,7 +83,7 @@ export function Navbar() {
               variant="ghost"
               size="sm"
               onClick={() => setLanguage(language === "en" ? "es" : "en")}
-              className="flex items-center gap-2 text-[#444444]"
+              className="flex items-center gap-2 text-[#1D428A]"
             >
               <Globe className="w-4 h-4" />
               <span className="text-xs uppercase font-bold">{language === "en" ? "ES" : "EN"}</span>
@@ -82,7 +91,7 @@ export function Navbar() {
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="w-6 h-6 text-[#444444]" />
+                  <Menu className="w-6 h-6 text-[#1D428A]" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right">
@@ -91,12 +100,15 @@ export function Navbar() {
                     <a
                       key={link.name}
                       href={link.href}
-                      className="text-lg font-bold text-[#444444] uppercase tracking-wider"
+                      className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
                       onClick={() => setIsOpen(false)}
                     >
                       {link.name}
                     </a>
                   ))}
+                  <Button className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full w-full">
+                    {t("nav_quote")}
+                  </Button>
                 </div>
               </SheetContent>
             </Sheet>
