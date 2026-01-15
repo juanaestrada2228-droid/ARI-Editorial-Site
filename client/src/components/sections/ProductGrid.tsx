@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/lib/LanguageContext";
 import rentersImg from "@assets/generated_images/modern_apartment_interior.png";
 import lifeImg from "@assets/generated_images/family_outdoors.png";
-import autoImg from "@assets/generated_images/luxury_car_on_road.png";
+import autoImg from "@assets/pexels-borta-2790256-30832649_1768445632244.jpg";
 import homeImg from "@assets/generated_images/modern_suburban_house.png";
 
 const categories = [
