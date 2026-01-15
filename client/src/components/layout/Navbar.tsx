@@ -39,10 +39,8 @@ export function Navbar() {
       <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/">
-            <a className="flex items-center">
-              <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-12 w-auto object-contain" />
-            </a>
+          <Link href="/" className="flex items-center">
+            <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-12 w-auto object-contain" />
           </Link>
 
           {/* Desktop Nav */}
