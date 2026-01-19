@@ -23,7 +23,7 @@ export function Navbar() {
   return (
     <nav className="fixed top-0 w-full z-50">
       {/* Top Bar */}
-      <div className="bg-[#1D428A] text-white py-2 px-6">
+      <div className="text-white py-2 px-6 bg-[#c82333]">
         <div className="container mx-auto flex justify-between items-center">
           <div className="text-sm">
             {language === "en" ? "Serving families across Dallas-Fort Worth" : "Sirviendo a familias en Dallas-Fort Worth"}
@@ -34,7 +34,6 @@ export function Navbar() {
           </div>
         </div>
       </div>
-
       {/* Main Navbar with Glassmorphism */}
       <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">

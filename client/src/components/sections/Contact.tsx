@@ -2,120 +2,194 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail } from "lucide-react";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { useLanguage } from "@/lib/LanguageContext";
 
 export function Contact() {
+  const { language } = useLanguage();
+  const isEn = language === "en";
+
   return (
-    <section className="py-32 bg-white">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-primary mb-2">Contact Us Today</h2>
-          <p className="text-accent font-medium text-xl">Se Habla Español!</p>
+    <section id="contact" className="relative">
+      {/* Navy Blue Header with City Skyline */}
+      <div className="bg-[#1D428A] py-16 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center opacity-20" />
+        <div className="container mx-auto px-6 relative z-10 text-center">
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            data-testid="text-contact-title"
+            className="text-4xl md:text-5xl font-bold text-white mb-3"
+          >
+            {isEn ? "Contact Us Today" : "Contáctenos Hoy"}
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            data-testid="text-contact-spanish"
+            className="text-xl font-semibold text-[#C82333]"
+          >
+            {isEn ? "Se Habla Español!" : "¡Se Habla Español!"}
+          </motion.p>
         </div>
+      </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
-          {/* Left Column: Form */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
-            <p className="text-muted-foreground italic mb-8 text-sm">* Indicates required field</p>
-            <form className="space-y-6">
-              <div className="grid grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-primary">Name *</label>
-                  <Input placeholder="First" className="bg-secondary/50 border-transparent focus:bg-white transition-colors h-12" />
+      {/* Cards Section */}
+      <div className="bg-[#E8EDF3] py-12">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            {/* Column 1: Get in Touch Form */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 lg:row-span-2"
+            >
+              <h3 data-testid="text-form-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide mb-6">
+                {isEn ? "Get in Touch" : "Contáctenos"}
+              </h3>
+              
+              <form className="space-y-4">
+                <div className="grid grid-cols-2 gap-4">
+                  <Input 
+                    data-testid="input-first-name"
+                    placeholder={isEn ? "First Name" : "Nombre"}
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-lg"
+                  />
+                  <Input 
+                    data-testid="input-last-name"
+                    placeholder={isEn ? "Last Name" : "Apellido"}
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-lg"
+                  />
                 </div>
-                <div className="space-y-2">
-                  <label className="text-sm font-medium text-primary">&nbsp;</label>
-                  <Input placeholder="Last" className="bg-secondary/50 border-transparent focus:bg-white transition-colors h-12" />
-                </div>
-              </div>
-
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-primary">Email *</label>
-                <Input type="email" className="bg-secondary/50 border-transparent focus:bg-white transition-colors h-12" />
-              </div>
-
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-primary">Comment *</label>
-                <Textarea className="bg-secondary/50 border-transparent focus:bg-white transition-colors min-h-[150px] resize-none p-4" />
-              </div>
-
-              <div className="pt-4">
-                <Button className="w-full h-14 bg-primary text-white text-lg font-bold rounded-xl hover:bg-primary/90 shadow-lg shadow-primary/20">
-                  SEND MESSAGE
+                
+                <Input 
+                  data-testid="input-email"
+                  type="email"
+                  placeholder={isEn ? "Email Address" : "Correo Electrónico"}
+                  className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-lg"
+                />
+                
+                <Textarea 
+                  data-testid="input-message"
+                  placeholder={isEn ? "Your Message" : "Su Mensaje"}
+                  className="min-h-[150px] bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-lg resize-none"
+                />
+                
+                <Button 
+                  data-testid="button-send-message"
+                  type="submit"
+                  className="w-full h-12 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-lg transition-all hover:scale-[1.02]"
+                >
+                  {isEn ? "SEND MESSAGE" : "ENVIAR MENSAJE"}
                 </Button>
-              </div>
-            </form>
-          </motion.div>
+              </form>
+            </motion.div>
 
-          {/* Right Column: Info & Map */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="space-y-10"
-          >
-            <div className="space-y-6">
-              <div className="flex flex-col gap-4">
-                <Button className="w-full md:w-auto h-14 bg-accent text-white font-bold text-lg rounded-full shadow-lg shadow-accent/20 hover:bg-accent/90">
-                  CALL US NOW
-                </Button>
-                <Button variant="outline" className="w-full md:w-auto h-14 border-2 border-primary/20 text-primary font-bold text-lg rounded-full hover:bg-secondary">
-                  DIRECTIONS
-                </Button>
-              </div>
-
-              <div className="space-y-4 text-primary/80 pt-6">
-                <div className="flex items-start gap-3">
-                  <Phone className="w-5 h-5 mt-1 text-accent" />
+            {/* Column 2: Contact Information */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
+            >
+              <h3 data-testid="text-info-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide mb-6">
+                {isEn ? "Contact Information" : "Información de Contacto"}
+              </h3>
+              
+              <div className="space-y-5">
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                    <Phone className="w-5 h-5 text-[#1D428A]" />
+                  </div>
                   <div>
-                    <p className="font-medium">(213) 386-6560</p>
-                    <p className="text-sm text-muted-foreground">Toll-Free: 1-844 910-1112</p>
-                    <p className="text-sm text-muted-foreground">Fax: (213) 386-0574</p>
+                    <p data-testid="text-phone-number" className="font-semibold text-[#1D428A]">(213) 386-6560</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
-                  <Mail className="w-5 h-5 mt-1 text-accent" />
-                  <p className="font-medium">vzahala@vzinsurance.com</p>
-                </div>
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-5 h-5 mt-1 text-accent" />
+                
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                    <MapPin className="w-5 h-5 text-[#1D428A]" />
+                  </div>
                   <div>
-                    <p className="font-medium">Mailing Address:</p>
-                    <p className="text-muted-foreground">1001 S Vermont Ave., Suite 212</p>
-                    <p className="text-muted-foreground">Los Angeles, CA 90006</p>
+                    <p data-testid="text-address" className="font-semibold text-[#1D428A]">1425 N McAan Blvd, Elgin, IL</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                    <Mail className="w-5 h-5 text-[#1D428A]" />
+                  </div>
+                  <div>
+                    <p data-testid="text-email" className="font-semibold text-[#1D428A]">office@steponetrans.com</p>
                   </div>
                 </div>
               </div>
+            </motion.div>
 
-              <div className="pt-4">
-                <h4 className="font-bold text-primary mb-2">Agency Hours:</h4>
-                <div className="grid grid-cols-2 gap-4 text-sm text-muted-foreground">
-                  <div>Monday - Friday</div>
-                  <div>9:00am - 6:00pm</div>
-                  <div>Saturday</div>
-                  <div>9:00am - 4:00pm</div>
-                  <div>Sunday</div>
-                  <div>Closed</div>
+            {/* Column 3: Business Hours */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="bg-white rounded-3xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
+            >
+              <h3 data-testid="text-hours-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide mb-6">
+                {isEn ? "Business Hours" : "Horario de Atención"}
+              </h3>
+              
+              <div className="space-y-4">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <Clock className="w-5 h-5 text-[#1D428A]" />
+                    <span className="text-gray-700">{isEn ? "Monday - Friday" : "Lunes - Viernes"}</span>
+                  </div>
+                  <span className="font-semibold text-[#1D428A]">9:00 am - 8:00 pm</span>
+                </div>
+                
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <Clock className="w-5 h-5 text-[#1D428A]" />
+                    <span className="text-gray-700">{isEn ? "Saturday" : "Sábado"}</span>
+                  </div>
+                  <span className="font-semibold text-[#1D428A]">9:00 am - 6:00 pm</span>
+                </div>
+                
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <Clock className="w-5 h-5 text-[#1D428A]" />
+                    <span className="text-gray-700">{isEn ? "Sunday" : "Domingo"}</span>
+                  </div>
+                  <span className="font-semibold text-[#C82333]">{isEn ? "Closed" : "Cerrado"}</span>
                 </div>
               </div>
-            </div>
+            </motion.div>
 
-            {/* Embedded Map */}
-            <div className="w-full h-[300px] rounded-2xl overflow-hidden shadow-lg border border-border bg-secondary relative">
-                <iframe
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  loading="lazy"
-                  allowFullScreen
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
-                ></iframe>
-            </div>
-          </motion.div>
+            {/* Map - Spans 2 columns */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="lg:col-span-2 rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
+            >
+              <iframe
+                data-testid="map-dallas"
+                width="100%"
+                height="300"
+                style={{ border: 0 }}
+                loading="lazy"
+                allowFullScreen
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
+              ></iframe>
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>
