@@ -1,0 +1,47 @@
+Build a premium 'About Us' page for ARI Insurance Services using Tailwind CSS. Use a clean, modular 'Fintech' aesthetic inspired by the Paynext design, replacing all purple accents with ARI Navy (#1D428A) and keeping ARI Red (#C82333) for key actions.
+
+1. Hero Section (Our Story):
+
+Layout: A wide, high-end container with a background image of a modern office or the Dallas skyline with a soft white overlay.
+
+Content: Bold Headline: "Our Story. Guided by Experience."
+
+Visual: A professional placeholder image of a friendly insurance advisor (representing Jorge) talking to a family.
+
+2. Founder Profile Card:
+
+Create a floating 'Bento' card that overlaps the hero section.
+
+Left: A circular profile picture of Jorge Urrutia with a subtle blue border.
+
+Right: Name "Jorge Urrutia", Title "Founder & CEO", and a brief bio: "ARI Insurance Services is an independent agency owned and operated by Jorge, a trusted professional with over 25 years of experience in the insurance industry."
+
+3. Core Philosophy Section (Listen, Explain, Recommend):
+
+Background: Very light slate-blue tint.
+
+Layout: Split section.
+
+Text Side: Title "Our Simple Approach: Listen, Explain, Recommend." Body text: "For more than two decades, Jorge has helped families protect what matters most. His approach is simple: listen first, explain clearly, and recommend coverage that truly fits."
+
+Visual Side: A modern, clean infographic/illustration using Navy Blue tones showing a shield or interconnected family icons.
+
+4. The Independent Edge (Unbiased Advice):
+
+Header: "Servicios en Español: Independent & Unbiased Advice."
+
+Content: "As an independent agency, we work with multiple top-rated carriers. This allows us to find the best balance of coverage and value without being tied to a single company."
+
+CTA: A prominent ARI Red button: "Connect With Us".
+
+5. Global Footer Elements:
+
+Include social media icons in Navy Blue and a clean copyright line: "Dalles Business License in Dallas, TX".
+
+Technical Specs:
+
+Use rounded-3xl for all containers to match the modern look.
+
+Ensure the typography uses a clean Sans-Serif (like Inter).
+
+Add subtle entrance animations for each section (fade-in-up).
