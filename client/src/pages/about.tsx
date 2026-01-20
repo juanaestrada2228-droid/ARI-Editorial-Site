@@ -73,85 +73,82 @@ export default function About() {
         </div>
       </section>
       {/* Core Philosophy Section - Horizontal Timeline */}
-      <section className="py-24 bg-[#E8EDF5]">
-        <div className="container mx-auto px-6 max-w-7xl">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <p className="text-[#1D428A] font-semibold uppercase tracking-wider text-sm mb-4">
-              {isEn ? "Vision" : "Visión"}
-            </p>
-            <h2 data-testid="text-approach-title" className="text-3xl md:text-5xl font-bold text-[#1D428A] mb-4">
-              {isEn ? "Our Simple Approach" : "Nuestro Enfoque Simple"}
-            </h2>
-            <p data-testid="text-approach-desc" className="text-gray-600 text-lg max-w-2xl mx-auto">
-              {isEn 
-                ? "For more than two decades, Jorge has helped families protect what matters most."
-                : "Durante más de dos décadas, Jorge ha ayudado a las familias a proteger lo que más importa."}
-            </p>
-          </div>
+      <section className="py-24 bg-[#6B7280]">
+        <div className="container mx-auto px-6 max-w-6xl">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-white rounded-[2rem] shadow-2xl p-10 md:p-16"
+          >
+            {/* Header */}
+            <div className="mb-12">
+              <p className="text-gray-500 font-medium uppercase tracking-wider text-xs mb-3">
+                {isEn ? "VISION" : "VISIÓN"}
+              </p>
+              <h2 data-testid="text-approach-title" className="text-2xl md:text-3xl font-bold text-[#1D428A] leading-tight">
+                {isEn ? "Our Simple Approach:" : "Nuestro Enfoque Simple:"}<br />
+                <span className="text-[#C82333]">{isEn ? "Listen, Explain, Recommend" : "Escuchar, Explicar, Recomendar"}</span>
+              </h2>
+            </div>
 
-          {/* Horizontal Timeline */}
-          <div className="relative">
-            {/* Connecting Line */}
-            <div className="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-[#1D428A] -translate-y-1/2 z-0" />
-            <div className="hidden md:block absolute top-1/2 left-0 right-0 h-1 border-t-4 border-dashed border-[#1D428A]/30 -translate-y-1/2 z-0" />
+            {/* Horizontal Timeline */}
+            <div className="relative flex flex-col md:flex-row items-center justify-center gap-8 md:gap-0">
+              {/* Connecting Line - Behind circles */}
+              <div className="hidden md:block absolute top-1/2 left-[15%] right-[15%] h-2 bg-[#1D428A] -translate-y-1/2 z-0 rounded-full" />
 
-            {/* Timeline Circles */}
-            <div className="grid md:grid-cols-3 gap-8 md:gap-12 relative z-10">
-              
-              {/* Circle 1 - Listen First */}
+              {/* Circle 1 - Listen First (Light Blue) */}
               <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.1 }}
-                className="flex flex-col items-center group"
+                className="flex flex-col items-center z-10 group md:flex-1"
               >
-                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#1D428A] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
-                  <MessageSquare className="w-10 h-10 text-white mb-3" />
-                  <p className="text-white font-bold text-lg">01. {isEn ? "Listen First" : "Escuchar Primero"}</p>
+                <div className="w-36 h-36 md:w-40 md:h-40 rounded-full bg-[#E0F2FE] border-4 border-[#A1C4FD] flex flex-col items-center justify-center text-center p-4 shadow-lg transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                  <MessageSquare className="w-8 h-8 text-[#1D428A] mb-2" />
+                  <p className="text-[#1D428A] font-bold text-sm">{isEn ? "Listen First" : "Escuchar Primero"}</p>
                 </div>
-                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
+                <p className="text-gray-600 text-center mt-4 text-sm max-w-[160px]">
                   {isEn ? "We take the time to understand your unique needs." : "Nos tomamos el tiempo para entender sus necesidades únicas."}
                 </p>
               </motion.div>
 
-              {/* Circle 2 - Explain Clearly */}
+              {/* Circle 2 - Explain Clearly (Navy Blue - Center, Larger) */}
               <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2 }}
-                className="flex flex-col items-center group"
+                className="flex flex-col items-center z-20 group md:flex-1"
               >
-                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#C82333] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                <div className="w-44 h-44 md:w-52 md:h-52 rounded-full bg-[#1D428A] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer border-4 border-[#0f2850]">
                   <Lightbulb className="w-10 h-10 text-white mb-3" />
-                  <p className="text-white font-bold text-lg">02. {isEn ? "Explain Clearly" : "Explicar Claramente"}</p>
+                  <p className="text-white font-bold text-base">{isEn ? "Explain Clearly" : "Explicar Claramente"}</p>
                 </div>
-                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
-                  {isEn ? "No jargon. We ensure you understand your coverage." : "Sin tecnicismos. Nos aseguramos de que entienda su cobertura."}
+                <p className="text-gray-600 text-center mt-4 text-sm max-w-[180px]">
+                  {isEn ? "No jargon. We ensure you understand your policy." : "Sin tecnicismos. Nos aseguramos de que entienda su póliza."}
                 </p>
               </motion.div>
 
-              {/* Circle 3 - Recommend Honestly */}
+              {/* Circle 3 - Recommend Honestly (Light Pink) */}
               <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.3 }}
-                className="flex flex-col items-center group"
+                className="flex flex-col items-center z-10 group md:flex-1"
               >
-                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#A1C4FD] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
-                  <CheckCircle2 className="w-10 h-10 text-[#1D428A] mb-3" />
-                  <p className="text-[#1D428A] font-bold text-lg">03. {isEn ? "Recommend Honestly" : "Recomendar Honestamente"}</p>
+                <div className="w-36 h-36 md:w-40 md:h-40 rounded-full bg-[#FDE8EC] border-4 border-[#F8B4C0] flex flex-col items-center justify-center text-center p-4 shadow-lg transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                  <Shield className="w-8 h-8 text-[#C82333] mb-2" />
+                  <p className="text-[#1D428A] font-bold text-sm">{isEn ? "Recommend Honestly" : "Recomendar Honestamente"}</p>
                 </div>
-                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
-                  {isEn ? "Honest solutions that fit your budget and needs." : "Soluciones honestas que se ajustan a su presupuesto y necesidades."}
+                <p className="text-gray-600 text-center mt-4 text-sm max-w-[160px]">
+                  {isEn ? "Only suggest coverage that truly fits you." : "Solo sugerimos cobertura que realmente le conviene."}
                 </p>
               </motion.div>
-
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
       {/* The Independent Edge Section */}
