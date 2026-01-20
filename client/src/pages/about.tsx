@@ -89,7 +89,7 @@ export default function About() {
                 </p>
                 <h2 data-testid="text-approach-title" className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-6 leading-tight">
                   {isEn ? "Our Simple Approach:" : "Nuestro Enfoque Simple:"}<br />
-                  <span className="text-[#1D428A]/80">{isEn ? "Listen, Explain, Recommend" : "Escuchar, Explicar, Recomendar"}</span>
+                  <span className="text-[#c82333]">{isEn ? "Listen, Explain, Recommend" : "Escuchar, Explicar, Recomendar"}</span>
                 </h2>
                 <p data-testid="text-approach-desc" className="text-gray-600 text-lg leading-relaxed mb-8">
                   {isEn 
