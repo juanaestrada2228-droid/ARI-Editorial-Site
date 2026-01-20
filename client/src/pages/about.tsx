@@ -16,7 +16,7 @@ export default function About() {
       {/* Hero Section - Our Story */}
       <section className="relative pt-32 pb-48 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
-        <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 to-white/80" />
+        <div className="absolute inset-0 bg-[#1D428A]/60" />
         
         <div className="container mx-auto px-6 max-w-7xl relative z-10">
           <motion.div
@@ -25,10 +25,10 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="max-w-2xl"
           >
-            <h1 data-testid="text-about-title" className="text-5xl md:text-6xl font-bold text-[#1D428A] leading-tight mb-4 italic">
+            <h1 data-testid="text-about-title" className="text-5xl md:text-6xl font-bold text-white leading-tight mb-4 italic">
               {isEn ? "Our Story." : "Nuestra Historia."}
             </h1>
-            <p className="text-3xl md:text-4xl text-[#1D428A]/80 font-light">
+            <p className="text-3xl md:text-4xl text-white/90 font-light">
               {isEn ? "Guided by Experience." : "Guiada por la Experiencia."}
             </p>
           </motion.div>
