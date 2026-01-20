@@ -72,84 +72,86 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-      {/* Core Philosophy Section - Listen, Explain, Recommend */}
-      <section className="py-20 bg-[#4a5568]">
+      {/* Core Philosophy Section - Horizontal Timeline */}
+      <section className="py-24 bg-[#E8EDF5]">
         <div className="container mx-auto px-6 max-w-7xl">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl overflow-hidden"
-          >
-            <div className="grid lg:grid-cols-2">
-              {/* Text Side */}
-              <div className="p-10 md:p-16">
-                <p className="text-[#1D428A] font-semibold uppercase tracking-wider text-sm mb-4">
-                  {isEn ? "Vision" : "Visión"}
-                </p>
-                <h2 data-testid="text-approach-title" className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-6 leading-tight">
-                  {isEn ? "Our Simple Approach:" : "Nuestro Enfoque Simple:"}<br />
-                  <span className="text-[#c82333]">{isEn ? "Listen, Explain, Recommend" : "Escuchar, Explicar, Recomendar"}</span>
-                </h2>
-                <p data-testid="text-approach-desc" className="text-gray-600 text-lg leading-relaxed mb-8">
-                  {isEn 
-                    ? "For more than two decades, Jorge has helped families protect what matters most. His approach is simple: listen first, explain clearly, and recommend coverage that truly fits."
-                    : "Durante más de dos décadas, Jorge ha ayudado a las familias a proteger lo que más importa. Su enfoque es simple: escuchar primero, explicar claramente y recomendar la cobertura que realmente se ajusta."}
-                </p>
-                
-                {/* Icons */}
-                <div className="flex gap-6">
-                  <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center">
-                    <MessageSquare className="w-6 h-6 text-[#1D428A]" />
-                  </div>
-                  <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center">
-                    <Lightbulb className="w-6 h-6 text-[#1D428A]" />
-                  </div>
-                  <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center">
-                    <CheckCircle2 className="w-6 h-6 text-[#1D428A]" />
-                  </div>
-                </div>
-              </div>
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <p className="text-[#1D428A] font-semibold uppercase tracking-wider text-sm mb-4">
+              {isEn ? "Vision" : "Visión"}
+            </p>
+            <h2 data-testid="text-approach-title" className="text-3xl md:text-5xl font-bold text-[#1D428A] mb-4">
+              {isEn ? "Our Simple Approach" : "Nuestro Enfoque Simple"}
+            </h2>
+            <p data-testid="text-approach-desc" className="text-gray-600 text-lg max-w-2xl mx-auto">
+              {isEn 
+                ? "For more than two decades, Jorge has helped families protect what matters most."
+                : "Durante más de dos décadas, Jorge ha ayudado a las familias a proteger lo que más importa."}
+            </p>
+          </div>
+
+          {/* Horizontal Timeline */}
+          <div className="relative">
+            {/* Connecting Line */}
+            <div className="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-[#1D428A] -translate-y-1/2 z-0" />
+            <div className="hidden md:block absolute top-1/2 left-0 right-0 h-1 border-t-4 border-dashed border-[#1D428A]/30 -translate-y-1/2 z-0" />
+
+            {/* Timeline Circles */}
+            <div className="grid md:grid-cols-3 gap-8 md:gap-12 relative z-10">
               
-              {/* Visual Side - Shield Infographic */}
-              <div className="bg-[#F8FAFC] p-10 md:p-16 flex items-center justify-center">
-                <div className="relative">
-                  {/* Central Shield */}
-                  <div className="w-32 h-32 bg-gradient-to-br from-[#1D428A] to-[#0f2850] rounded-3xl flex items-center justify-center shadow-xl">
-                    <Shield className="w-16 h-16 text-white" />
-                  </div>
-                  
-                  {/* Orbiting Elements */}
-                  <div className="absolute -top-8 -right-8 bg-white rounded-2xl p-3 shadow-lg border border-gray-100">
-                    <div className="flex items-center gap-2">
-                      <div className="w-6 h-6 bg-[#1D428A] rounded-full flex items-center justify-center">
-                        <CheckCircle2 className="w-4 h-4 text-white" />
-                      </div>
-                      <span className="text-xs font-semibold text-[#1D428A]">{isEn ? "Listen" : "Escuchar"}</span>
-                    </div>
-                  </div>
-                  
-                  <div className="absolute -bottom-8 -left-8 bg-white rounded-2xl p-3 shadow-lg border border-gray-100">
-                    <div className="flex items-center gap-2">
-                      <div className="w-6 h-6 bg-[#1D428A] rounded-full flex items-center justify-center">
-                        <Lightbulb className="w-4 h-4 text-white" />
-                      </div>
-                      <span className="text-xs font-semibold text-[#1D428A]">{isEn ? "Explain" : "Explicar"}</span>
-                    </div>
-                  </div>
-                  
-                  <div className="absolute -bottom-8 right-0 bg-white rounded-2xl p-3 shadow-lg border border-gray-100">
-                    <div className="flex items-center gap-2">
-                      <div className="w-6 h-6 bg-[#C82333] rounded-full flex items-center justify-center">
-                        <Shield className="w-4 h-4 text-white" />
-                      </div>
-                      <span className="text-xs font-semibold text-[#1D428A]">{isEn ? "Protect" : "Proteger"}</span>
-                    </div>
-                  </div>
+              {/* Circle 1 - Listen First */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.1 }}
+                className="flex flex-col items-center group"
+              >
+                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#1D428A] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                  <MessageSquare className="w-10 h-10 text-white mb-3" />
+                  <p className="text-white font-bold text-lg">01. {isEn ? "Listen First" : "Escuchar Primero"}</p>
                 </div>
-              </div>
+                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
+                  {isEn ? "We take the time to understand your unique needs." : "Nos tomamos el tiempo para entender sus necesidades únicas."}
+                </p>
+              </motion.div>
+
+              {/* Circle 2 - Explain Clearly */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.2 }}
+                className="flex flex-col items-center group"
+              >
+                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#C82333] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                  <Lightbulb className="w-10 h-10 text-white mb-3" />
+                  <p className="text-white font-bold text-lg">02. {isEn ? "Explain Clearly" : "Explicar Claramente"}</p>
+                </div>
+                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
+                  {isEn ? "No jargon. We ensure you understand your coverage." : "Sin tecnicismos. Nos aseguramos de que entienda su cobertura."}
+                </p>
+              </motion.div>
+
+              {/* Circle 3 - Recommend Honestly */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.3 }}
+                className="flex flex-col items-center group"
+              >
+                <div className="w-40 h-40 md:w-48 md:h-48 rounded-[3rem] bg-[#A1C4FD] flex flex-col items-center justify-center text-center p-6 shadow-xl transition-all duration-300 group-hover:-translate-y-4 group-hover:shadow-2xl cursor-pointer">
+                  <CheckCircle2 className="w-10 h-10 text-[#1D428A] mb-3" />
+                  <p className="text-[#1D428A] font-bold text-lg">03. {isEn ? "Recommend Honestly" : "Recomendar Honestamente"}</p>
+                </div>
+                <p className="text-gray-700 text-center mt-6 max-w-xs font-medium">
+                  {isEn ? "Honest solutions that fit your budget and needs." : "Soluciones honestas que se ajustan a su presupuesto y necesidades."}
+                </p>
+              </motion.div>
+
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
       {/* The Independent Edge Section */}
