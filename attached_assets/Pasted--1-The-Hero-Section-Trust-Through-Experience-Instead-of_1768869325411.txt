@@ -1,0 +1,35 @@
+ 1. The Hero Section: "Trust Through Experience"
+Instead of a simple header, use a split-hero with a glassmorphism effect.
+•	Visual: A professional background of the Dallas skyline with a 60% Navy Blue overlay.
+•	Text: "Our Story. Guided by Experience." in bold, white typography.
+•	The Movement: Use Tailwind’s animate-fade-in-up class so the text "floats" in when the page loads.
+2. The Founder’s Bento Card (Jorge Urrutia)
+This is the heart of the page. It highlights Jorge’s 25+ years of expertise.
+•	Design: A white card with rounded-[3rem] and a shadow-2xl.
+•	The Content:
+o	Circular Badge: Place Jorge’s initials (JU) in a Navy Blue circle with a Red border.
+o	Key Highlight: "Jorge Urrutia – Founder & CEO. 25+ Years of Industry Leadership".
+o	Bio Text: "Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home solutions".
+•	Movement: Add hover:scale-105 transition-transform to the card so it reacts to the user’s mouse.
+3. The "Three Pillars" Interactive Grid
+Instead of a list, use cards to represent the agency's philosophy: Listen, Explain, and Recommend.
+
+Pillar	Description	Icon Detail
+Listen First	"We take the time to understand your unique family situation before talking numbers".	Navy Blue Ear Icon
+Explain Clearly	"No jargon. We ensure you understand exactly what your policy covers".	Navy Blue Chat Icon
+Recommend Honestly	"We only suggest coverage that truly fits your needs and budget".	Navy Blue Shield Icon
+4. The "Independent Advantage" CTA
+This section explains why being independent matters.
+•	The Logic: Highlight that ARI works with multiple top-rated carriers to find the best balance of value.
+•	Primary CTA: A large, centered ARI Red (#C82333) button: "Find Your Perfect Policy".
+•	Secondary Text: "Se Habla Español" in a subtle Navy Blue font underneath the button.
+________________________________________
+🛠️ The "Pro" Replit Prompt for this Design
+Copy and paste this into the Replit AI agent to generate the code:
+"Create a high-end 'About Us' page for ARI Insurance.
+1.	Use max-w-7xl for the main container to ensure wide, elegant margins.
+2.	Use rounded-3xl on all cards with a very soft shadow-slate-200.
+3.	Implement a sticky Navbar that stays at the top with 'Home', 'Services', and a Red 'Get a Quote' button.
+4.	Use the text: 'Jorge Urrutia, a trusted professional with over 25 years of experience.'
+5.	Make sure the background is a mix of clean white and very light blue sections (#F8FAFC) to create visual separation.
+6.	Add a hover effect to the three philosophy cards (Listen, Explain, Recommend) so they lift slightly on mouse-over."
