@@ -75,7 +75,7 @@ export default function About() {
         </div>
       </section>
       {/* Three Pillars - Our Simple Approach */}
-      <section className="py-20 bg-[#F8FAFC] text-[#7ea5de]">
+      <section className="py-20 bg-[#F8FAFC] text-[#de7e83]">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
