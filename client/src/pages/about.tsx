@@ -137,7 +137,7 @@ export default function About() {
               transition={{ delay: 0.3 }}
               className="rounded-3xl p-8 shadow-slate-200 shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center bg-[#e8f4fc]"
             >
-              <div className="w-16 h-16 bg-[#F0F4F8] rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <div className="w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6 bg-[#669cd1]">
                 <Shield className="w-8 h-8 text-[#1D428A]" />
               </div>
               <h3 data-testid="text-pillar-recommend" className="text-xl font-bold text-[#1D428A] mb-4">
