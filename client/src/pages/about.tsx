@@ -163,7 +163,7 @@ export default function About() {
           >
             <div className="grid lg:grid-cols-2">
               {/* Text Side */}
-              <div className="p-10 md:p-16">
+              <div className="p-10 md:p-16 bg-[#f7c8cf]">
                 <p className="text-[#C82333] font-semibold uppercase tracking-wider text-sm mb-4">
                   {isEn ? "Servicios en Español" : "Servicios en Español"}
                 </p>
