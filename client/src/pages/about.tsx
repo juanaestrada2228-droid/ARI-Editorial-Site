@@ -96,7 +96,7 @@ export default function About() {
               transition={{ delay: 0.1 }}
               className="bg-white rounded-3xl p-8 shadow-slate-200 shadow-lg hover:-translate-y-2 hover:shadow-xl transition-all duration-300 text-center"
             >
-              <div className="w-16 h-16 bg-[#F0F4F8] rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <div className="w-16 h-16 bg-[#F0F4F8] rounded-2xl flex items-center justify-center mx-auto mb-6 text-[#ff8aa4]">
                 <Ear className="w-8 h-8 text-[#1D428A]" />
               </div>
               <h3 data-testid="text-pillar-listen" className="text-xl font-bold text-[#1D428A] mb-4">
