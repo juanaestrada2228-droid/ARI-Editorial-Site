@@ -61,7 +61,7 @@ export default function About() {
             {/* Bio */}
             <div className="flex-1">
               <h2 data-testid="text-founder-headline" className="text-2xl md:text-3xl font-bold text-[#1D428A] mb-4">
-                {isEn ? "A Trusted Professional with 25+" : "Un Profesional de Confianza con 25+"}
+                {isEn ? "A Trusted Professional with 25+ Years of Experience" : "Un Profesional de Confianza con 25+ Años de Experiencia"}
               </h2>
               <p data-testid="text-founder-bio" className="text-gray-600 text-lg leading-relaxed">
                 {isEn 
