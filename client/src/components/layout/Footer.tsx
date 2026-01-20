@@ -5,7 +5,7 @@ import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).p
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-primary-foreground py-20">
+    <footer className="text-primary-foreground py-20 bg-[#0d2042]">
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 border-b border-primary-foreground/10 pb-16">
           <div className="md:col-span-1">
