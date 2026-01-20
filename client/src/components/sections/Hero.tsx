@@ -2,7 +2,7 @@ import { ArrowRight, Headphones, Shield, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
-import heroBg from "@assets/pexels-perfect-lens-12162236_1768875483217.jpg";
+import heroBg from "@assets/pexels-savya-kapudasi-3245617-31338555_1768875824432.jpg";
 
 export function Hero() {
   const { t, language } = useLanguage();
@@ -75,7 +75,7 @@ export function Hero() {
             <div className="relative rounded-[32px] overflow-hidden shadow-2xl">
               <img 
                 src={heroBg} 
-                alt="Dallas Texas Skyline with Margaret Hunt Hill Bridge" 
+                alt="Dallas Texas Downtown Skyline" 
                 className="w-full h-[500px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
