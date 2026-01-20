@@ -13,7 +13,6 @@ export default function About() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      
       {/* Hero Section - Our Story */}
       <section className="relative pt-32 pb-48 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
@@ -35,7 +34,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       {/* Founder Profile Card - Overlapping */}
       <section className="relative -mt-32 pb-20">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -43,7 +41,7 @@ export default function About() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-white rounded-3xl shadow-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8"
+            className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 bg-[#e8f4fc]"
           >
             {/* Profile Picture */}
             <div className="shrink-0">
@@ -74,7 +72,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       {/* Core Philosophy Section - Listen, Explain, Recommend */}
       <section className="py-20 bg-[#F0F4F8]">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -155,7 +152,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       {/* The Independent Edge Section */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -227,7 +223,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
     </div>
   );
