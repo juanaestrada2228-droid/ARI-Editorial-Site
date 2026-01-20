@@ -12,7 +12,6 @@ export default function About() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      
       {/* Hero Section - Split Layout with Dallas Skyline */}
       <section className="relative pt-24 min-h-[70vh] overflow-hidden">
         {/* Background Image with Navy Overlay */}
@@ -74,7 +73,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* Three Pillars - Our Simple Approach */}
       <section className="py-20 bg-[#F8FAFC]">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -154,7 +152,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* The Independent Advantage CTA */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -162,7 +159,7 @@ export default function About() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="bg-[#F8FAFC] rounded-[3rem] p-12 md:p-16 text-center shadow-lg"
+            className="rounded-[3rem] p-12 md:p-16 text-center shadow-lg bg-[#ff9999]"
           >
             <h2 data-testid="text-independent-title" className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-6">
               {isEn ? "The Independent Advantage" : "La Ventaja Independiente"}
@@ -186,7 +183,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
     </div>
   );
