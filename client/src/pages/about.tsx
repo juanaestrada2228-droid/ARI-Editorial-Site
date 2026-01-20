@@ -73,7 +73,7 @@ export default function About() {
         </div>
       </section>
       {/* Core Philosophy Section - Listen, Explain, Recommend */}
-      <section className="py-20 bg-[#F0F4F8]">
+      <section className="py-20 bg-[#4a5568]">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
