@@ -13,7 +13,6 @@ export default function About() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      
       {/* Hero Section - Split Layout with Dallas Skyline */}
       <section className="relative pt-24 min-h-[70vh] overflow-hidden">
         {/* Background Image with Navy Overlay */}
@@ -75,9 +74,8 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* Three Pillars - Our Simple Approach */}
-      <section className="py-20 bg-[#F8FAFC]">
+      <section className="py-20 bg-[#F8FAFC] text-[#7ea5de]">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -155,7 +153,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* The Independent Advantage - Interactive Card */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -249,7 +246,6 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
     </div>
   );
