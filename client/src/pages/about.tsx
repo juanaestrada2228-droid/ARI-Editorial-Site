@@ -73,7 +73,7 @@ export default function About() {
         </div>
       </section>
       {/* Core Philosophy Section - Horizontal Timeline */}
-      <section className="py-24 bg-[#6B7280]">
+      <section className="py-24 bg-[#0d1e3f]">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
