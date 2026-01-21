@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/lib/LanguageContext";
-import rentersImg from "@assets/generated_images/modern_apartment_interior.png";
+import rentersImg from "@assets/Untitled_design_(36)_1769036639587.png";
 import lifeImg from "@assets/Untitled_design_(37)_1769036487320.png";
 import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
 import homeImg from "@assets/Untitled_design_(38)_1769036548285.png";
