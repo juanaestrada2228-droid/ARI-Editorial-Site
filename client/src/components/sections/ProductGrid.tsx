@@ -4,7 +4,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 import rentersImg from "@assets/generated_images/modern_apartment_interior.png";
 import lifeImg from "@assets/generated_images/family_outdoors.png";
 import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
-import homeImg from "@assets/Untitled_design_(35)_1769035989880.png";
+import homeImg from "@assets/Untitled_design_(36)_1769036157405.png";
 
 const categories = [
   {
