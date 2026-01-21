@@ -164,7 +164,7 @@ export default function About() {
               {/* Text Side */}
               <div className="p-10 md:p-16 bg-[#f7c8cf]">
                 <p className="text-[#C82333] font-semibold uppercase tracking-wider text-sm mb-4">
-                  {isEn ? "Servicios en Español" : "Servicios en Español"}
+                  {isEn ? "The Independent Choice" : "La Elección Independiente"}
                 </p>
                 <h2 data-testid="text-independent-title" className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-6 leading-tight">
                   {isEn ? "Independent &" : "Independiente y"}<br />
