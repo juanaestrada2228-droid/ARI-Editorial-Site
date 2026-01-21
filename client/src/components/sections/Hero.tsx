@@ -81,7 +81,7 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
             </div>
 
-            {/* Floating Trust Badge */}
+            {/* Safe Customers Badge */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -89,12 +89,14 @@ export function Hero() {
               className="absolute -bottom-6 -left-6 bg-white/90 backdrop-blur-md p-5 rounded-2xl shadow-xl border border-white/50"
             >
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-[#1D428A] flex items-center justify-center">
-                  <Headphones className="w-6 h-6 text-white" />
+                <div className="flex -space-x-2">
+                  <div className="w-10 h-10 rounded-full bg-[#C82333] flex items-center justify-center text-white text-sm font-bold border-2 border-white">J</div>
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A] flex items-center justify-center text-white text-sm font-bold border-2 border-white">M</div>
+                  <div className="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center text-white text-sm font-bold border-2 border-white">S</div>
                 </div>
                 <div>
-                  <div className="font-bold text-[#1D428A]">{isEn ? "24/7 Expert Support" : "Soporte Experto 24/7"}</div>
-                  <div className="text-sm text-gray-500">{isEn ? "We're here when you need us" : "Estamos cuando nos necesitas"}</div>
+                  <div className="font-bold text-[#1D428A] text-lg">10k+</div>
+                  <div className="text-sm text-gray-500">{isEn ? "Safe Customers" : "Clientes Seguros"}</div>
                 </div>
               </div>
             </motion.div>
