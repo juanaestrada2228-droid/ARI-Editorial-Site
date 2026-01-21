@@ -101,26 +101,7 @@ export function Hero() {
               </div>
             </motion.div>
 
-            {/* Happy Customer Badge */}
-            <motion.div
-              initial={{ opacity: 0, y: -20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.8 }}
-              className="absolute -top-4 -right-4 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-white/50"
-            >
-              <div className="flex items-center gap-3">
-                <div className="flex -space-x-2">
-                  <div className="w-8 h-8 rounded-full bg-[#C82333] flex items-center justify-center text-white text-xs font-bold border-2 border-white">E</div>
-                  <div className="w-8 h-8 rounded-full bg-[#1D428A] flex items-center justify-center text-white text-xs font-bold border-2 border-white">M</div>
-                  <div className="w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white text-xs font-bold border-2 border-white">R</div>
-                </div>
-                <div>
-                  <div className="font-bold text-[#1D428A] text-sm">10k+</div>
-                  <div className="text-xs text-gray-500">{isEn ? "Happy Customers" : "Clientes Felices"}</div>
-                </div>
-              </div>
-            </motion.div>
-          </motion.div>
+                      </motion.div>
         </div>
       </div>
     </section>
