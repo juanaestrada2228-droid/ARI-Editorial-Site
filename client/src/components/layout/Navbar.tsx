@@ -8,6 +8,8 @@ import { useLanguage } from "@/lib/LanguageContext";
 
 import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
 
+import Untitled__1920_x_800_px___2_ from "@assets/Untitled (1920 x 800 px) (2).png";
+
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
@@ -39,7 +41,7 @@ export function Navbar() {
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <img src={Untitled__1920_x_800_px___1_} alt="ARI Insurance Services LLC" className="h-12 w-auto object-contain" />
+            <img src={Untitled__1920_x_800_px___2_} alt="ARI Insurance Services LLC" className="h-12 w-auto object-contain" />
           </Link>
 
           {/* Desktop Nav */}
