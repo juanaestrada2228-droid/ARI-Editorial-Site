@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/lib/LanguageContext";
+import { Link } from "wouter";
 import rentersImg from "@assets/Untitled_design_(36)_1769036639587.png";
 import lifeImg from "@assets/Untitled_design_(37)_1769036487320.png";
 import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
@@ -65,38 +66,53 @@ export function ProductGrid() {
         {/* Product Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((category, index) => (
-            <motion.div
+            <Link
               key={category.id}
-              data-testid={`card-product-${category.id}`}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-              className="group relative rounded-[32px] overflow-hidden aspect-[3/4] cursor-pointer shadow-sm hover:shadow-2xl transition-all duration-500"
+              href={`/services#${category.id}`}
+              onClick={() => {
+                setTimeout(() => {
+                  const element = document.getElementById(category.id);
+                  if (element) {
+                    element.scrollIntoView({ behavior: 'smooth' });
+                  }
+                }, 100);
+              }}
             >
-              {/* Background Image */}
-              <img 
-                src={category.image} 
-                alt={isEn ? category.titleEn : category.titleEs}
-                className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
-              />
-              
-              {/* Dark Overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+              <motion.div
+                data-testid={`card-product-${category.id}`}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="group relative rounded-[32px] overflow-hidden aspect-[3/4] cursor-pointer shadow-sm hover:shadow-2xl transition-all duration-500"
+              >
+                {/* Background Image */}
+                <img 
+                  src={category.image} 
+                  alt={isEn ? category.titleEn : category.titleEs}
+                  className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                />
+                
+                {/* Dark Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
-              {/* Frosted Glass Footer */}
-              <div className="absolute bottom-0 left-0 right-0 p-6 bg-white/10 backdrop-blur-md border-t border-white/20">
-                <h3 data-testid={`text-product-title-${category.id}`} className="text-xl font-bold text-white mb-2">
-                  {isEn ? category.titleEn : category.titleEs}
-                </h3>
-                <p data-testid={`text-product-desc-${category.id}`} className="text-white/70 text-sm mb-4 line-clamp-2">
-                  {isEn ? category.descEn : category.descEs}
-                </p>
-                <div data-testid={`link-quote-${category.id}`} className="flex items-center text-[#C82333] font-semibold text-sm group-hover:translate-x-2 transition-transform">
-                  {isEn ? "Get a Quote" : "Obtener Cotización"} <ArrowRight className="w-4 h-4 ml-2" />
+                {/* Frosted Glass Footer */}
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-white/10 backdrop-blur-md border-t border-white/20">
+                  <h3 data-testid={`text-product-title-${category.id}`} className="text-xl font-bold text-white mb-2">
+                    {isEn ? category.titleEn : category.titleEs}
+                  </h3>
+                  <p data-testid={`text-product-desc-${category.id}`} className="text-white/70 text-sm mb-4 line-clamp-2">
+                    {isEn ? category.descEn : category.descEs}
+                  </p>
+                  <div 
+                    data-testid={`link-quote-${category.id}`} 
+                    className="inline-flex items-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-semibold text-sm px-4 py-2 rounded-full transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+                  >
+                    {isEn ? "Learn More" : "Ver Más"} <ArrowRight className="w-4 h-4 ml-2" />
+                  </div>
                 </div>
-              </div>
-            </motion.div>
+              </motion.div>
+            </Link>
           ))}
         </div>
       </div>
