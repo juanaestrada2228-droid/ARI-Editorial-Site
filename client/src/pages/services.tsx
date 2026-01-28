@@ -200,6 +200,25 @@ export default function Services() {
               </motion.div>
             ))}
           </div>
+
+          {/* Decision Support CTA */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-16 text-center"
+          >
+            <p className="text-lg text-gray-600 mb-6">
+              {isEn ? "Not sure which plan is right for you?" : "¿No está seguro cuál plan es el adecuado para usted?"}
+            </p>
+            <Button
+              onClick={openModal}
+              data-testid="button-decision-support"
+              className="h-14 px-10 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-transform duration-300 hover:scale-105"
+            >
+              {isEn ? "See Which One Suits You Best" : "Vea Cuál Le Conviene Más"}
+            </Button>
+          </motion.div>
         </div>
       </section>
 
