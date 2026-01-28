@@ -100,8 +100,8 @@ export default function Services() {
     {
       id: "iul",
       icon: <TrendingUp className="w-8 h-8" />,
-      titleEn: "IUL",
-      titleEs: "IUL",
+      titleEn: "Indexed Universal Life",
+      titleEs: "Vida Universal Indexada",
       benefitsEn: ["Flexible coverage", "Cash value linked to market", "Adjustable premiums"],
       benefitsEs: ["Cobertura flexible", "Valor vinculado al mercado", "Primas ajustables"],
       bgColor: "bg-[#FDE8EC]",
