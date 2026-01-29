@@ -263,7 +263,7 @@ export default function Services() {
               viewport={{ once: true }}
               className="rounded-[3rem] overflow-hidden shadow-2xl"
             >
-              <img src={autoImg} alt="Auto Insurance" className="w-full h-[400px] object-cover" />
+              <img src={autoImg} alt="Auto Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
           </div>
         </div>
@@ -289,7 +289,7 @@ export default function Services() {
               viewport={{ once: true }}
               className="rounded-[3rem] overflow-hidden shadow-2xl order-2 lg:order-1"
             >
-              <img src={homeImg} alt="Home Insurance" className="w-full h-[400px] object-cover" />
+              <img src={homeImg} alt="Home Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
 
             <motion.div
