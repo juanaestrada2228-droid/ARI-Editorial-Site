@@ -11,6 +11,8 @@ import familyImg from "@assets/Untitled_design_(37)_1769036487320.png";
 
 import pexels_borta_2790256_30832649 from "@assets/pexels-borta-2790256-30832649.jpg";
 
+import pexels_binyaminmellish_186077 from "@assets/pexels-binyaminmellish-186077.jpg";
+
 function CalendlyModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   if (!isOpen) return null;
 
@@ -287,7 +289,7 @@ export default function Services() {
               viewport={{ once: true }}
               className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] shadow-xl overflow-hidden order-2 lg:order-1"
             >
-              <img src={homeImg} alt="Home Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
+              <img src={pexels_binyaminmellish_186077} alt="Home Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
 
             <motion.div
