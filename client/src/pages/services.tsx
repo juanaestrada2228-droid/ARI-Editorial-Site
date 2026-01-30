@@ -261,7 +261,7 @@ export default function Services() {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="rounded-[3rem] overflow-hidden shadow-2xl"
+              className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] shadow-xl overflow-hidden"
             >
               <img src={autoImg} alt="Auto Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
@@ -287,7 +287,7 @@ export default function Services() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="rounded-[3rem] overflow-hidden shadow-2xl order-2 lg:order-1"
+              className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] shadow-xl overflow-hidden order-2 lg:order-1"
             >
               <img src={homeImg} alt="Home Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
