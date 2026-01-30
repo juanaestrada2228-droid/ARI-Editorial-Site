@@ -4,19 +4,52 @@ import { useLanguage } from "@/lib/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { X, FileCheck, Shield, TrendingUp, Heart, Car, Home, Users } from "lucide-react";
+import { X, FileCheck, Shield, TrendingUp, Heart, Car, Home, Users, Loader2 } from "lucide-react";
+import { Input } from "@/components/ui/input";
+import { Checkbox } from "@/components/ui/checkbox";
+
 import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
 import homeImg from "@assets/Untitled_design_(38)_1769036548285.png";
 import familyImg from "@assets/Untitled_design_(37)_1769036487320.png";
 
 import pexels_borta_2790256_30832649 from "@assets/pexels-borta-2790256-30832649.jpg";
-
 import pexels_binyaminmellish_186077 from "@assets/pexels-binyaminmellish-186077.jpg";
-
 import pexels_artbovich_6077368 from "@assets/pexels-artbovich-6077368.jpg";
 
-function CalendlyModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
+function AppointmentModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
+  const { language } = useLanguage();
+  const isEn = language === "en";
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    marketing_consent: false
+  });
+
   if (!isOpen) return null;
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    
+    try {
+      const response = await fetch("https://script.google.com/macros/s/AKfycbwJcKVXA0v65aonfKi6KymuN5UKtawF9Msbn6pdW1HCskf_U4UZr6fIvZqa3hz-tlM9/exec", {
+        method: "POST",
+        mode: "no-cors",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      window.open("https://calendar.app.google/22sg9MK8UexEBpfL9", "_blank");
+      onClose();
+    } catch (error) {
+      console.error("Error submitting form:", error);
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
@@ -25,47 +58,82 @@ function CalendlyModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => vo
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         exit={{ opacity: 0, scale: 0.9 }}
-        className="relative bg-white rounded-[2rem] shadow-2xl w-full max-w-lg overflow-hidden z-10"
+        className="relative bg-white rounded-[3rem] shadow-2xl w-full max-w-lg overflow-hidden z-10"
       >
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center transition-colors z-20"
-          data-testid="button-close-modal"
+          className="absolute top-6 right-6 w-10 h-10 rounded-full bg-gray-100 hover:bg-gray-200 flex items-center justify-center transition-colors z-20"
         >
           <X className="w-6 h-6 text-gray-600" />
         </button>
         
-        <div className="p-8">
-          <div className="flex items-center gap-4 mb-6">
-            <div className="w-12 h-12 rounded-xl bg-[#C82333]/10 flex items-center justify-center">
-              <FileCheck className="w-6 h-6 text-[#C82333]" />
-            </div>
-            <div>
-              <h3 className="text-xl font-bold text-[#1D428A]">Calendly</h3>
-              <p className="text-sm text-gray-500">Schedule your consultation</p>
-            </div>
-          </div>
-          
-          <div className="bg-gray-50 rounded-2xl p-6 mb-6">
-            <p className="text-gray-600 text-sm mb-4">
-              Book your free insurance consultation. Select a time that works best for you.
+        <div className="p-10 lg:p-12">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold text-[#1D428A] mb-2">
+              {isEn ? "Make an Appointment" : "Hacer una Cita"}
+            </h3>
+            <p className="text-gray-500">
+              {isEn ? "Please provide your details to continue." : "Por favor, proporcione sus datos para continuar."}
             </p>
-            <div className="aspect-video bg-white rounded-xl border border-gray-200 flex items-center justify-center">
-              <iframe
-                src="https://calendly.com"
-                className="w-full h-full rounded-xl"
-                title="Schedule Appointment"
+          </div>
+
+          <form onSubmit={handleSubmit} className="space-y-6">
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-gray-700 ml-1">
+                {isEn ? "Full Name" : "Nombre Completo"} *
+              </label>
+              <Input
+                required
+                value={formData.name}
+                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                placeholder={isEn ? "Your Name" : "Tu Nombre"}
+                className="rounded-2xl h-12 border-gray-200 focus:border-[#C82333] focus:ring-[#C82333]"
               />
             </div>
-          </div>
-          
-          <Button
-            onClick={onClose}
-            className="w-full h-12 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-xl"
-            data-testid="button-modal-schedule"
-          >
-            Make an Appointment
-          </Button>
+
+            <div className="space-y-2">
+              <label className="text-sm font-semibold text-gray-700 ml-1">
+                {isEn ? "Email Address" : "Correo Electrónico"} *
+              </label>
+              <Input
+                required
+                type="email"
+                value={formData.email}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                placeholder={isEn ? "email@example.com" : "correo@ejemplo.com"}
+                className="rounded-2xl h-12 border-gray-200 focus:border-[#C82333] focus:ring-[#C82333]"
+              />
+            </div>
+
+            <div className="flex items-start gap-3 px-1">
+              <Checkbox
+                id="consent"
+                checked={formData.marketing_consent}
+                onCheckedChange={(checked) => setFormData({ ...formData, marketing_consent: !!checked })}
+                className="mt-1 border-gray-300 data-[state=checked]:bg-[#C82333] data-[state=checked]:border-[#C82333]"
+              />
+              <label htmlFor="consent" className="text-sm text-gray-600 leading-relaxed cursor-pointer">
+                {isEn 
+                  ? "I agree to receive news, insurance updates, and promotions from ARI Insurance Services."
+                  : "Acepto recibir noticias, actualizaciones de seguros y promociones de ARI Insurance Services."}
+              </label>
+            </div>
+
+            <Button
+              disabled={isSubmitting}
+              type="submit"
+              className="w-full h-14 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-transform hover:scale-105 shadow-lg shadow-[#C82333]/20"
+            >
+              {isSubmitting ? (
+                <span className="flex items-center gap-2">
+                  <Loader2 className="w-5 h-5 animate-spin" />
+                  {isEn ? "Sending..." : "Enviando..."}
+                </span>
+              ) : (
+                isEn ? "Continue to Calendar" : "Continuar al Calendario"
+              )}
+            </Button>
+          </form>
         </div>
       </motion.div>
     </div>
@@ -369,7 +437,7 @@ export default function Services() {
         </div>
       </section>
       <Footer />
-      <CalendlyModal isOpen={isModalOpen} onClose={closeModal} />
+      <AppointmentModal isOpen={isModalOpen} onClose={closeModal} />
     </div>
   );
 }
