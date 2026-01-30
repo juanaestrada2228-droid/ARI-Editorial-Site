@@ -68,7 +68,7 @@ export function Navbar() {
               className="flex items-center gap-2 text-[#1D428A] hover:text-[#C82333] transition-colors"
             >
               <Globe className="w-4 h-4" />
-              <span className="font-bold text-xs">{language === "en" ? "ES" : "EN"}</span>
+              <span className="font-bold text-xs">{language === "en" ? "Spanish" : "English"}</span>
             </Button>
             
             <Button data-testid="button-get-quote" className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full px-6 font-semibold shadow-lg shadow-[#C82333]/20 transition-all hover:scale-105">
@@ -85,7 +85,7 @@ export function Navbar() {
               className="flex items-center gap-2 text-[#1D428A]"
             >
               <Globe className="w-4 h-4" />
-              <span className="text-xs uppercase font-bold">{language === "en" ? "ES" : "EN"}</span>
+              <span className="text-xs uppercase font-bold">{language === "en" ? "Spanish" : "English"}</span>
             </Button>
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
