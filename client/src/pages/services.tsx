@@ -13,6 +13,8 @@ import pexels_borta_2790256_30832649 from "@assets/pexels-borta-2790256-30832649
 
 import pexels_binyaminmellish_186077 from "@assets/pexels-binyaminmellish-186077.jpg";
 
+import pexels_artbovich_6077368 from "@assets/pexels-artbovich-6077368.jpg";
+
 function CalendlyModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   if (!isOpen) return null;
 
@@ -334,7 +336,7 @@ export default function Services() {
           >
             <div className="grid lg:grid-cols-2">
               <div className="p-10 lg:p-16">
-                <img src={familyImg} alt="Renters Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
+                <img src={pexels_artbovich_6077368} alt="Renters Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
               </div>
               <div className="p-10 lg:p-16 flex flex-col justify-center">
                 <h2 data-testid="text-renters-title" className="text-[35px] font-bold text-[#1D428A] leading-tight mb-6">
