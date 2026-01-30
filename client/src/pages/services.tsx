@@ -9,6 +9,8 @@ import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
 import homeImg from "@assets/Untitled_design_(38)_1769036548285.png";
 import familyImg from "@assets/Untitled_design_(37)_1769036487320.png";
 
+import pexels_borta_2790256_30832649 from "@assets/pexels-borta-2790256-30832649.jpg";
+
 function CalendlyModal({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   if (!isOpen) return null;
 
@@ -124,7 +126,6 @@ export default function Services() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      
       {/* Hero Section */}
       <section className="relative pt-32 pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
@@ -154,7 +155,6 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-
       {/* Life Insurance Section */}
       <section id="life" className="py-20 bg-white scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -221,7 +221,6 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-
       {/* Auto Insurance Section */}
       <section id="auto" className="py-20 bg-[#F5F5F5] scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -263,12 +262,11 @@ export default function Services() {
               viewport={{ once: true }}
               className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] shadow-xl overflow-hidden"
             >
-              <img src={autoImg} alt="Auto Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
+              <img src={pexels_borta_2790256_30832649} alt="Auto Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
           </div>
         </div>
       </section>
-
       {/* Home Insurance Section */}
       <section id="home" className="py-20 bg-white scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -323,7 +321,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* Renters Insurance Section */}
       <section id="renters" className="py-20 bg-[#FECDD3] scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -367,9 +364,7 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
-      
       <CalendlyModal isOpen={isModalOpen} onClose={closeModal} />
     </div>
   );
