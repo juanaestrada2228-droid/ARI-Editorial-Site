@@ -94,8 +94,8 @@ export function Contact() {
               <div className="p-8 flex flex-col justify-center items-center text-center bg-[#f7c8cf]">
                 <p className="text-sm text-gray-600 mb-6 max-w-xs">
                   {isEn 
-                    ? "Pricing questions? Doubts you may have? Feel free to ask! Let's find the best choice to keep you safe and secure."
-                    : "¿Preguntas sobre precios? ¿Dudas que pueda tener? ¡No dude en preguntar! Encontremos la mejor opción para mantenerlo seguro y protegido."}
+                    ? "Pricing questions? Doubts you may have? Let's find the best choice to keep you, your loved ones or belongings safe and secure."
+                    : "¿Preguntas sobre precios? ¿Dudas que pueda tener? Encontremos la mejor opción para mantenerlo a usted, a sus seres queridos o sus pertenencias seguros y protegidos."}
                 </p>
                 <form onSubmit={handleSubmit} className="space-y-4 w-full">
                   <div className="grid grid-cols-2 gap-4">
