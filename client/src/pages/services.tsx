@@ -294,7 +294,7 @@ export default function Services() {
         </div>
       </section>
       {/* Auto Insurance Section */}
-      <section id="auto" className="py-20 bg-[#F5F5F5] scroll-mt-32">
+      <section id="auto" className="py-20 scroll-mt-32 bg-[#e8f4fc]">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div
