@@ -76,7 +76,7 @@ export function Contact() {
       {/* Cards Section */}
       <div className="bg-[#E8EDF3] py-12">
         <div className="container mx-auto px-6 max-w-7xl">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             
             {/* Column 1: Make an Appointment Form */}
             <motion.div
@@ -86,30 +86,30 @@ export function Contact() {
               className="bg-white rounded-[3rem] shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden"
             >
               {/* Navy Blue Title Header */}
-              <div className="bg-[#1D428A] px-8 py-4 rounded-t-[3rem]">
-                <h3 data-testid="text-form-title" className="text-lg font-bold text-white uppercase tracking-wide text-center">
+              <div className="bg-[#1D428A] px-6 py-4">
+                <h3 data-testid="text-form-title" className="text-sm font-bold text-white uppercase tracking-wider">
                   {isEn ? "Make an Appointment" : "Hacer una Cita"}
                 </h3>
               </div>
               
-              <div className="p-8">
-                <form onSubmit={handleSubmit} className="space-y-5">
-                  <div className="grid grid-cols-2 gap-4">
+              <div className="p-6">
+                <form onSubmit={handleSubmit} className="space-y-4">
+                  <div className="grid grid-cols-2 gap-3">
                     <Input 
                       required
                       data-testid="input-first-name"
                       value={formData.first_name}
                       onChange={(e) => setFormData({ ...formData, first_name: e.target.value })}
-                      placeholder={isEn ? "First Name *" : "Nombre *"}
-                      className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl text-center"
+                      placeholder={isEn ? "First Name" : "Nombre"}
+                      className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
                     />
                     <Input 
                       required
                       data-testid="input-last-name"
                       value={formData.last_name}
                       onChange={(e) => setFormData({ ...formData, last_name: e.target.value })}
-                      placeholder={isEn ? "Last Name *" : "Apellido *"}
-                      className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl text-center"
+                      placeholder={isEn ? "Last Name" : "Apellido"}
+                      className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
                     />
                   </div>
                   
@@ -119,18 +119,18 @@ export function Contact() {
                     type="email"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    placeholder={isEn ? "Email Address *" : "Correo Electrónico *"}
-                    className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl text-center"
+                    placeholder={isEn ? "email@example.com" : "correo@ejemplo.com"}
+                    className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
                   />
                   
-                  <div className="flex items-start gap-3 py-2">
+                  <div className="flex items-start gap-3 py-1">
                     <Checkbox
                       id="marketing-opt-out"
                       checked={!formData.marketing_consent}
                       onCheckedChange={(checked) => setFormData({ ...formData, marketing_consent: !checked })}
-                      className="mt-1 border-gray-300 data-[state=checked]:bg-[#C82333] data-[state=checked]:border-[#C82333]"
+                      className="mt-0.5 border-gray-300 data-[state=checked]:bg-[#C82333] data-[state=checked]:border-[#C82333]"
                     />
-                    <label htmlFor="marketing-opt-out" className="text-xs text-gray-500 leading-relaxed cursor-pointer text-center">
+                    <label htmlFor="marketing-opt-out" className="text-xs text-gray-500 leading-relaxed cursor-pointer">
                       {isEn 
                         ? "I don't want to receive emails about ARI Insurance and related blogs updates, marketing best practices, and promotions from ARI Insurance. By not checking the box, I agree to be opted in by default."
                         : "No quiero recibir correos sobre ARI Insurance, actualizaciones de blogs, mejores prácticas de marketing y promociones de ARI Insurance. Al no marcar la casilla, acepto estar incluido por defecto."}
@@ -141,7 +141,7 @@ export function Contact() {
                     disabled={isSubmitting}
                     data-testid="button-schedule-call"
                     type="submit"
-                    className="w-full h-14 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-all hover:scale-[1.02]"
+                    className="w-full h-12 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-base transition-all hover:scale-[1.02]"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">
@@ -153,9 +153,9 @@ export function Contact() {
                     )}
                   </Button>
 
-                  <div className="flex items-center justify-center gap-2 pt-2">
-                    <Lock className="w-4 h-4 text-[#1D428A]" />
-                    <span className="text-sm text-gray-500 text-center">
+                  <div className="flex items-center gap-2 pt-1">
+                    <Lock className="w-4 h-4 text-gray-400" />
+                    <span className="text-xs text-gray-400">
                       {isEn ? "Your information is secure." : "Tu información está segura."}
                     </span>
                   </div>
@@ -163,108 +163,84 @@ export function Contact() {
               </div>
             </motion.div>
 
-            {/* Column 2: Contact Info + Safe & Regulated + Map */}
-            <div className="flex flex-col gap-6">
-              {/* Contact Information */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.1 }}
-                className="bg-white rounded-[3rem] shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden"
-              >
-                {/* Navy Blue Title Header */}
-                <div className="bg-[#1D428A] px-8 py-4 rounded-t-[3rem]">
-                  <h3 data-testid="text-info-title" className="text-lg font-bold text-white uppercase tracking-wide text-center">
-                    {isEn ? "Contact Information" : "Información de Contacto"}
-                  </h3>
+            {/* Column 2: Contact Information + Map */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="bg-white rounded-[3rem] shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col"
+            >
+              {/* Navy Blue Title Header */}
+              <div className="bg-[#1D428A] px-6 py-4">
+                <h3 data-testid="text-info-title" className="text-sm font-bold text-white uppercase tracking-wider">
+                  {isEn ? "Contact Information" : "Información de Contacto"}
+                </h3>
+              </div>
+              
+              <div className="p-6 space-y-4">
+                <div className="flex items-center gap-3">
+                  <Phone className="w-5 h-5 text-[#1D428A]" />
+                  <p data-testid="text-phone-number" className="font-medium text-gray-700">(213) 386-6560</p>
                 </div>
                 
-                <div className="p-6">
-                  <div className="space-y-4">
-                    <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                        <Phone className="w-5 h-5 text-[#1D428A]" />
-                      </div>
-                      <p data-testid="text-phone-number" className="font-semibold text-[#1D428A]">(213) 386-6560</p>
-                    </div>
-                    
-                    <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                        <MapPin className="w-5 h-5 text-[#1D428A]" />
-                      </div>
-                      <p data-testid="text-address" className="font-semibold text-[#1D428A]">1425 N McAan Blvd, Elgin, IL</p>
-                    </div>
-                    
-                    <div className="flex items-center gap-4">
-                      <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                        <Mail className="w-5 h-5 text-[#1D428A]" />
-                      </div>
-                      <p data-testid="text-email" className="font-semibold text-[#1D428A]">office@steponetrans.com</p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-center justify-center gap-2 pt-4 mt-4 border-t border-gray-100">
-                    <Lock className="w-4 h-4 text-[#1D428A]" />
-                    <span className="text-sm text-gray-500">
-                      {isEn ? "Your information is safe and secure." : "Tu información está segura y protegida."}
-                    </span>
-                  </div>
-                </div>
-              </motion.div>
-
-              {/* Safe & Regulated */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.2 }}
-                className="bg-white rounded-[3rem] shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden"
-              >
-                {/* Navy Blue Title Header */}
-                <div className="bg-[#1D428A] px-8 py-4 rounded-t-[3rem] flex items-center justify-center gap-3">
-                  <Shield className="w-5 h-5 text-white" />
-                  <h3 data-testid="text-regulated-title" className="text-lg font-bold text-white uppercase tracking-wide">
-                    {isEn ? "Safe & Regulated" : "Seguro y Regulado"}
-                  </h3>
+                <div className="flex items-center gap-3">
+                  <MapPin className="w-5 h-5 text-[#1D428A]" />
+                  <p data-testid="text-address" className="font-medium text-gray-700">1425 N McAan Blvd, Elgin, IL</p>
                 </div>
                 
-                <div className="p-6">
-                  <p className="text-gray-600 leading-relaxed text-center">
-                    {isEn 
-                      ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
-                      : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
-                  </p>
-                  <p className="mt-3 text-center">
-                    <span className="font-bold text-[#1D428A]">
-                      {isEn ? "Active Business License (0D04056)" : "Licencia Comercial Activa (0D04056)"}
-                    </span>{" "}
-                    <span className="text-gray-600">
-                      {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
-                    </span>
-                  </p>
+                <div className="flex items-center gap-3">
+                  <Mail className="w-5 h-5 text-[#1D428A]" />
+                  <p data-testid="text-email" className="font-medium text-gray-700">office@steponetrans.com</p>
                 </div>
-              </motion.div>
+              </div>
 
               {/* Map */}
-              <motion.div
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: 0.3 }}
-                className="rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 flex-1"
-              >
+              <div className="flex-1 min-h-[200px]">
                 <iframe
                   data-testid="map-dallas"
                   width="100%"
                   height="100%"
-                  style={{ border: 0, minHeight: "180px" }}
+                  style={{ border: 0, minHeight: "200px" }}
                   loading="lazy"
                   allowFullScreen
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
                 ></iframe>
-              </motion.div>
-            </div>
+              </div>
+            </motion.div>
+
+            {/* Column 3: Safe & Regulated */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="bg-white rounded-[3rem] shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden"
+            >
+              {/* Navy Blue Title Header */}
+              <div className="bg-[#1D428A] px-6 py-4 flex items-center gap-2">
+                <Shield className="w-4 h-4 text-white" />
+                <h3 data-testid="text-regulated-title" className="text-sm font-bold text-white uppercase tracking-wider">
+                  {isEn ? "Safe & Regulated" : "Seguro y Regulado"}
+                </h3>
+              </div>
+              
+              <div className="p-6">
+                <p className="text-gray-600 leading-relaxed">
+                  {isEn 
+                    ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
+                    : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
+                </p>
+                <p className="mt-4">
+                  <span className="font-bold text-[#1D428A]">
+                    {isEn ? "Active Business License (0D04056)" : "Licencia Comercial Activa (0D04056)"}
+                  </span>{" "}
+                  <span className="text-gray-600">
+                    {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
+                  </span>
+                </p>
+              </div>
+            </motion.div>
           </div>
         </div>
       </div>
