@@ -22,7 +22,7 @@ export function Contact() {
     setIsSubmitting(true);
     
     try {
-      await fetch("https://script.google.com/macros/s/AKfycbyDVs650ALFlSnech2cWHWoaydnUfHjp8KshaxLGZ64mdwQHe1TVI2lhrWerh1Z2rFm/exec", {
+      await fetch("https://script.google.com/macros/s/AKfycbz1K-4BhSVY-hRtFQPSF0vf8uSF0gmyyISl_fm_eX4PJ_FgpoFgpGI6gev4jfIXncoO/exec", {
         method: "POST",
         mode: "no-cors",
         headers: {
@@ -94,8 +94,8 @@ export function Contact() {
               <div className="p-8 flex flex-col justify-center items-center text-center bg-[#f7c8cf]">
                 <p className="text-sm text-gray-600 mb-6 max-w-xs">
                   {isEn 
-                    ? "Pricing questions? Doubts you may have? Let's find the best choice to keep you, your loved ones or belongings safe and secure."
-                    : "¿Preguntas sobre precios? ¿Dudas que pueda tener? Encontremos la mejor opción para mantenerlo a usted, a sus seres queridos o sus pertenencias seguros y protegidos."}
+                    ? <>Pricing questions? Doubts you may have? Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+                    : <>¿Preguntas sobre precios? ¿Dudas que pueda tener? ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
                 </p>
                 <form onSubmit={handleSubmit} className="space-y-4 w-full">
                   <div className="grid grid-cols-2 gap-4">
