@@ -72,7 +72,6 @@ export function Contact() {
           </motion.p>
         </div>
       </div>
-
       {/* Cards Section */}
       <div className="bg-[#E8EDF3] py-12">
         <div className="container mx-auto px-6 max-w-7xl">
@@ -92,7 +91,7 @@ export function Contact() {
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center items-center text-center">
+              <div className="p-8 flex flex-col justify-center items-center text-center bg-[#f7c8cf]">
                 <p className="text-sm text-gray-600 mb-6 max-w-xs">
                   {isEn 
                     ? "Pricing questions? Doubts you may have? Feel free to ask! Let's find the best choice to keep you safe and secure."
