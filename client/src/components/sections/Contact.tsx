@@ -22,7 +22,7 @@ export function Contact() {
     setIsSubmitting(true);
     
     try {
-      await fetch("https://script.google.com/macros/s/AKfycbzoK9Ae5wwbUcCf5Njo6x6Z2A-_xVsjcshdy3LlcA4yzx3MByjuS6NEeI4SaTt8o2-z/exec", {
+      await fetch("https://script.google.com/macros/s/AKfycbwJcKVXA0v65aonfKi6KymuN5UKtawF9Msbn6pdW1HCskf_U4UZr6fIvZqa3hz-tlM9/exec", {
         method: "POST",
         mode: "no-cors",
         headers: {
@@ -83,29 +83,29 @@ export function Contact() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="bg-white rounded-[2rem] shadow-lg p-8"
+              className="bg-white rounded-[3rem] p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 lg:row-span-2"
             >
-              <h3 data-testid="text-form-title" className="text-sm font-bold text-[#1D428A] uppercase tracking-wider mb-6">
+              <h3 data-testid="text-form-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide mb-6">
                 {isEn ? "Make an Appointment" : "Hacer una Cita"}
               </h3>
               
               <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 gap-4">
                   <Input 
                     required
                     data-testid="input-first-name"
                     value={formData.first_name}
                     onChange={(e) => setFormData({ ...formData, first_name: e.target.value })}
-                    placeholder={isEn ? "First Name" : "Nombre"}
-                    className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
+                    placeholder={isEn ? "First Name *" : "Nombre *"}
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl"
                   />
                   <Input 
                     required
                     data-testid="input-last-name"
                     value={formData.last_name}
                     onChange={(e) => setFormData({ ...formData, last_name: e.target.value })}
-                    placeholder={isEn ? "Last Name" : "Apellido"}
-                    className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
+                    placeholder={isEn ? "Last Name *" : "Apellido *"}
+                    className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl"
                   />
                 </div>
                 
@@ -115,16 +115,16 @@ export function Contact() {
                   type="email"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  placeholder={isEn ? "email@example.com" : "correo@ejemplo.com"}
-                  className="h-11 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-full px-4"
+                  placeholder={isEn ? "Email Address *" : "Correo Electrónico *"}
+                  className="h-12 bg-gray-50 border-gray-200 focus:border-[#1D428A] rounded-xl"
                 />
                 
-                <div className="flex items-start gap-3 py-1">
+                <div className="flex items-start gap-3 py-2">
                   <Checkbox
                     id="marketing-opt-out"
                     checked={!formData.marketing_consent}
                     onCheckedChange={(checked) => setFormData({ ...formData, marketing_consent: !checked })}
-                    className="mt-0.5 border-gray-300 data-[state=checked]:bg-[#C82333] data-[state=checked]:border-[#C82333]"
+                    className="mt-1 border-gray-300 data-[state=checked]:bg-[#C82333] data-[state=checked]:border-[#C82333]"
                   />
                   <label htmlFor="marketing-opt-out" className="text-xs text-gray-500 leading-relaxed cursor-pointer">
                     {isEn 
@@ -137,7 +137,7 @@ export function Contact() {
                   disabled={isSubmitting}
                   data-testid="button-schedule-call"
                   type="submit"
-                  className="w-full h-12 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-base transition-all hover:scale-[1.02]"
+                  className="w-full h-14 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-all hover:scale-[1.02]"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">
@@ -149,57 +149,54 @@ export function Contact() {
                   )}
                 </Button>
 
-                <div className="flex items-center gap-2 pt-1">
-                  <Lock className="w-4 h-4 text-gray-400" />
-                  <span className="text-xs text-gray-400">
+                <div className="flex items-center justify-center gap-2 pt-2">
+                  <Lock className="w-4 h-4 text-[#1D428A]" />
+                  <span className="text-sm text-gray-500">
                     {isEn ? "Your information is secure." : "Tu información está segura."}
                   </span>
                 </div>
               </form>
             </motion.div>
 
-            {/* Column 2: Contact Information + Map */}
+            {/* Column 2: Contact Information */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="bg-white rounded-[2rem] shadow-lg overflow-hidden flex flex-col"
+              className="bg-white rounded-[3rem] p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
             >
-              <div className="p-8 pb-4">
-                <h3 data-testid="text-info-title" className="text-sm font-bold text-[#1D428A] uppercase tracking-wider mb-6">
-                  {isEn ? "Contact Information" : "Información de Contacto"}
-                </h3>
-                
-                <div className="space-y-4">
-                  <div className="flex items-center gap-3">
+              <h3 data-testid="text-info-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide mb-6">
+                {isEn ? "Contact Information" : "Información de Contacto"}
+              </h3>
+              
+              <div className="space-y-5">
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
                     <Phone className="w-5 h-5 text-[#1D428A]" />
-                    <p data-testid="text-phone-number" className="font-medium text-gray-700">(213) 386-6560</p>
                   </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <MapPin className="w-5 h-5 text-[#1D428A]" />
-                    <p data-testid="text-address" className="font-medium text-gray-700">1425 N McAan Blvd, Elgin, IL</p>
-                  </div>
-                  
-                  <div className="flex items-center gap-3">
-                    <Mail className="w-5 h-5 text-[#1D428A]" />
-                    <p data-testid="text-email" className="font-medium text-gray-700">office@steponetrans.com</p>
+                  <div>
+                    <p data-testid="text-phone-number" className="font-semibold text-[#1D428A]">(213) 386-6560</p>
                   </div>
                 </div>
-              </div>
-
-              {/* Map */}
-              <div className="flex-1 min-h-[220px]">
-                <iframe
-                  data-testid="map-dallas"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0, minHeight: "220px" }}
-                  loading="lazy"
-                  allowFullScreen
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
-                ></iframe>
+                
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                    <MapPin className="w-5 h-5 text-[#1D428A]" />
+                  </div>
+                  <div>
+                    <p data-testid="text-address" className="font-semibold text-[#1D428A]">1425 N McAan Blvd, Elgin, IL</p>
+                  </div>
+                </div>
+                
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                    <Mail className="w-5 h-5 text-[#1D428A]" />
+                  </div>
+                  <div>
+                    <p data-testid="text-email" className="font-semibold text-[#1D428A]">office@steponetrans.com</p>
+                  </div>
+                </div>
               </div>
             </motion.div>
 
@@ -209,11 +206,13 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-white rounded-[2rem] shadow-lg p-8"
+              className="bg-white rounded-[3rem] p-8 shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
             >
-              <div className="flex items-center gap-2 mb-6">
-                <Shield className="w-5 h-5 text-[#1D428A]" />
-                <h3 data-testid="text-regulated-title" className="text-sm font-bold text-[#1D428A] uppercase tracking-wider">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                  <Shield className="w-5 h-5 text-[#1D428A]" />
+                </div>
+                <h3 data-testid="text-regulated-title" className="text-lg font-bold text-[#1D428A] uppercase tracking-wide">
                   {isEn ? "Safe & Regulated" : "Seguro y Regulado"}
                 </h3>
               </div>
@@ -223,14 +222,31 @@ export function Contact() {
                   ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
                   : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
               </p>
-              <p className="mt-4">
+              <p className="mt-4 text-gray-700">
                 <span className="font-bold text-[#1D428A]">
                   {isEn ? "Active Business License (0D04056)" : "Licencia Comercial Activa (0D04056)"}
                 </span>{" "}
-                <span className="text-gray-600">
-                  {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
-                </span>
+                {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
               </p>
+            </motion.div>
+
+            {/* Map - Spans 2 columns */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="lg:col-span-2 rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
+            >
+              <iframe
+                data-testid="map-dallas"
+                width="100%"
+                height="300"
+                style={{ border: 0 }}
+                loading="lazy"
+                allowFullScreen
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
+              ></iframe>
             </motion.div>
           </div>
         </div>
