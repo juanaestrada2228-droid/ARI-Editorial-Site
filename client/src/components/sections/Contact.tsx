@@ -90,9 +90,15 @@ export function Contact() {
                   {isEn ? "Make an Appointment" : "Hacer una Cita"}
                 </h3>
               </div>
+              <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center">
-                <form onSubmit={handleSubmit} className="space-y-4">
+              <div className="p-8 flex flex-col justify-center items-center text-center">
+                <p className="text-sm text-gray-600 mb-6 max-w-xs">
+                  {isEn 
+                    ? "Pricing questions? Doubts you may have? Feel free to ask! Let's find the best choice to keep you safe and secure."
+                    : "¿Preguntas sobre precios? ¿Dudas que pueda tener? ¡No dude en preguntar! Encontremos la mejor opción para mantenerlo seguro y protegido."}
+                </p>
+                <form onSubmit={handleSubmit} className="space-y-4 w-full">
                   <div className="grid grid-cols-2 gap-4">
                     <Input 
                       required
