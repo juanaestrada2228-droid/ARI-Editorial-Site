@@ -86,8 +86,8 @@ function AppointmentModal({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
         <div className="p-8 flex flex-col justify-center items-center text-center">
           <p className="text-sm text-gray-600 mb-6 max-w-xs">
             {isEn 
-              ? <>Pricing questions? Doubts you may have? Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
-              : <>¿Preguntas sobre precios? ¿Dudas que pueda tener? ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
+              ? <><span className="font-bold">Pricing questions? Doubts you may have?</span> Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+              : <><span className="font-bold">¿Preguntas sobre precios? ¿Dudas que pueda tener?</span> ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-4 w-full">

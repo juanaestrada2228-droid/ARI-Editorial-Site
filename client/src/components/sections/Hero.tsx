@@ -1,12 +1,16 @@
+import { useState } from "react";
 import { ArrowRight, Headphones, Shield, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
+import { Link } from "wouter";
+import { AppointmentModal } from "@/components/AppointmentModal";
 import heroBg from "@assets/pexels-savya-kapudasi-3245617-31338555_1768875824432.jpg";
 
 export function Hero() {
   const { t, language } = useLanguage();
   const isEn = language === "en";
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
     <section className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-28 pb-20 bg-gradient-to-br from-[#1D428A] via-[#1D428A] to-[#0f2850]">
@@ -39,12 +43,18 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button data-testid="button-hero-cta" className="h-14 px-8 rounded-full bg-[#C82333] hover:bg-[#a91d2a] text-white text-lg font-semibold transition-all hover:scale-105 shadow-lg shadow-[#C82333]/30">
+              <Button 
+                data-testid="button-hero-cta" 
+                onClick={() => setIsModalOpen(true)}
+                className="h-14 px-8 rounded-full bg-[#C82333] hover:bg-[#a91d2a] text-white text-lg font-semibold transition-all hover:scale-105 shadow-lg shadow-[#C82333]/30"
+              >
                 {t("hero_get_started")} <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
-              <Button data-testid="button-view-plans" variant="outline" className="h-14 px-8 rounded-full bg-transparent border-2 border-white/30 text-white text-lg font-semibold hover:bg-white/10 transition-all">
-                {isEn ? "View Plans" : "Ver Planes"}
-              </Button>
+              <Link href="/services">
+                <Button data-testid="button-view-plans" variant="outline" className="h-14 px-8 rounded-full bg-transparent border-2 border-white/30 text-white text-lg font-semibold hover:bg-white/10 transition-all w-full">
+                  {isEn ? "View Plans" : "Ver Planes"}
+                </Button>
+              </Link>
             </div>
 
             {/* Trust Stats */}
@@ -101,9 +111,31 @@ export function Hero() {
               </div>
             </motion.div>
 
-                      </motion.div>
+            {/* Talk to Agent CTA */}
+            <motion.div
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.8 }}
+              className="absolute -top-4 -right-4 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-white/50"
+            >
+              <button 
+                onClick={() => setIsModalOpen(true)}
+                className="flex items-center gap-3 hover:scale-105 transition-transform"
+              >
+                <div className="w-12 h-12 rounded-full bg-[#C82333] flex items-center justify-center">
+                  <Headphones className="w-6 h-6 text-white" />
+                </div>
+                <div className="text-left">
+                  <div className="font-bold text-[#1D428A] text-sm">{isEn ? "Talk to an Agent" : "Habla con un Agente"}</div>
+                  <div className="text-xs text-gray-500">{isEn ? "Today" : "Hoy"}</div>
+                </div>
+              </button>
+            </motion.div>
+          </motion.div>
         </div>
       </div>
+
+      <AppointmentModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </section>
   );
 }

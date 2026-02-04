@@ -1,0 +1,41 @@
+Actualiza la navegación, los botones de acción (CTAs) y la lógica de formularios en todo el sitio con las siguientes especificaciones:
+
+1. Navegación y Enlaces:
+
+Toolbar: Configura el botón de 'Contact' en la barra de navegación para que haga scroll suave (anchor link) hacia la sección de contacto en la Home Page.
+
+View Plans: Configura todos los botones de 'View Plans' para que redirijan a la página de /services.
+
+2. Activación del Pop-up 'Make an Appointment' (Global):
+
+Implementa el mismo modal de agendamiento para los siguientes botones:
+
+'Talk to an agent today' (Home Page).
+
+'Get a quote' (Home Page).
+
+'Connect with us' (About Us Page).
+
+Todos los CTAs de las páginas de servicios.
+
+3. Diseño del Formulario (Pop-up y Web):
+
+Encabezado Centrado: Título 'MAKE AN APPOINTMENT' en rectángulo azul redondeado.
+
+Invitación: Justo debajo, añade centrado: 'Pricing questions? Doubts you may have? Feel free to ask! Let’s find <span style='color: #C82333;'>the best choice</span> to keep you <span style='color: #C82333;'>safe and secure</span>.'
+
+Campos: First Name y Last Name (requeridos, misma fila) y Email Address.
+
+Disclosure: Texto exacto: 'I don’t want to receive emails about ARI Insurance and related blogs updates, marketing best practices, and promotions from ARI Insurance. By not checking the box, I agree to be opted in by default.'
+
+4. Lógica Técnica e Integración:
+
+Envío de Datos: Al enviar, usa Fetch API para mandar first_name, last_name, email y marketing_consent a: https://script.google.com/macros/s/AKfycbz1K-4BhSVY-hRtFQPSF0vf8uSF0gmyyISl_fm_eX4PJ_FgpoFgpGI6gev4jfIXncoO/exec.
+
+Lógica de Consentimiento: Si el checkbox no está marcado, debe enviar marketing_consent: false para que el script lo registre como 'OPT-IN'.
+
+Redirección Final: Tras el éxito del envío, redirige a: https://calendar.app.google/22sg9MK8UexEBpfL9.
+
+5. Estilo Visual:
+
+Mantén bordes rounded-[3rem], botones en ARI Red (#C82333) y el icono de candado con el texto 'Your information is secure' centrado al final.
