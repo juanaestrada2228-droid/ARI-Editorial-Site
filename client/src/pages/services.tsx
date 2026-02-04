@@ -36,7 +36,7 @@ function AppointmentModal({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
     setIsSubmitting(true);
     
     try {
-      await fetch("https://script.google.com/macros/s/AKfycbz1K-4BhSVY-hRtFQPSF0vf8uSF0gmyyISl_fm_eX4PJ_FgpoFgpGI6gev4jfIXncoO/exec", {
+      await fetch("https://script.google.com/macros/s/AKfycbx0Ur29qLGdHVJynMZTiCD4nh7cOjyi1a6JaR2EJhQ/dev", {
         method: "POST",
         mode: "no-cors",
         headers: {
@@ -46,7 +46,7 @@ function AppointmentModal({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
           first_name: formData.first_name,
           last_name: formData.last_name,
           email: formData.email,
-          marketing_consent: !formData.opt_out
+          marketing_consent: formData.opt_out ? true : false
         }),
       });
 
