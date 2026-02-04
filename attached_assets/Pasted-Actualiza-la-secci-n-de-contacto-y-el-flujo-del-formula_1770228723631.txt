@@ -1,0 +1,18 @@
+Actualiza la sección de contacto y el flujo del formulario con estos cambios específicos:
+1. Sección de Información (UI):
+•	Eliminar: Quita la tarjeta de 'Business Hours'.
+•	Añadir Licencia: Inserta una nueva tarjeta que diga: 'Safe & Regulated’ (acompañado de un icono de escudo azul marino).
+•	Texto: 'ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust.
+•	 *EN NEGRITAS BOLD* Active Business License (0D04056) back every policy we provide.'
+• 
+2. Formulario 'Make an Appointment' (Campos):
+•	Cambia el título de la sección de Get in touch a 'Make an Appointment'.
+•	Campos requeridos: 'First Name' ‘Last Name y 'Email Address'.
+•	Casilla de Consentimiento (Disclosure): "Configura el checkbox de marketing para que funcione con la lógica: 'Si NO está marcado, enviar marketing_consent: false'. Asegúrate de que el texto junto al checkbox sea: 'I don’t want to receive emails about ARI Insurance and related blogs updates, marketing best practices, and promotions from ARI Insurance. By not checking the box, I agree to be opted in by default.' Envía los datos first_name, last_name, email y marketing_consent a la URL del Apps Script.
+•	Envío de Datos: Al enviar el formulario, usa la Fetch API para mandar los datos (frist name, last name email, marketing_consent) en formato JSON a esta URL: https://script.google.com/macros/s/AKfycbwJcKVXA0v65aonfKi6KymuN5UKtawF9Msbn6pdW1HCskf_U4UZr6fIvZqa3hz-tlM9/exec
+•	Redirección: Una vez que el envío sea exitoso, redirige automáticamente al usuario en una nueva pestaña a: https://calendar.app.google/22sg9MK8UexEBpfL9
+•	Estilo: Asegúrate de que el modal use el estilo de bordes redondeados (rounded-[3rem]), fondo blanco, y el botón de confirmación en ARI Red (#C82333). Incluye un mensaje de 'Sending...' mientras se procesa la información.
+
+Añade despues de esto ‘🔒 Your information is secure.’ Con un candado azul
+4. Estilo:
+•	Mantén el diseño de bordes redondeados (rounded-[3rem]), fondo blanco para las tarjetas y el botón principal en ARI Red (#C82333)."
