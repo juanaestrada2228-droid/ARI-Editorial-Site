@@ -36,7 +36,7 @@ function AppointmentModal({ isOpen, onClose }: { isOpen: boolean; onClose: () =>
     setIsSubmitting(true);
     
     try {
-      await fetch("https://script.google.com/macros/s/AKfycbx0Ur29qLGdHVJynMZTiCD4nh7cOjyi1a6JaR2EJhQ/dev", {
+      await fetch("https://script.google.com/macros/s/AKfycbx8-khsUqHfoO5McY1U05H3D-lIBvE7RsdIFNuf1Ba7UGF634MbtHZvKC2kBEbJzYxu/exec", {
         method: "POST",
         mode: "no-cors",
         headers: {
