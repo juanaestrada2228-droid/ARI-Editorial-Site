@@ -38,10 +38,10 @@ export function Navbar() {
       </div>
       {/* Main Navbar with Glassmorphism */}
       <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
-        <div className="container mx-auto px-6 h-20 flex items-center justify-between">
+        <div className="container mx-auto px-6 h-24 flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <img src={Untitled__1920_x_800_px___2_} alt="ARI Insurance Services LLC" className="h-16 w-auto object-contain" />
+            <img src={Untitled__1920_x_800_px___2_} alt="ARI Insurance Services LLC" className="h-20 w-auto object-contain" />
           </Link>
 
           {/* Desktop Nav */}
