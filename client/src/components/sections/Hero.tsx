@@ -1,7 +1,7 @@
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
 import { Link } from "wouter";
 import { AppointmentModal } from "@/components/AppointmentModal";
@@ -11,18 +11,31 @@ export function Hero() {
   const { t, language } = useLanguage();
   const isEn = language === "en";
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"]
+  });
+
+  const imageY = useTransform(scrollYProgress, [0, 1], ["40px", "-80px"]);
+  const imageScale = useTransform(scrollYProgress, [0, 1], [1.05, 1]);
 
   return (
-    <section className="relative min-h-screen overflow-hidden">
-      {/* Full-bleed background image */}
-      <div className="absolute inset-0">
+    <section ref={sectionRef} className="relative min-h-screen overflow-hidden">
+      {/* Full-bleed background image with parallax */}
+      <motion.div 
+        className="absolute inset-0"
+        style={{ y: imageY, scale: imageScale }}
+        transition={{ ease: "easeOut" }}
+      >
         <img 
           src={heroBg} 
           alt="Dallas Texas Downtown Skyline" 
-          className="w-full h-full object-cover"
+          className="w-full h-[120%] object-cover"
         />
-        <div className="absolute inset-0 bg-[#1D428A]/55" />
-      </div>
+      </motion.div>
+      <div className="absolute inset-0 bg-[#1D428A]/55" />
 
       {/* Content centered on top of image */}
       <div className="relative z-20 min-h-screen flex items-center justify-center">
