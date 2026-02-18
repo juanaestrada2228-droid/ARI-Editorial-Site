@@ -91,7 +91,7 @@ export function Contact() {
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center items-center text-center bg-[#f7c8cf]">
+              <div className="p-8 flex flex-col justify-center items-center text-center bg-[#c8d7f7]">
                 <p className="text-sm text-gray-600 mb-6 max-w-xs">
                   {isEn 
                     ? <><span className="font-bold">Pricing questions? Doubts you may have?</span> Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
