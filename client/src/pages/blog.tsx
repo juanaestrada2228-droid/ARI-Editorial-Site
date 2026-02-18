@@ -109,22 +109,22 @@ export default function Blog() {
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Hero Banner */}
-      <section className="relative pt-32 pb-20 overflow-hidden bg-[#1D428A]">
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#C82333]/30 rounded-full blur-[120px]" />
-          <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-blue-300/30 rounded-full blur-[100px]" />
-        </div>
-        <div className="container mx-auto px-6 max-w-7xl relative z-10 text-center">
+      {/* Hero Banner - Same as Services */}
+      <section className="relative pt-32 pb-24 overflow-hidden">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
+        <div className="absolute inset-0 bg-[#1D428A]/80" />
+        
+        <div className="container mx-auto px-6 max-w-7xl relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
+            className="max-w-2xl"
           >
-            <h1 data-testid="text-blog-title" className="text-5xl md:text-6xl font-bold text-white mb-4">
+            <h1 data-testid="text-blog-title" className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
               {isEn ? "Our Blog" : "Nuestro Blog"}
             </h1>
-            <p className="text-xl text-white/70 max-w-xl mx-auto">
+            <p className="text-2xl text-white/80">
               {isEn
                 ? "Insights, tips, and news to help you protect what matters most."
                 : "Consejos, tips y noticias para ayudarte a proteger lo que más importa."}
