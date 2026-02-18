@@ -82,10 +82,19 @@ export default function Blog() {
     async function fetchPosts() {
       try {
         const res = await fetch(
-          "https://script.google.com/macros/s/AKfycbxOWF-k8-c1eGkqXfFMY0IAmVmKxVUWRlF2jZ-KcYo3wf1qgN55wQpSQwd4jYJ6UDRZ/exec"
+          "https://script.google.com/macros/s/AKfycbzG9Y_Mswtj1NZnhmSNvIWxqlGKCMfuTMTd-Q9m54PcBJNL12GgfXyOKYdYbr9QB3ZV/exec",
+          { method: "GET" }
         );
         const data = await res.json();
-        setPosts(Array.isArray(data) ? data : []);
+        const mapped = (Array.isArray(data) ? data : []).map((item: any, i: number) => ({
+          id: String(i),
+          title: item.Title || "",
+          subtitle: item.Subtitle || "",
+          category: item.Category || "",
+          image: item.Image_URL || "",
+          content: item.Content || "",
+        }));
+        setPosts(mapped);
       } catch (err) {
         console.error("Error fetching blog posts:", err);
         setPosts([]);
