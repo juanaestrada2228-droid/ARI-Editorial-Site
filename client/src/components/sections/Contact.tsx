@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Shield, Lock, Loader2 } from "lucide-react";
+import { Phone, Mail, Shield, Lock, Loader2 } from "lucide-react";
 import { useLanguage } from "@/lib/LanguageContext";
 
 export function Contact() {
@@ -90,9 +90,9 @@ export function Contact() {
               : <><span className="font-bold">¿Preguntas sobre precios? ¿Dudas que pueda tener?</span> ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
           </motion.p>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
             
-            {/* Column 1: Make an Appointment Form */}
+            {/* Card 1: Make an Appointment Form */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -106,8 +106,8 @@ export function Contact() {
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center items-center flex-1 bg-[#c8d7f7]">
-                <form onSubmit={handleSubmit} className="space-y-4 w-full">
+              <div className="p-10 flex flex-col justify-between items-center flex-1 bg-[#c8d7f7]">
+                <form onSubmit={handleSubmit} className="space-y-6 w-full flex flex-col flex-1 justify-evenly">
                   <div className="grid grid-cols-2 gap-4">
                     <Input 
                       required
@@ -167,7 +167,7 @@ export function Contact() {
                     )}
                   </Button>
 
-                  <div className="flex items-center justify-center gap-2 pt-2">
+                  <div className="flex items-center justify-center gap-2">
                     <Lock className="w-4 h-4 text-[#1D428A]" />
                     <span className="text-sm text-gray-500">
                       {isEn ? "Your information is secure." : "Tu información está segura."}
@@ -177,7 +177,7 @@ export function Contact() {
               </div>
             </motion.div>
 
-            {/* Column 2: Contact Information */}
+            {/* Card 2: Contact & Trust (merged) */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -185,73 +185,60 @@ export function Contact() {
               transition={{ delay: 0.1 }}
               className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
-              <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem]">
-                <h3 data-testid="text-info-title" className="text-lg font-bold text-white uppercase tracking-wide text-center">
-                  {isEn ? "Contact Information" : "Información de Contacto"}
+              <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem] flex items-center justify-center gap-3">
+                <Shield className="w-5 h-5 text-white" />
+                <h3 data-testid="text-contact-trust-title" className="text-lg font-bold text-white uppercase tracking-wide">
+                  {isEn ? "Contact & Trust" : "Contacto y Confianza"}
                 </h3>
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center flex-1">
-                <div className="space-y-5">
+              <div className="p-10 flex flex-col justify-center flex-1">
+                <div className="space-y-8">
                   <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                      <Phone className="w-5 h-5 text-[#1D428A]" />
+                    <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                      <Phone className="w-6 h-6 text-[#1D428A]" />
                     </div>
                     <div>
-                      <p data-testid="text-phone-number" className="font-semibold text-[#1D428A]">(213) 386-6560</p>
+                      <p className="text-sm text-gray-500 mb-1">{isEn ? "Call Us" : "Llámenos"}</p>
+                      <p data-testid="text-phone-number" className="text-lg font-semibold text-[#1D428A]">(213) 386-6560</p>
                     </div>
                   </div>
                   
                   <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                      <MapPin className="w-5 h-5 text-[#1D428A]" />
+                    <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                      <Mail className="w-6 h-6 text-[#1D428A]" />
                     </div>
                     <div>
-                      <p data-testid="text-address" className="font-semibold text-[#1D428A]">1425 N McAan Blvd, Elgin, IL</p>
+                      <p className="text-sm text-gray-500 mb-1">{isEn ? "Email Us" : "Escríbanos"}</p>
+                      <p data-testid="text-email" className="text-lg font-semibold text-[#1D428A]">office@steponetrans.com</p>
                     </div>
                   </div>
-                  
-                  <div className="flex items-center gap-4">
-                    <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
-                      <Mail className="w-5 h-5 text-[#1D428A]" />
-                    </div>
-                    <div>
-                      <p data-testid="text-email" className="font-semibold text-[#1D428A]">office@steponetrans.com</p>
+
+                  <div className="border-t border-gray-200 pt-8">
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
+                        <Shield className="w-6 h-6 text-[#1D428A]" />
+                      </div>
+                      <div>
+                        <p className="text-sm text-gray-500 mb-1">{isEn ? "Licensed & Regulated" : "Licenciado y Regulado"}</p>
+                        <p className="text-gray-600 leading-relaxed">
+                          {isEn 
+                            ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
+                            : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
+                        </p>
+                        <p className="mt-3">
+                          <span className="font-bold text-[#1D428A]">
+                            {isEn ? "Active Business License (0D04056)" : "Licencia Comercial Activa (0D04056)"}
+                          </span>{" "}
+                          <span className="text-gray-700">
+                            {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
+                          </span>
+                        </p>
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-            </motion.div>
-
-            {/* Column 3: Safe & Regulated */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-            >
-              <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem] flex items-center justify-center gap-3">
-                <Shield className="w-5 h-5 text-white" />
-                <h3 data-testid="text-regulated-title" className="text-lg font-bold text-white uppercase tracking-wide">
-                  {isEn ? "Safe & Regulated" : "Seguro y Regulado"}
-                </h3>
-              </div>
-              <div className="h-1 bg-[#C82333]/60" />
-              
-              <div className="p-8 flex flex-col justify-center flex-1">
-                <p className="text-gray-600 leading-relaxed">
-                  {isEn 
-                    ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
-                    : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
-                </p>
-                <p className="mt-4 text-gray-700">
-                  <span className="font-bold text-[#1D428A]">
-                    {isEn ? "Active Business License (0D04056)" : "Licencia Comercial Activa (0D04056)"}
-                  </span>{" "}
-                  {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
-                </p>
               </div>
             </motion.div>
           </div>
