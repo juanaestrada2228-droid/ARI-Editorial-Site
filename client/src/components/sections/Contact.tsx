@@ -83,7 +83,7 @@ export function Contact() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-center text-gray-600 mb-10 max-w-xl mx-auto text-base"
+            className="text-center text-gray-600 mb-10 max-w-xl mx-auto text-[19px]"
           >
             {isEn
               ? <><span className="font-bold">Pricing questions? Doubts you may have?</span> Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
