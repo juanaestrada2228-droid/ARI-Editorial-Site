@@ -56,33 +56,48 @@ export function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             data-testid="text-contact-title"
-            className="text-4xl md:text-5xl font-bold text-white mb-3"
+            className="text-4xl md:text-5xl font-bold text-white mb-6"
           >
             {isEn ? "Contact Us Today" : "Contáctenos Hoy"}
           </motion.h2>
-          <motion.p
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            data-testid="text-contact-spanish"
-            className="text-xl font-semibold text-[#C82333]"
+            className="flex justify-center"
           >
-            {isEn ? "Se Habla Español!" : "¡Se Habla Español!"}
-          </motion.p>
+            <button
+              data-testid="button-se-habla"
+              className="bg-[#C82333] text-white font-bold text-lg px-10 py-3 rounded-[3rem] hover:bg-[#a91d2a] transition-colors"
+            >
+              {isEn ? "Se Habla Español!" : "¡Se Habla Español!"}
+            </button>
+          </motion.div>
         </div>
       </div>
       {/* Cards Section */}
       <div className="bg-[#E8EDF3] py-12">
         <div className="container mx-auto px-6 max-w-7xl">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center text-gray-600 mb-10 max-w-xl mx-auto text-base"
+          >
+            {isEn
+              ? <><span className="font-bold">Pricing questions? Doubts you may have?</span> Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+              : <><span className="font-bold">¿Preguntas sobre precios? ¿Dudas que pueda tener?</span> ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
+          </motion.p>
+
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
             
             {/* Column 1: Make an Appointment Form */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 lg:row-span-2"
+              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
               <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem]">
                 <h3 data-testid="text-form-title" className="text-lg font-bold text-white uppercase tracking-wide text-center">
@@ -91,12 +106,7 @@ export function Contact() {
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8 flex flex-col justify-center items-center text-center bg-[#c8d7f7]">
-                <p className="text-sm text-gray-600 mb-6 max-w-xs">
-                  {isEn 
-                    ? <><span className="font-bold">Pricing questions? Doubts you may have?</span> Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
-                    : <><span className="font-bold">¿Preguntas sobre precios? ¿Dudas que pueda tener?</span> ¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
-                </p>
+              <div className="p-8 flex flex-col justify-center items-center flex-1 bg-[#c8d7f7]">
                 <form onSubmit={handleSubmit} className="space-y-4 w-full">
                   <div className="grid grid-cols-2 gap-4">
                     <Input 
@@ -136,8 +146,8 @@ export function Contact() {
                     />
                     <label htmlFor="marketing-opt-out" className="text-xs text-gray-500 leading-relaxed cursor-pointer">
                       {isEn 
-                        ? "I don't want to receive emails about ARI Insurance and related blogs updates, marketing best practices, and promotions from ARI Insurance. By not checking the box, I agree to be opted in by default."
-                        : "No quiero recibir correos sobre ARI Insurance, actualizaciones de blogs, mejores prácticas de marketing y promociones de ARI Insurance. Al no marcar la casilla, acepto estar incluido por defecto."}
+                        ? "Check this box if you do not wish to receive marketing emails and blog updates from ARI Insurance."
+                        : "Marque esta casilla si no desea recibir correos de marketing y actualizaciones del blog de ARI Insurance."}
                     </label>
                   </div>
                   
@@ -173,15 +183,16 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
+              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
               <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem]">
                 <h3 data-testid="text-info-title" className="text-lg font-bold text-white uppercase tracking-wide text-center">
                   {isEn ? "Contact Information" : "Información de Contacto"}
                 </h3>
               </div>
+              <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8">
+              <div className="p-8 flex flex-col justify-center flex-1">
                 <div className="space-y-5">
                   <div className="flex items-center gap-4">
                     <div className="w-10 h-10 rounded-full bg-[#1D428A]/10 flex items-center justify-center shrink-0">
@@ -219,7 +230,7 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1"
+              className="bg-white rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
               <div className="bg-[#0F2A5C] py-4 px-8 rounded-t-[3rem] flex items-center justify-center gap-3">
                 <Shield className="w-5 h-5 text-white" />
@@ -227,8 +238,9 @@ export function Contact() {
                   {isEn ? "Safe & Regulated" : "Seguro y Regulado"}
                 </h3>
               </div>
+              <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-8">
+              <div className="p-8 flex flex-col justify-center flex-1">
                 <p className="text-gray-600 leading-relaxed">
                   {isEn 
                     ? "ARI Insurance operates legally, complies with heavy industry regulations, and ensures consumer trust."
@@ -241,25 +253,6 @@ export function Contact() {
                   {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
                 </p>
               </div>
-            </motion.div>
-
-            {/* Map - Spans 2 columns */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-              className="lg:col-span-2 rounded-[3rem] overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300"
-            >
-              <iframe
-                data-testid="map-dallas"
-                width="100%"
-                height="300"
-                style={{ border: 0 }}
-                loading="lazy"
-                allowFullScreen
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d107292.05943825945!2d-96.89626490000001!3d32.7766642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864e9938dbfdf2b3%3A0x66184293f7737e41!2sDallas%2C%20TX!5e0!3m2!1sen!2sus!4v1709238473849!5m2!1sen!2sus"
-              ></iframe>
             </motion.div>
           </div>
         </div>
