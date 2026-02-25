@@ -9,6 +9,8 @@ import { AppointmentModal } from "@/components/AppointmentModal";
 import founderImg from "@assets/generated_images/professional_portrait_of_insurance_founder.png";
 import carrierLogos from "@assets/Untitled_(1920_x_800_px)_(4)_1772052921619.png";
 
+import Untitled__1920_x_800_px___5_ from "@assets/Untitled (1920 x 800 px) (5).png";
+
 export default function About() {
   const { language } = useLanguage();
   const isEn = language === "en";
@@ -221,10 +223,10 @@ export default function About() {
             className="w-full"
           >
             <img
-              src={carrierLogos}
+              src={Untitled__1920_x_800_px___5_}
               alt={isEn ? "Our Trusted Insurance Partners" : "Nuestros Socios de Seguros de Confianza"}
               data-testid="img-carrier-logos"
-              className="w-full h-auto object-contain"
+              className="w-full h-auto object-contain ml-[7px] mr-[7px] mt-[0px] mb-[0px] pl-[0px] pr-[0px] pt-[0px] pb-[0px]"
             />
           </motion.div>
         </div>
