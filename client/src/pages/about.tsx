@@ -171,8 +171,8 @@ export default function About() {
                 </h2>
                 <p className="text-white/80 text-lg mb-8">
                   {isEn 
-                    ? "Let's work together to find the right insurance coverage for you and your family."
-                    : "Trabajemos juntos para encontrar la cobertura de seguro adecuada para usted y su familia."}
+                    ? "As an independent agency, ARI Insurance Services works with multiple top-rated insurance carriers, allowing us to compare options and find the best balance of coverage and value—without being tied to just one company."
+                    : "Como agencia independiente, ARI Insurance Services trabaja con múltiples aseguradoras de primer nivel, lo que nos permite comparar opciones y encontrar el mejor equilibrio entre cobertura y valor, sin estar atados a una sola compañía."}
                 </p>
                 <Button 
                   onClick={() => setIsModalOpen(true)}
