@@ -7,6 +7,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { AppointmentModal } from "@/components/AppointmentModal";
 import founderImg from "@assets/generated_images/professional_portrait_of_insurance_founder.png";
+import carrierLogos from "@assets/Untitled_(1920_x_800_px)_(4)_1772052921619.png";
 
 export default function About() {
   const { language } = useLanguage();
@@ -184,40 +185,47 @@ export default function About() {
                 </Button>
               </div>
               
-              {/* Visual Side - Shield Network */}
               <div className="bg-[#F8FAFC] p-10 md:p-16 flex items-center justify-center">
-                <div className="relative">
-                  {/* Central Shield */}
-                  <div className="w-28 h-28 bg-gradient-to-br from-[#1D428A]/20 to-[#1D428A]/10 rounded-2xl flex items-center justify-center border-2 border-[#1D428A]/20">
-                    <Shield className="w-12 h-12 text-[#1D428A]" />
-                  </div>
-                  
-                  {/* Network Nodes */}
-                  {[
-                    { label: isEn ? "FamilySecure" : "FamiliaSegura", top: "-60px", left: "50%", transform: "translateX(-50%)" },
-                    { label: isEn ? "HomeShield" : "EscudoHogar", top: "0", right: "-80px" },
-                    { label: isEn ? "AutoProtect" : "AutoProteger", bottom: "0", right: "-80px" },
-                    { label: isEn ? "LifeCare" : "VidaCuidado", bottom: "-60px", left: "50%", transform: "translateX(-50%)" },
-                    { label: isEn ? "RenterSafe" : "InquilinoSeguro", bottom: "0", left: "-80px" },
-                    { label: isEn ? "CrisisHelp" : "AyudaCrisis", top: "0", left: "-80px" },
-                  ].map((node, i) => (
-                    <div 
-                      key={i}
-                      className="absolute bg-white rounded-xl px-3 py-2 shadow-md border border-gray-100"
-                      style={{ 
-                        top: node.top, 
-                        left: node.left, 
-                        right: node.right, 
-                        bottom: node.bottom,
-                        transform: node.transform 
-                      }}
-                    >
-                      <span className="text-xs font-semibold text-[#1D428A]">{node.label}</span>
-                    </div>
-                  ))}
-                </div>
+                <blockquote className="text-center max-w-md">
+                  <p className="text-2xl md:text-3xl font-serif italic text-[#1D428A] leading-relaxed">
+                    {isEn
+                      ? "\u201CAt ARI Insurance Services, you\u2019re working directly with someone who takes your protection seriously.\u201D"
+                      : "\u201CEn ARI Insurance Services, usted trabaja directamente con alguien que se toma su protecci\u00F3n en serio.\u201D"}
+                  </p>
+                  <div className="mt-6 w-16 h-1 bg-[#C82333] mx-auto rounded-full" />
+                  <p className="mt-4 text-sm font-semibold text-[#1D428A] uppercase tracking-wider">— Jorge Urrutia</p>
+                </blockquote>
               </div>
             </div>
+          </motion.div>
+        </div>
+      </section>
+      <section className="py-20 bg-[#F8FAFC]">
+        <div className="container mx-auto px-6 max-w-7xl">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-12"
+          >
+            <h2 data-testid="text-partners-title" className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-4">
+              {isEn ? "Our Trusted Partners" : "Nuestros Socios de Confianza"}
+            </h2>
+            <div className="w-20 h-1 bg-[#C82333] mx-auto rounded-full" />
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.1 }}
+            className="w-full"
+          >
+            <img
+              src={carrierLogos}
+              alt={isEn ? "Our Trusted Insurance Partners" : "Nuestros Socios de Seguros de Confianza"}
+              data-testid="img-carrier-logos"
+              className="w-full h-auto object-contain"
+            />
           </motion.div>
         </div>
       </section>
