@@ -68,8 +68,8 @@ export default function About() {
               </h2>
               <p data-testid="text-founder-bio" className="text-gray-600 text-lg leading-relaxed">
                 {isEn 
-                  ? "ARI Insurance Services is an independent agency owned and operated by Jorge, a trusted professional with over 25 years of experience in the insurance industry."
-                  : "ARI Insurance Services es una agencia independiente propiedad y operada por Jorge, un profesional de confianza con más de 25 años de experiencia en la industria de seguros."}
+                  ? "ARI Insurance Services is an independent insurance agency owned and operated by Jorge Urrutia, a trusted insurance professional with over 25 years of experience in the insurance industry. For more than two decades, Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home insurance solutions."
+                  : "ARI Insurance Services es una agencia de seguros independiente propiedad y operada por Jorge Urrutia, un profesional de seguros de confianza con más de 25 años de experiencia en la industria de seguros. Durante más de dos décadas, Jorge ha ayudado a individuos y familias a proteger lo que más importa a través de soluciones de seguros de Vida, Auto y Hogar cuidadosamente seleccionadas."}
               </p>
             </div>
           </motion.div>
