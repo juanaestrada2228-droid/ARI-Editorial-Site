@@ -167,7 +167,7 @@ export default function About() {
               {/* Text Side */}
               <div className="bg-[#1D428A] p-10 md:p-16 flex flex-col justify-center">
                 <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                  {isEn ? "Ready to Get Started?" : "¿Listo para Comenzar?"}
+                  {isEn ? "Independent Advantage" : "Ventaja Independiente"}
                 </h2>
                 <p className="text-white/80 text-lg mb-8">
                   {isEn 
