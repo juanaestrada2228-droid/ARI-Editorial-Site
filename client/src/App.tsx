@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import About from "@/pages/about";
 import Services from "@/pages/services";
 import Blog from "@/pages/blog";
+import LifeInsurance from "@/pages/life-insurance";
 import { LanguageProvider } from "./lib/LanguageContext";
 
 function Router() {
@@ -16,6 +17,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/services" component={Services} />
+      <Route path="/life-insurance" component={LifeInsurance} />
       <Route path="/blog" component={Blog} />
       <Route component={NotFound} />
     </Switch>

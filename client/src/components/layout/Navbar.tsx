@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, Phone, Globe } from "lucide-react";
+import { Menu, Phone, Globe, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
 import { useLanguage } from "@/lib/LanguageContext";
@@ -12,19 +12,27 @@ import Untitled__1920_x_800_px___2_ from "@assets/Untitled (1920 x 800 px) (2).p
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
+  const isEn = language === "en";
 
   const navLinks = [
     { name: t("nav_home"), href: "/" },
     { name: t("nav_about"), href: "/about" },
-    { name: t("nav_personal"), href: "/services" },
+    { name: t("nav_personal"), href: "/services", hasDropdown: true },
     { name: t("nav_contact"), href: "/#contact" },
     { name: t("nav_blog"), href: "/blog" },
   ];
 
+  const serviceDropdownLinks = [
+    { name: isEn ? "Auto Insurance" : "Seguro de Auto", href: "/services#auto" },
+    { name: isEn ? "Home Insurance" : "Seguro de Hogar", href: "/services#home" },
+    { name: isEn ? "Renters Insurance" : "Seguro para Inquilinos", href: "/services#renters" },
+    { name: isEn ? "Life Insurance" : "Seguro de Vida", href: "/life-insurance" },
+  ];
+
   return (
     <nav className="fixed top-0 w-full z-50">
-      {/* Top Bar */}
       <div className="text-white py-2 px-6 bg-[#c82333]">
         <div className="container mx-auto flex justify-between items-center">
           <div className="text-sm">
@@ -36,29 +44,57 @@ export function Navbar() {
           </div>
         </div>
       </div>
-      {/* Main Navbar with Glassmorphism */}
       <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
         <div className="container mx-auto px-6 h-24 flex items-center justify-between">
-          {/* Logo */}
           <Link href="/" className="flex items-center">
             <img src={Untitled__1920_x_800_px___2_} alt="ARI Insurance Services LLC" className="h-20 w-auto object-contain" />
           </Link>
 
-          {/* Desktop Nav */}
           <div className="hidden lg:flex items-center gap-8">
             {navLinks.map((link, index) => (
-              <a
-                key={link.name}
-                href={link.href}
-                data-testid={`link-nav-${index}`}
-                className="text-sm font-semibold text-[#1D428A] hover:text-[#C82333] uppercase tracking-wide transition-colors"
-              >
-                {link.name}
-              </a>
+              link.hasDropdown ? (
+                <div
+                  key={link.name}
+                  className="relative group"
+                  onMouseEnter={() => setServicesOpen(true)}
+                  onMouseLeave={() => setServicesOpen(false)}
+                >
+                  <a
+                    href={link.href}
+                    data-testid={`link-nav-${index}`}
+                    className="text-sm font-semibold text-[#1D428A] hover:text-[#C82333] uppercase tracking-wide transition-colors flex items-center gap-1"
+                  >
+                    {link.name}
+                    <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`} />
+                  </a>
+                  <div className={`absolute top-full left-0 pt-2 transition-all duration-200 ${servicesOpen ? "opacity-100 visible translate-y-0" : "opacity-0 invisible -translate-y-2"}`}>
+                    <div className="bg-white rounded-2xl shadow-xl border border-gray-100 py-3 min-w-[220px]">
+                      {serviceDropdownLinks.map((dropLink, i) => (
+                        <a
+                          key={i}
+                          href={dropLink.href}
+                          data-testid={`link-service-${i}`}
+                          className="block px-6 py-3 text-sm font-medium text-[#1D428A] hover:bg-[#E8F4FC] hover:text-[#C82333] transition-colors"
+                        >
+                          {dropLink.name}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <a
+                  key={link.name}
+                  href={link.href}
+                  data-testid={`link-nav-${index}`}
+                  className="text-sm font-semibold text-[#1D428A] hover:text-[#C82333] uppercase tracking-wide transition-colors"
+                >
+                  {link.name}
+                </a>
+              )
             ))}
           </div>
 
-          {/* Right Actions */}
           <div className="hidden lg:flex items-center gap-4">
             <Button
               variant="ghost"
@@ -76,7 +112,6 @@ export function Navbar() {
             </Button>
           </div>
 
-          {/* Mobile Menu Trigger */}
           <div className="lg:hidden flex items-center gap-4">
             <Button
               variant="ghost"
@@ -96,14 +131,38 @@ export function Navbar() {
               <SheetContent side="right">
                 <div className="flex flex-col gap-6 mt-10">
                   {navLinks.map((link) => (
-                    <a
-                      key={link.name}
-                      href={link.href}
-                      className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
-                      onClick={() => setIsOpen(false)}
-                    >
-                      {link.name}
-                    </a>
+                    link.hasDropdown ? (
+                      <div key={link.name} className="flex flex-col gap-3">
+                        <a
+                          href={link.href}
+                          className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
+                          onClick={() => setIsOpen(false)}
+                        >
+                          {link.name}
+                        </a>
+                        <div className="pl-4 flex flex-col gap-2 border-l-2 border-[#C82333]/30">
+                          {serviceDropdownLinks.map((dropLink, i) => (
+                            <a
+                              key={i}
+                              href={dropLink.href}
+                              className="text-sm font-medium text-[#1D428A]/80 hover:text-[#C82333] transition-colors"
+                              onClick={() => setIsOpen(false)}
+                            >
+                              {dropLink.name}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    ) : (
+                      <a
+                        key={link.name}
+                        href={link.href}
+                        className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
+                        onClick={() => setIsOpen(false)}
+                      >
+                        {link.name}
+                      </a>
+                    )
                   ))}
                   <Button className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full w-full">
                     {t("nav_quote")}

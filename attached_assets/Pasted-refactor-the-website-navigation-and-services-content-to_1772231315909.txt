@@ -1,0 +1,50 @@
+refactor the website navigation and services content to improve the User Experience (UX):
+1.	Dropdown Navigation: Update the 'Services' link in the navigation bar to be a dropdown menu that appears on hover. Include links to four dedicated pages:
+o	Auto Insurance
+o	Home Insurance
+o	Renters Insurance
+o	Life Insurance
+2.	Move Life Insurance: Remove the Life Insurance content from the main Services overview page and move it to its own dedicated page (/life-insurance). Use this text: 
+3.	Reorganize the /life-insurance page into a visual hierarchy using a 2x2 + 1 card grid:
+4.	Row 1 (2 Cards): Create two equal-height cards for Term Life Insurance and Whole Life Insurance.
+5.	Row 2 (2 Cards): Create two equal-height cards for Indexed Universal Life (IUL) and Final Expense Insurance.
+6.	Row 3 (1 Large Card): Create a single full-width card for Annuities.
+7.	Include the text: 'If you’re looking for principal protection and growth without market stress, annuities may be the right solution'.
+8.	Highlight Jorge’s specialization in secure and predictable financial futures.
+9.	"Build a dedicated /life-insurance page. •  Card 1: Term Life Insurance
+10.	Header: Term Life Insurance
+11.	Text: Affordable protection for a specific period. Ideal for income replacement and family protection.
+12.	•  Card 2: Whole Life Insurance
+13.	Header: Whole Life Insurance
+14.	Text: Lifetime protection with guaranteed benefits. Coverage that never expires and builds cash value.
+15.	•  Card 3: Indexed Universal Life (IUL)
+16.	Header: Indexed Universal Life (IUL)
+17.	Text: Flexible coverage with growth potential. Cash value linked to market indexes with downside protection.
+18.	•  Card 4: Final Expense Insurance
+19.	Header: Final Expense Insurance
+20.	Text: Simple coverage designed to ease the burden on your family. Covers funeral and end-of-life expenses.
+21.	•  Card 5: Annuities
+22.	Header: Annuities
+23.	Text: Principal protection and growth without market stress. Solutions for a secure and predictable financial future.
+24.	
+25.	Design Rules:
+26.	All cards must use the rounded-[3rem] border radius.
+27.	Headers must be Navy Blue with white text.
+28.	Use ARI Red (#C82333) for checkmarks and bullet points to ensure brand consistency.
+29.	Maintain the Dallas skyline hero section at the top with a 60% navy overlay."
+30.	Update Services Page Content: update/add the missing information. 1
+Auto Insurance
+o	Sub-heading: Coverage That Keeps You Moving
+o	Intro: We help protect you on the road with auto insurance options designed for your driving needs.
+o	Features: Liability, comprehensive, and collision coverage; Competitive rates through multiple carriers; Options for multi-vehicle and bundled policies.
+o	Closing: Whether you drive daily or occasionally, we'll help you stay protected.
+Home Insurance
+o	Sub-heading: Protecting What You've Worked Hard to Build
+o	Intro: Your home is one of your biggest investments. We help safeguard it with coverage you can trust.
+o	Features: Protection for your home and personal belongings; Coverage for storms, fire, theft, and liability; Options tailored to your home and location.
+o	Closing: We make sure you understand what's covered—and what matters most.
+Renters Insurance
+o	Sub-heading: Simple, Affordable Protection for Renters
+o	Intro: Renting doesn't mean you should go without protection.
+o	Features: Covers personal belongings; Liability protection; Affordable monthly premiums; Easy to bundle with auto insurance.
+o	Closing: A smart way to protect what you own, even if you don't own the home.
