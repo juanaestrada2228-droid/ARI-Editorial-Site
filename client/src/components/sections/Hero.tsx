@@ -50,7 +50,7 @@ export function Hero() {
             <span className="text-white/90">{t("hero_title_2")}</span>
           </h1>
           
-          <p data-testid="text-hero-subtitle" className="text-lg md:text-xl text-white/80 mb-10 max-w-lg font-light leading-relaxed">
+          <p data-testid="text-hero-subtitle" className="text-lg md:text-xl text-white/80 mb-10 max-w-lg font-bold leading-relaxed">
             {t("hero_subtitle")}
           </p>
 
