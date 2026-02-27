@@ -40,7 +40,6 @@ export default function LifeInsurance() {
           </motion.div>
         </div>
       </section>
-
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 max-w-6xl">
           <motion.h2
@@ -109,7 +108,7 @@ export default function LifeInsurance() {
                 </h3>
               </div>
               <div className="h-1 bg-[#C82333]/60" />
-              <div className="p-8 flex-1 bg-[#F0E8FC] flex flex-col justify-between">
+              <div className="p-8 flex-1 flex flex-col justify-between bg-[#f2f2df]">
                 <p className="text-gray-700 leading-relaxed mb-6">
                   {isEn
                     ? "Lifetime protection with guaranteed benefits. Coverage that never expires and builds cash value."
@@ -264,7 +263,6 @@ export default function LifeInsurance() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
       <AppointmentModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </div>
