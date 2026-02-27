@@ -11,6 +11,8 @@ import carrierLogos from "@assets/Untitled_(1920_x_800_px)_(4)_1772052921619.png
 
 import Untitled__1920_x_800_px___5_ from "@assets/Untitled (1920 x 800 px) (5).png";
 
+import WhatsApp_Image_2026_02_27_at_4_51_17_PM from "@assets/WhatsApp Image 2026-02-27 at 4.51.17 PM.jpeg";
+
 export default function About() {
   const { language } = useLanguage();
   const isEn = language === "en";
@@ -53,7 +55,7 @@ export default function About() {
             <div className="shrink-0">
               <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
                 <img 
-                  src={founderImg} 
+                  src={WhatsApp_Image_2026_02_27_at_4_51_17_PM} 
                   alt="Jorge Urrutia" 
                   className="w-full h-full object-cover"
                 />
