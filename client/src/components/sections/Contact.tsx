@@ -46,7 +46,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="relative">
+    <section id="contact" data-testid="contact-section" className="relative">
       {/* Navy Blue Header with City Skyline */}
       <div className="bg-[#1D428A] py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center opacity-20" />

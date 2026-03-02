@@ -49,11 +49,11 @@ export function Hero() {
             <span className="text-white/90">{t("hero_title_2")}</span>
           </h1>
           
-          <div data-testid="text-hero-subtitle" className="max-w-lg mb-10">
-            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed">
+          <div data-testid="text-hero-subtitle" className="max-w-4xl mb-10">
+            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]">
               {t("hero_subtitle")}
             </p>
-            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed mt-4">
+            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed mt-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]">
               {t("dedicated_peace")}
             </p>
           </div>

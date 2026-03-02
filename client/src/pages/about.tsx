@@ -76,6 +76,13 @@ export default function About() {
                   ? "ARI Insurance Services is an independent insurance agency owned and operated by Jorge Urrutia, a trusted insurance professional with over 25 years of experience in the insurance industry. For more than two decades, Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home insurance solutions."
                   : "ARI Insurance Services es una agencia de seguros independiente propiedad y operada por Jorge Urrutia, un profesional de seguros de confianza con más de 25 años de experiencia en la industria de seguros. Durante más de dos décadas, Jorge ha ayudado a individuos y familias a proteger lo que más importa a través de soluciones de seguros de Vida, Auto y Hogar cuidadosamente seleccionadas."}
               </p>
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                data-testid="button-expert-advice"
+                className="mt-6 h-14 px-10 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-[3rem] text-lg transition-transform hover:scale-105"
+              >
+                {isEn ? "Get Expert Advice Today" : "Obtenga Asesor\u00EDa Experta Hoy"}
+              </Button>
             </div>
           </motion.div>
         </div>
