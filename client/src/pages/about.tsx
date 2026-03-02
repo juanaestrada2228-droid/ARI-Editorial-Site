@@ -49,42 +49,42 @@ export default function About() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 bg-[#e8f4fc]"
+            className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col gap-8 bg-[#e8f4fc]"
           >
-            {/* Profile Picture */}
-            <div className="shrink-0">
-              <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
-                <img 
-                  src={WhatsApp_Image_2026_02_27_at_4_51_17_PM} 
-                  alt="Jorge Urrutia" 
-                  className="w-full h-full object-cover"
-                />
+            <div className="flex flex-col md:flex-row items-center gap-8">
+              <div className="shrink-0">
+                <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
+                  <img 
+                    src={WhatsApp_Image_2026_02_27_at_4_51_17_PM} 
+                    alt="Jorge Urrutia" 
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="text-center mt-4">
+                  <p data-testid="text-founder-name" className="font-bold text-[#1D428A] text-lg">Jorge Urrutia</p>
+                  <p className="text-[#C82333] font-medium text-sm">Founder & CEO</p>
+                </div>
               </div>
-              <div className="text-center mt-4">
-                <p data-testid="text-founder-name" className="font-bold text-[#1D428A] text-lg">Jorge Urrutia</p>
-                <p className="text-[#C82333] font-medium text-sm">Founder & CEO</p>
+              
+              <div className="flex-1">
+                <h2 data-testid="text-founder-headline" className="text-2xl md:text-3xl font-bold text-[#1D428A] mb-4">
+                  {isEn ? "A Trusted Professional with 25+ Years of Experience" : "Un Profesional de Confianza con 25+ Años de Experiencia"}
+                </h2>
+                <p data-testid="text-founder-bio" className="text-gray-600 text-lg leading-relaxed">
+                  {isEn 
+                    ? "ARI Insurance Services is an independent insurance agency owned and operated by Jorge Urrutia, a trusted insurance professional with over 25 years of experience in the insurance industry. For more than two decades, Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home insurance solutions."
+                    : "ARI Insurance Services es una agencia de seguros independiente propiedad y operada por Jorge Urrutia, un profesional de seguros de confianza con más de 25 años de experiencia en la industria de seguros. Durante más de dos décadas, Jorge ha ayudado a individuos y familias a proteger lo que más importa a través de soluciones de seguros de Vida, Auto y Hogar cuidadosamente seleccionadas."}
+                </p>
               </div>
             </div>
-            
-            {/* Bio */}
-            <div className="flex-1">
-              <h2 data-testid="text-founder-headline" className="text-2xl md:text-3xl font-bold text-[#1D428A] mb-4">
-                {isEn ? "A Trusted Professional with 25+ Years of Experience" : "Un Profesional de Confianza con 25+ Años de Experiencia"}
-              </h2>
-              <p data-testid="text-founder-bio" className="text-gray-600 text-lg leading-relaxed">
-                {isEn 
-                  ? "ARI Insurance Services is an independent insurance agency owned and operated by Jorge Urrutia, a trusted insurance professional with over 25 years of experience in the insurance industry. For more than two decades, Jorge has helped individuals and families protect what matters most through carefully selected Life, Auto, and Home insurance solutions."
-                  : "ARI Insurance Services es una agencia de seguros independiente propiedad y operada por Jorge Urrutia, un profesional de seguros de confianza con más de 25 años de experiencia en la industria de seguros. Durante más de dos décadas, Jorge ha ayudado a individuos y familias a proteger lo que más importa a través de soluciones de seguros de Vida, Auto y Hogar cuidadosamente seleccionadas."}
-              </p>
-              <div className="flex justify-center mt-6">
-                <Button
-                  onClick={() => setIsModalOpen(true)}
-                  data-testid="button-expert-advice"
-                  className="h-14 px-10 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-[3rem] text-lg transition-transform hover:scale-105"
-                >
-                  {isEn ? "Get Expert Advice Today" : "Obtenga Asesor\u00EDa Experta Hoy"}
-                </Button>
-              </div>
+            <div className="flex w-full justify-center">
+              <Button
+                onClick={() => setIsModalOpen(true)}
+                data-testid="button-expert-advice"
+                className="h-14 px-10 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-[3rem] text-lg transition-transform hover:scale-105"
+              >
+                {isEn ? "Get Expert Advice Today" : "Obtenga Asesor\u00EDa Experta Hoy"}
+              </Button>
             </div>
           </motion.div>
         </div>
