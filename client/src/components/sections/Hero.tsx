@@ -36,7 +36,6 @@ export function Hero() {
         />
       </motion.div>
       <div className="absolute inset-0 bg-[#1D428A]/55" />
-
       {/* Content centered on top of image */}
       <div className="relative z-20 min-h-screen flex items-center justify-center">
         <motion.div
@@ -50,9 +49,14 @@ export function Hero() {
             <span className="text-white/90">{t("hero_title_2")}</span>
           </h1>
           
-          <p data-testid="text-hero-subtitle" className="text-lg md:text-xl text-white/80 mb-10 max-w-lg font-bold leading-relaxed">
-            {t("hero_subtitle")}
-          </p>
+          <div data-testid="text-hero-subtitle" className="max-w-lg mb-10">
+            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed">
+              {t("hero_subtitle")}
+            </p>
+            <p className="text-lg md:text-xl text-white/80 font-bold leading-relaxed mt-4">
+              {t("dedicated_peace")}
+            </p>
+          </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
             <Link href="/services">
@@ -70,7 +74,6 @@ export function Hero() {
           </div>
         </motion.div>
       </div>
-
       <AppointmentModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </section>
   );
