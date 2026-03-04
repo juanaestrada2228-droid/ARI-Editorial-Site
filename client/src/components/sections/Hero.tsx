@@ -24,16 +24,12 @@ export function Hero() {
   return (
     <section ref={sectionRef} className="relative min-h-[60vh] md:min-h-screen overflow-hidden">
       <motion.div 
-        className="absolute inset-0"
-        style={{ y: imageY, scale: imageScale }}
+        className="absolute inset-[-10%] bg-cover bg-center"
+        style={{ y: imageY, scale: imageScale, backgroundImage: `url(${heroBg})` }}
         transition={{ ease: "easeOut" }}
-      >
-        <img 
-          src={heroBg} 
-          alt="Dallas Texas Downtown Skyline" 
-          className="w-full h-[120%] object-cover object-center"
-        />
-      </motion.div>
+        role="img"
+        aria-label="Dallas Texas Downtown Skyline"
+      />
       <div className="absolute inset-0 bg-[#1D428A]/55" />
       <div className="relative z-20 min-h-[60vh] md:min-h-screen flex items-center justify-center">
         <motion.div
