@@ -109,22 +109,21 @@ export default function Blog() {
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      {/* Hero Banner - Same as Services */}
-      <section className="relative pt-32 pb-24 overflow-hidden">
+      <section className="relative min-h-[50vh] md:min-h-[60vh] pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-[#1D428A]/80" />
         
-        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             className="max-w-2xl"
           >
-            <h1 data-testid="text-blog-title" className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+            <h1 data-testid="text-blog-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
               {isEn ? "Our Blog" : "Nuestro Blog"}
             </h1>
-            <p className="text-2xl text-white/80">
+            <p className="text-xl sm:text-2xl text-white/80">
               {isEn
                 ? "Insights, tips, and news to help you protect what matters most."
                 : "Consejos, tips y noticias para ayudarte a proteger lo que más importa."}

@@ -22,21 +22,21 @@ export default function Services() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      <section className="relative pt-32 pb-24 overflow-hidden">
+      <section className="relative min-h-[50vh] md:min-h-[60vh] pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-[#1D428A]/80" />
-        <div className="container mx-auto px-6 max-w-7xl relative z-10">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
             className="max-w-2xl"
           >
-            <h1 data-testid="text-services-title" className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+            <h1 data-testid="text-services-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
               {isEn ? "Insurance Services:" : "Servicios de Seguros:"}<br />
               <span className="text-white/90">{isEn ? "Auto, Home, Renters." : "Auto, Hogar, Inquilinos."}</span>
             </h1>
-            <p className="text-2xl text-white/80 mb-8">
+            <p className="text-xl sm:text-2xl text-white/80 mb-6 sm:mb-8">
               {isEn ? "Protection Made Simple." : "Protecci\u00F3n Simplificada."}
             </p>
             <Button
@@ -58,7 +58,7 @@ export default function Services() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
             >
-              <h2 data-testid="text-auto-title" className="text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
+              <h2 data-testid="text-auto-title" className="text-2xl sm:text-3xl md:text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
                 {isEn ? "Auto Insurance" : "Seguro de Auto"}
               </h2>
               <p className="text-lg text-[#C82333] font-semibold mb-4">
@@ -124,7 +124,7 @@ export default function Services() {
               viewport={{ once: true }}
               className="order-1 lg:order-2"
             >
-              <h2 data-testid="text-home-title" className="text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
+              <h2 data-testid="text-home-title" className="text-2xl sm:text-3xl md:text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
                 {isEn ? "Home Insurance" : "Seguro de Hogar"}
               </h2>
               <p className="text-lg text-[#C82333] font-semibold mb-4">
@@ -176,7 +176,7 @@ export default function Services() {
                 <img src={pexels_artbovich_6077368} alt="Renters Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
               </div>
               <div className="p-10 lg:p-16 flex flex-col justify-center">
-                <h2 data-testid="text-renters-title" className="text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
+                <h2 data-testid="text-renters-title" className="text-2xl sm:text-3xl md:text-[35px] font-bold text-[#1D428A] leading-tight mb-4">
                   {isEn ? "Renters Insurance" : "Seguro para Inquilinos"}
                 </h2>
                 <p className="text-lg text-[#C82333] font-semibold mb-4">
