@@ -62,7 +62,7 @@ export default function About() {
                 </div>
                 <div className="text-center mt-4">
                   <p data-testid="text-founder-name" className="font-bold text-[#1D428A] text-lg">Jorge Urrutia</p>
-                  <p className="text-[#C82333] font-medium text-sm">Founder & CEO</p>
+                  <p className="text-[#C82333] font-medium text-sm">Founder </p>
                 </div>
               </div>
               
