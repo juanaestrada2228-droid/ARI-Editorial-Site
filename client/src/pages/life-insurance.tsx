@@ -233,7 +233,7 @@ export default function LifeInsurance() {
               </h3>
             </div>
             <div className="h-1 bg-[#C82333]/60" />
-            <div className="p-10 md:p-12 bg-[#E8F4FC]">
+            <div className="p-10 md:p-12 bg-[#dcdee3]">
               <div className="max-w-3xl mx-auto text-center">
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                   {isEn
