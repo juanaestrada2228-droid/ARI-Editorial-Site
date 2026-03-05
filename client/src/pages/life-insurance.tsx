@@ -108,7 +108,7 @@ export default function LifeInsurance() {
                 </h3>
               </div>
               <div className="h-1 bg-[#C82333]/60" />
-              <div className="p-8 flex-1 flex flex-col justify-between bg-[#f2f2df]">
+              <div className="p-8 flex-1 flex flex-col justify-between bg-[#dcdee3]">
                 <p className="text-gray-700 leading-relaxed mb-6">
                   {isEn
                     ? "Lifetime protection with guaranteed benefits. Coverage that never expires and builds cash value."
