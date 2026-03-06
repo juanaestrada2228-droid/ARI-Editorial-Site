@@ -109,7 +109,7 @@ export default function Blog() {
     <div className="min-h-screen bg-white">
       <Navbar />
 
-      <section className="relative min-h-[50vh] md:min-h-[60vh] pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden">
+      <section className="relative min-h-[50vh] md:h-[75vh] pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden flex items-center">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-[#1D428A]/80" />
         
@@ -120,10 +120,10 @@ export default function Blog() {
             transition={{ duration: 0.8 }}
             className="max-w-2xl"
           >
-            <h1 data-testid="text-blog-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6">
+            <h1 data-testid="text-blog-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6" style={{ textShadow: "0 2px 8px rgba(0,0,0,0.5)" }}>
               {isEn ? "Our Blog" : "Nuestro Blog"}
             </h1>
-            <p className="text-xl sm:text-2xl text-white/80">
+            <p className="text-xl sm:text-2xl text-white/80" style={{ textShadow: "0 2px 6px rgba(0,0,0,0.4)" }}>
               {isEn
                 ? "Insights, tips, and news to help you protect what matters most."
                 : "Consejos, tips y noticias para ayudarte a proteger lo que más importa."}

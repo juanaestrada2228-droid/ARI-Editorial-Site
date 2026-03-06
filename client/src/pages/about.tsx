@@ -22,7 +22,7 @@ export default function About() {
     <div className="min-h-screen bg-white">
       <Navbar />
       {/* Hero Section - Our Story */}
-      <section className="relative min-h-[50vh] md:min-h-[60vh] pt-28 sm:pt-32 pb-40 sm:pb-48 overflow-hidden">
+      <section className="relative min-h-[50vh] md:h-[75vh] pt-28 sm:pt-32 pb-40 sm:pb-48 overflow-hidden flex items-center">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
         <div className="absolute inset-0 bg-[#1D428A]/60" />
         
@@ -33,10 +33,10 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="max-w-2xl"
           >
-            <h1 data-testid="text-about-title" className="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight mb-4 italic">
+            <h1 data-testid="text-about-title" className="text-3xl sm:text-5xl md:text-6xl font-bold text-white leading-tight mb-4 italic" style={{ textShadow: "0 2px 8px rgba(0,0,0,0.5)" }}>
               {isEn ? "Our Story." : "Nuestra Historia."}
             </h1>
-            <p className="text-2xl sm:text-3xl md:text-4xl text-white/90 font-light">
+            <p className="text-xl sm:text-3xl md:text-4xl text-white/90 font-light" style={{ textShadow: "0 2px 6px rgba(0,0,0,0.4)" }}>
               {isEn ? "Guided by Experience." : "Guiada por la Experiencia."}
             </p>
           </motion.div>
