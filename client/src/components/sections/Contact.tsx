@@ -211,7 +211,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-500 mb-1">{isEn ? "Email Us" : "Escríbanos"}</p>
-                      <p data-testid="text-email" className="text-lg font-semibold text-[#1D428A]">office@steponetrans.com</p>
+                      <p data-testid="text-email" className="text-lg font-semibold text-[#1D428A]">jorge@allriskinsured.com</p>
                     </div>
                   </div>
 
