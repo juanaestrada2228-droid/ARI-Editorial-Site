@@ -36,7 +36,7 @@ export function Navbar() {
       <div className="text-white py-2 px-6 bg-[#c82333]">
         <div className="container mx-auto flex justify-between items-center">
           <div className="text-sm">
-            {language === "en" ? "Serving families across Dallas-Fort Worth" : "Sirviendo a familias en Dallas-Fort Worth"}
+            {language === "en" ? <>Serving families across<br className="sm:hidden" /> Dallas-Fort Worth</> : <>Sirviendo a familias en<br className="sm:hidden" /> Dallas-Fort Worth</>}
           </div>
           <div data-testid="text-phone" className="text-sm font-medium flex items-center gap-2">
             <Phone className="w-4 h-4" />
