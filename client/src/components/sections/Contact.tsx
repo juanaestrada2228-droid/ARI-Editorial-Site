@@ -201,7 +201,7 @@ export function Contact() {
                     </div>
                     <div>
                       <p className="text-sm text-gray-500 mb-1">{isEn ? "Call Us" : "Llámenos"}</p>
-                      <p data-testid="text-phone-number" className="text-lg font-semibold text-[#1D428A]">(213) 386-6560</p>
+                      <p data-testid="text-phone-number" className="text-lg font-semibold text-[#1D428A]">(469) 951-4145</p>
                     </div>
                   </div>
                   
