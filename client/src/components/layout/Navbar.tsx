@@ -40,7 +40,7 @@ export function Navbar() {
           </div>
           <div data-testid="text-phone" className="text-sm font-medium flex items-center gap-2">
             <Phone className="w-4 h-4" />
-            (213) 386-6560
+            (469) 951-4145
           </div>
         </div>
       </div>
