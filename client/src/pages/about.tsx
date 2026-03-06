@@ -53,7 +53,7 @@ export default function About() {
           >
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="shrink-0">
-                <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
+                <div className="w-40 h-40 md:w-[200px] md:h-[200px] rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
                   <img 
                     src={WhatsApp_Image_2026_02_27_at_4_51_17_PM} 
                     alt="Jorge Urrutia" 
