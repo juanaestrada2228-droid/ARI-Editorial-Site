@@ -51,7 +51,7 @@ export default function About() {
             viewport={{ once: true }}
             className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col gap-8 bg-[#e8f4fc]"
           >
-            <div className="flex flex-col md:flex-row items-center gap-8">
+            <div className="flex flex-col md:flex-row items-center gap-8 text-[18px]">
               <div className="shrink-0 flex flex-col items-center">
                 <div className="w-40 h-40 md:w-[200px] md:h-[200px] rounded-full border-4 border-[#1D428A] overflow-hidden shadow-lg">
                   <img 
