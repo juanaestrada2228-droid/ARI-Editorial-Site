@@ -22,10 +22,10 @@ export default function Services() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      <section className="relative min-h-[50vh] md:h-[75vh] pt-28 sm:pt-32 pb-16 sm:pb-24 overflow-hidden flex items-center">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-center" />
+      <section className="relative min-h-[45vh] md:min-h-[55vh] overflow-hidden flex items-center">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')]" style={{ backgroundSize: "cover", backgroundPosition: "center 20%" }} />
         <div className="absolute inset-0 bg-[#1D428A]/80" />
-        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-32 md:pt-0 pb-16 sm:pb-24">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -36,7 +36,7 @@ export default function Services() {
               {isEn ? "Insurance Services:" : "Servicios de Seguros:"}<br />
               <span className="text-white/90">{isEn ? "Auto, Home, Renters." : "Auto, Hogar, Inquilinos."}</span>
             </h1>
-            <p className="text-xl sm:text-2xl text-white/80 mb-6 sm:mb-8" style={{ textShadow: "0 2px 6px rgba(0,0,0,0.4)" }}>
+            <p className="text-base sm:text-2xl text-white/80 mb-6 sm:mb-8" style={{ textShadow: "0 2px 6px rgba(0,0,0,0.4)" }}>
               {isEn ? "Protection Made Simple." : "Protecci\u00F3n Simplificada."}
             </p>
             <Button
