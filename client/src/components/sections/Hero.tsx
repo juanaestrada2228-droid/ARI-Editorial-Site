@@ -20,7 +20,7 @@ export function Hero() {
   const imageScale = useTransform(scrollYProgress, [0, 1], [1.05, 1]);
 
   return (
-    <section ref={sectionRef} className="relative min-h-[50vh] md:h-[75vh] overflow-hidden">
+    <section ref={sectionRef} className="relative h-[70vh] md:h-[85vh] overflow-hidden">
       <motion.div 
         className="absolute inset-[-10%] bg-cover bg-center"
         style={{ y: imageY, scale: imageScale, backgroundImage: `url(${heroBg})` }}
@@ -29,7 +29,7 @@ export function Hero() {
         aria-label="Dallas Texas Downtown Skyline"
       />
       <div className="absolute inset-0 bg-[#1D428A]/55" />
-      <div className="relative z-20 min-h-[50vh] md:h-[75vh] flex items-center justify-center">
+      <div className="relative z-20 h-[70vh] md:h-[85vh] flex items-center justify-center pt-24 md:pt-0">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
