@@ -22,11 +22,11 @@ export default function About() {
     <div className="min-h-screen bg-white">
       <Navbar />
       {/* Hero Section - Our Story */}
-      <section className="relative min-h-[55vh] md:min-h-[60vh] overflow-hidden flex items-center">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')]" style={{ backgroundSize: "cover", backgroundPosition: "center bottom" }} />
+      <section className="relative min-h-[55vh] md:min-h-[65vh] md:min-h-[500px] overflow-hidden flex flex-col items-center justify-center">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-bottom md:bg-[center_10%]" />
         <div className="absolute inset-0 bg-[#1D428A]/60" />
         
-        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-40 md:pt-0 pb-40 sm:pb-48">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-40 md:pt-20 pb-40 sm:pb-48">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
