@@ -41,10 +41,10 @@ export function Navbar() {
           <div className="text-sm">
             {language === "en" ? <>Serving families across<br className="sm:hidden" /> Dallas-Fort Worth</> : <>Sirviendo a familias en<br className="sm:hidden" /> Dallas-Fort Worth</>}
           </div>
-          <div data-testid="text-phone" className="text-sm font-medium flex items-center gap-2">
+          <a href="tel:+14699514145" data-testid="text-phone" className="text-sm font-medium flex items-center gap-2 hover:text-white/80 transition-colors">
             <Phone className="w-4 h-4" />
             (469) 951-4145
-          </div>
+          </a>
         </div>
       </div>
       <div className="bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300 shadow-sm">
