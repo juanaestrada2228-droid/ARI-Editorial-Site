@@ -57,8 +57,8 @@ export default function LifeInsurance() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               data-testid="card-life-term"
-              className="rounded-[3rem] overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              className="rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-2 flex flex-col"
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <div className="bg-[#0F2A5C] py-4 px-8 flex items-center gap-3 justify-center">
                 <FileCheck className="w-5 h-5 text-white" />
@@ -100,8 +100,8 @@ export default function LifeInsurance() {
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
               data-testid="card-life-whole"
-              className="rounded-[3rem] overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              className="rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-2 flex flex-col"
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <div className="bg-[#0F2A5C] py-4 px-8 flex items-center gap-3 justify-center">
                 <Shield className="w-5 h-5 text-white" />
@@ -142,8 +142,8 @@ export default function LifeInsurance() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               data-testid="card-life-iul"
-              className="rounded-[3rem] overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              className="rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-2 flex flex-col"
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <div className="bg-[#0F2A5C] py-4 px-8 flex items-center gap-3 justify-center">
                 <TrendingUp className="w-5 h-5 text-white" />
@@ -185,8 +185,8 @@ export default function LifeInsurance() {
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
               data-testid="card-life-final"
-              className="rounded-[3rem] overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              className="rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-2 flex flex-col"
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <div className="bg-[#0F2A5C] py-4 px-8 flex items-center gap-3 justify-center">
                 <Heart className="w-5 h-5 text-white" />
@@ -228,8 +228,8 @@ export default function LifeInsurance() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             data-testid="card-life-annuities"
-            className="mt-8 rounded-[3rem] overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 flex flex-col"
-            style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+            className="mt-8 rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-2 flex flex-col"
+            style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
           >
             <div className="bg-[#0F2A5C] py-4 px-8 flex items-center gap-3 justify-center">
               <Landmark className="w-5 h-5 text-white" />

@@ -99,7 +99,7 @@ export default function Services() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <img src={pexels_borta_2790256_30832649} alt="Auto Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
@@ -115,7 +115,7 @@ export default function Services() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               className="p-10 lg:p-16 flex items-center justify-center bg-white rounded-[3rem] overflow-hidden order-2 lg:order-1 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
-              style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+              style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
             >
               <img src={pexels_binyaminmellish_186077} alt="Home Insurance" className="w-full h-[300px] object-cover rounded-[2rem]" />
             </motion.div>
@@ -172,7 +172,7 @@ export default function Services() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="bg-white rounded-[3rem] overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
-            style={{ boxShadow: "0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.03)" }}
+            style={{ boxShadow: "0 10px 15px -3px rgba(29,66,138,0.15), 0 25px 50px -12px rgba(29,66,138,0.12), 0 0 0 1px rgba(29,66,138,0.05)" }}
           >
             <div className="grid lg:grid-cols-2">
               <div className="p-10 lg:p-16">
