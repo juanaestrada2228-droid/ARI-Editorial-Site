@@ -22,7 +22,7 @@ export function Hero() {
   return (
     <section ref={sectionRef} className="relative min-h-[95vh] md:h-screen overflow-hidden">
       <motion.div 
-        className="absolute inset-[-10%] bg-[length:180%] md:bg-[length:180%] bg-[center_75%]"
+        className="absolute inset-[-10%] bg-[length:270%] md:bg-[length:180%] bg-[center_75%]"
         style={{ y: imageY, scale: imageScale, backgroundImage: `url(${heroBg})` }}
         transition={{ ease: "easeOut" }}
         role="img"
