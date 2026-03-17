@@ -42,7 +42,7 @@ export function Hero() {
           </h1>
           
           <div data-testid="text-hero-subtitle" className="max-w-4xl mb-8 md:mb-10">
-            <p className="sm:text-lg md:text-xl text-white/80 font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] text-[26px]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
+            <p className="sm:text-lg md:text-xl text-white/80 font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] text-[27px]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
               {t("hero_subtitle")}
             </p>
             <p className="text-base sm:text-lg md:text-xl text-white/80 font-bold leading-relaxed mt-4 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
