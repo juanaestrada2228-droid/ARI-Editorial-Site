@@ -40,8 +40,8 @@ export function Footer() {
              <h4 className="font-bold mb-6">Connect</h4>
              <ul className="space-y-4 text-sm text-primary-foreground/70">
                <li>
-                 <a href="mailto:info@ariinsuranceservices.com" className="text-white hover:text-[#C82333] transition-colors">
-                   info@ariinsuranceservices.com
+                 <a href="mailto:jorge@allriskinsured.com" className="text-white hover:text-[#C82333] transition-colors">
+                   jorge@allriskinsured.com
                  </a>
                </li>
                <li>
