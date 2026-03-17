@@ -1,4 +1,3 @@
-import { Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
 import logo from "@assets/Untitled_design_(31)_1767312182433.png";
 
 import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
@@ -22,36 +21,35 @@ export function Footer() {
           <div>
             <h4 className="font-bold mb-6">Products</h4>
             <ul className="space-y-4 text-sm text-primary-foreground/70">
-              <li><a href="#" className="hover:text-white transition-colors">Home Insurance</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Auto Insurance</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Life Insurance</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Renters Insurance</a></li>
+              <li><a href="/services#home" className="hover:text-[#C82333] transition-colors">Home Insurance</a></li>
+              <li><a href="/services#auto" className="hover:text-[#C82333] transition-colors">Auto Insurance</a></li>
+              <li><a href="/life-insurance" className="hover:text-[#C82333] transition-colors">Life Insurance</a></li>
+              <li><a href="/services#renters" className="hover:text-[#C82333] transition-colors">Renters Insurance</a></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-bold mb-6">Company</h4>
             <ul className="space-y-4 text-sm text-primary-foreground/70">
-              <li><a href="#" className="hover:text-white transition-colors">About Us</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Careers</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Contact</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">Privacy Policy</a></li>
+              <li><a href="/about" className="hover:text-[#C82333] transition-colors">About Us</a></li>
+              <li><a href="/#contact" className="hover:text-[#C82333] transition-colors">Contact</a></li>
             </ul>
           </div>
 
           <div>
              <h4 className="font-bold mb-6">Connect</h4>
-             <div className="flex gap-4">
-               <a href="#" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-accent transition-colors">
-                 <Linkedin className="w-5 h-5" />
-               </a>
-               <a href="#" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-accent transition-colors">
-                 <Twitter className="w-5 h-5" />
-               </a>
-               <a href="#" className="w-10 h-10 rounded-full bg-primary-foreground/10 flex items-center justify-center hover:bg-accent transition-colors">
-                 <Instagram className="w-5 h-5" />
-               </a>
-             </div>
+             <ul className="space-y-4 text-sm text-primary-foreground/70">
+               <li>
+                 <a href="mailto:info@ariinsuranceservices.com" className="text-white hover:text-[#C82333] transition-colors">
+                   info@ariinsuranceservices.com
+                 </a>
+               </li>
+               <li>
+                 <a href="tel:+14699514145" className="text-white hover:text-[#C82333] transition-colors">
+                   (469) 951-4145
+                 </a>
+               </li>
+             </ul>
           </div>
         </div>
 
