@@ -4,7 +4,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
-import { X, Loader2, Lock, CheckCircle } from "lucide-react";
+import { X, Loader2, Lock, CheckCircle, Calendar } from "lucide-react";
 
 interface AppointmentModalProps {
   isOpen: boolean;
@@ -55,6 +55,7 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
       });
 
       setIsSuccess(true);
+      window.open("https://calendar.app.google/22sg9MK8UexEBpfL9", "_blank");
     } catch (error) {
       console.error("Error submitting form:", error);
     } finally {
@@ -102,15 +103,25 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
               </h4>
               <p className="text-gray-600 max-w-xs">
                 {isEn
-                  ? "We've received your information. A member of our team will reach out to you shortly."
-                  : "Hemos recibido su información. Un miembro de nuestro equipo se comunicará con usted pronto."}
+                  ? "We've received your information. Now select a time that works for you!"
+                  : "Hemos recibido su información. ¡Ahora seleccione un horario que le convenga!"}
               </p>
+              <a
+                href="https://calendar.app.google/22sg9MK8UexEBpfL9"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="button-calendar-redirect"
+                className="mt-2 w-full h-14 flex items-center justify-center gap-3 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-base transition-all hover:scale-[1.02] shadow-lg"
+              >
+                <Calendar className="w-5 h-5" />
+                {isEn ? "Step 2: Select Your Time on Google Calendar" : "Paso 2: Seleccione su Horario en Google Calendar"}
+              </a>
               <Button
                 onClick={handleClose}
                 data-testid="button-modal-done"
-                className="mt-4 h-12 px-10 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-base transition-all hover:scale-[1.02]"
+                className="mt-2 h-10 px-8 bg-gray-100 hover:bg-gray-200 text-gray-600 font-medium rounded-full text-sm transition-all"
               >
-                {isEn ? "Done" : "Listo"}
+                {isEn ? "Close" : "Cerrar"}
               </Button>
               <div className="flex items-center justify-center gap-2 pt-2">
                 <Lock className="w-4 h-4 text-[#1D428A]" />
