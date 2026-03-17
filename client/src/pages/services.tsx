@@ -25,27 +25,33 @@ export default function Services() {
       <section className="relative min-h-[55vh] md:min-h-[65vh] md:min-h-[500px] overflow-hidden flex flex-col items-center justify-center">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-bottom md:bg-[center_10%]" />
         <div className="absolute inset-0 bg-[#1D428A]/80" />
-        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-40 md:pt-20 pb-16 sm:pb-24">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-44 md:pt-32 pb-16 sm:pb-24">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="max-w-2xl"
+            className="max-w-3xl"
           >
             <h1 data-testid="text-services-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
-              {isEn ? "Insurance Services:" : "Servicios de Seguros:"}<br />
-              <span className="text-white/90">{isEn ? "Auto, Home, Renters." : "Auto, Hogar, Inquilinos."}</span>
+              {isEn ? "Our Insurance Solutions" : "Nuestras Soluciones de Seguros"}
             </h1>
-            <p className="text-base sm:text-2xl text-white/80 mb-6 sm:mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
+            <p className="text-base sm:text-2xl text-white/80 mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
               {isEn ? "Protection Made Simple." : "Protecci\u00F3n Simplificada."}
             </p>
-            <Button
-              onClick={openModal}
-              data-testid="button-hero-appointment"
-              className="h-14 px-8 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-transform hover:scale-105"
-            >
-              {isEn ? "Make an Appointment" : "Hacer una Cita"}
-            </Button>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+              <a href="/life-insurance" data-testid="button-nav-life" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+                {isEn ? "Life" : "Vida"}
+              </a>
+              <a href="/services#home" data-testid="button-nav-home" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+                {isEn ? "Home" : "Hogar"}
+              </a>
+              <a href="/services#auto" data-testid="button-nav-auto" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+                {isEn ? "Auto" : "Auto"}
+              </a>
+              <a href="/services#renters" data-testid="button-nav-renters" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+                {isEn ? "Renters" : "Inquilinos"}
+              </a>
+            </div>
           </motion.div>
         </div>
       </section>

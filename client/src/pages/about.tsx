@@ -26,7 +26,7 @@ export default function About() {
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1920')] bg-cover bg-bottom md:bg-[center_10%]" />
         <div className="absolute inset-0 bg-[#1D428A]/60" />
         
-        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-40 md:pt-20 pb-40 sm:pb-48">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl relative z-10 pt-44 md:pt-32 pb-40 sm:pb-48">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
