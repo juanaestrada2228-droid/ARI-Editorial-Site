@@ -131,8 +131,8 @@ export function Navbar() {
             </Button>
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="w-12 h-12">
-                  <Menu className="w-9 h-9 text-[#1D428A]" />
+                <Button variant="ghost" size="icon" className="w-14 h-14">
+                  <Menu className="w-10 h-10 text-[#1D428A]" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right">
