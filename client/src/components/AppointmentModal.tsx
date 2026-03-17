@@ -187,8 +187,8 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
                   />
                   <label htmlFor="modal-opt-out" className="text-xs text-gray-500 leading-relaxed cursor-pointer">
                     {isEn 
-                      ? "Check this box if you do not wish to receive marketing emails and blog updates from ARI Insurance."
-                      : "Marque esta casilla si no desea recibir correos de marketing y actualizaciones de blog de ARI Insurance."}
+                      ? "By not checking the box, I agree to be opted in by default to receive related blogs updates, marketing best practices from ARI Insurance."
+                      : "Al no marcar la casilla, acepto estar incluido por defecto para recibir actualizaciones de blogs y mejores prácticas de marketing de ARI Insurance."}
                   </label>
                 </div>
 
