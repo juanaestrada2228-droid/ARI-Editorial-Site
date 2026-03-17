@@ -6,8 +6,8 @@ const testimonials = [
   {
     id: 1,
     rating: 5,
-    textEn: "I've been with Jorge and ARI Insurance since 2005. He has always been a great agent to me and my family. When I had an accident, Jorge took care of everything immediately. I've been a faithful customer because they always provide a great service to the community.",
-    textEs: "He estado con Jorge y ARI Insurance desde 2005. Siempre ha sido un excelente agente para mí y mi familia. Cuando tuve un accidente, Jorge se encargó de todo inmediatamente. He sido un cliente fiel porque siempre brindan un excelente servicio a la comunidad.",
+    textEn: "I've known Mr. Urrutia for over 10 years and I can say he is a trustworthy, honest, educated, and pleasant person. He is very patient because he understands his clients' needs—for him, it's not just about selling a policy. He explains coverage benefits in a clear and understandable way, making communication much easier as a bilingual person. If he receives a message or a call, he always responds as soon as possible. When I purchased my final expense policy, I told my daughter that if I were to pass away, the first thing she should do is call him so he can help her with all the procedures.",
+    textEs: "Conozco al Sr. Urrutia desde hace más de 10 años y puedo decir que es una persona confiable, honesta, educada y agradable. Es muy paciente porque entiende las necesidades de sus clientes; para él, no se trata solo de vender una póliza. Explica los beneficios de las coberturas de una manera clara y entendible, facilitando mucho la comunicación al ser una persona bilingüe. Si recibe un mensaje o una llamada, siempre responde a la brevedad posible. Cuando adquirí mi póliza de gastos funerarios, le comenté a mi hija que, en caso de fallecer, lo primero que debería hacer es llamarlo a él para que la ayude con todos los procedimientos.",
     author: "Maurice R.",
     location: "Dallas, TX",
     initials: "MR",
