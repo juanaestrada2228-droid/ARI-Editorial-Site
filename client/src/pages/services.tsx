@@ -30,7 +30,7 @@ export default function Services() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="max-w-3xl"
+            className="max-w-3xl mx-auto text-center"
           >
             <h1 data-testid="text-services-title" className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4 sm:mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
               {isEn ? "Our Insurance Solutions" : "Nuestras Soluciones de Seguros"}
@@ -38,7 +38,7 @@ export default function Services() {
             <p className="text-base sm:text-2xl text-white/80 mb-8 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]" style={{ textShadow: "0 2px 10px rgba(0,0,0,0.8)" }}>
               {isEn ? "Protection Made Simple." : "Protecci\u00F3n Simplificada."}
             </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 max-w-xl mx-auto">
               <a href="/life-insurance" data-testid="button-nav-life" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
                 {isEn ? "Life" : "Vida"}
               </a>
