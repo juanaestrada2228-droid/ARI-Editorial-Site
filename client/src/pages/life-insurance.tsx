@@ -35,7 +35,7 @@ export default function LifeInsurance() {
               data-testid="button-life-hero-appointment"
               className="h-14 px-8 bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-lg transition-transform hover:scale-105"
             >
-              {isEn ? "Make an Appointment" : "Hacer una Cita"}
+              {isEn ? "Get a Free Quote" : "Obtener Cotización Gratis"}
             </Button>
           </motion.div>
         </div>
