@@ -4,6 +4,7 @@ import { Menu, Phone, Globe, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { Link } from "wouter";
 import { useLanguage } from "@/lib/LanguageContext";
+import { AppointmentModal } from "@/components/AppointmentModal";
 
 
 import Untitled__1920_x_800_px___1_ from "@assets/Untitled (1920 x 800 px) (1).png";
@@ -13,6 +14,7 @@ import Untitled__1920_x_800_px___2_ from "@assets/Untitled (1920 x 800 px) (2).p
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
   const isEn = language === "en";
 
@@ -32,6 +34,7 @@ export function Navbar() {
   ];
 
   return (
+    <>
     <nav className="fixed top-0 w-full z-50">
       <div className="text-white py-2 px-6 bg-[#c82333]">
         <div className="container mx-auto flex justify-between items-center">
@@ -107,7 +110,11 @@ export function Navbar() {
               <span className="font-bold text-xs">{language === "en" ? "Spanish" : "English"}</span>
             </Button>
             
-            <Button data-testid="button-get-quote" className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full px-6 font-semibold shadow-lg shadow-[#C82333]/20 transition-all hover:scale-105">
+            <Button
+              onClick={() => setIsModalOpen(true)}
+              data-testid="button-get-quote"
+              className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full px-6 font-semibold shadow-lg shadow-[#C82333]/20 transition-all hover:scale-105"
+            >
               {t("nav_quote")}
             </Button>
           </div>
@@ -164,7 +171,10 @@ export function Navbar() {
                       </a>
                     )
                   ))}
-                  <Button className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full w-full">
+                  <Button
+                    onClick={() => { setIsOpen(false); setIsModalOpen(true); }}
+                    className="bg-[#C82333] hover:bg-[#a91d2a] text-white rounded-full w-full"
+                  >
                     {t("nav_quote")}
                   </Button>
                 </div>
@@ -174,5 +184,7 @@ export function Navbar() {
         </div>
       </div>
     </nav>
+    <AppointmentModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+    </>
   );
 }
