@@ -55,7 +55,7 @@ export function Footer() {
 
         <div className="flex flex-col md:flex-row justify-between items-center text-xs text-primary-foreground/40">
           <p>&copy; {new Date().getFullYear()} ARI Insurance Services LLC. All rights reserved.</p>
-          <p className="mt-2 md:mt-0">Business License number: 0D04056</p>
+          <p className="mt-2 md:mt-0">Business License number: 3423649</p>
         </div>
       </div>
     </footer>
