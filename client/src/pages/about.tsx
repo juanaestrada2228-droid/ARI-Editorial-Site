@@ -214,7 +214,7 @@ export default function About() {
         </div>
       </section>
       <section className="py-20 bg-[#deeeff]">
-        <div className="container mx-auto px-6 max-w-7xl">
+        <div className="container mx-auto px-2 sm:px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -237,7 +237,7 @@ export default function About() {
               src={Untitled__1920_x_800_px___5_}
               alt={isEn ? "Our Trusted Insurance Partners" : "Nuestros Socios de Seguros de Confianza"}
               data-testid="img-carrier-logos"
-              className="w-full h-auto object-contain min-w-[320px]"
+              className="w-full h-auto object-contain min-h-[180px] sm:min-h-[250px]"
             />
           </motion.div>
         </div>
