@@ -217,7 +217,7 @@ export default function About() {
           </motion.div>
         </div>
       </section>
-      <section className="py-20 bg-[#deeeff]">
+      <section className="py-20 bg-[#deeeff] ml-[0px] mr-[0px] pl-[0px] pr-[0px] pt-[40px] pb-[40px] mt-[-7px] mb-[-7px]">
         <div className="container mx-auto px-2 sm:px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
