@@ -10,6 +10,8 @@ import founderImg from "@assets/generated_images/professional_portrait_of_insura
 import carrierLogos from "@assets/Untitled_(1920_x_800_px)_(4)_1772052921619.png";
 
 import Untitled__1920_x_800_px___5_ from "@assets/Untitled (1920 x 800 px) (5).png";
+import carrierLogosMobile from "@assets/Untitled_(1920_x_800_px)_(6)_1773844870233.png";
+import carrierLogosDesktop from "@assets/Untitled_(1920_x_800_px)_(4)_1773844880875.png";
 
 import WhatsApp_Image_2026_02_27_at_4_51_17_PM from "@assets/WhatsApp Image 2026-02-27 at 4.51.17 PM.jpeg";
 
@@ -236,10 +238,16 @@ export default function About() {
             className="w-full"
           >
             <img
-              src={Untitled__1920_x_800_px___6__removebg_preview}
+              src={carrierLogosMobile}
               alt={isEn ? "Our Trusted Insurance Partners" : "Nuestros Socios de Seguros de Confianza"}
-              data-testid="img-carrier-logos"
-              className="w-full h-auto object-contain min-h-[180px] sm:min-h-[250px]"
+              data-testid="img-carrier-logos-mobile"
+              className="w-full h-auto object-contain min-h-[180px] sm:hidden"
+            />
+            <img
+              src={carrierLogosDesktop}
+              alt={isEn ? "Our Trusted Insurance Partners" : "Nuestros Socios de Seguros de Confianza"}
+              data-testid="img-carrier-logos-desktop"
+              className="w-full h-auto object-contain min-h-[250px] hidden sm:block"
             />
           </motion.div>
         </div>
