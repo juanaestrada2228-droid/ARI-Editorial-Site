@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/lib/LanguageContext";
 import { Link } from "wouter";
 import rentersImg from "@assets/4_1773928776407.png";
-import lifeImg from "@assets/Untitled_design_(37)_1769036487320.png";
+import lifeImg from "@assets/3_1773928978740.png";
 import autoImg from "@assets/Untitled_design_(34)_1768446089561.png";
 import homeImg from "@assets/Untitled_design_(38)_1769036548285.png";
 
