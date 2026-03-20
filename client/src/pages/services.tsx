@@ -55,7 +55,7 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-      <section id="auto" className="py-20 scroll-mt-32 bg-[#e8f4fc]">
+      <section id="auto" className="py-20 scroll-mt-32 bg-[#dcdee3]">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div
