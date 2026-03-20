@@ -117,8 +117,20 @@ const translations = {
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
+function detectInitialLanguage(): Language {
+  const saved = localStorage.getItem("ari_language");
+  if (saved === "en" || saved === "es") return saved;
+  const browser = navigator.language || "";
+  return browser.toLowerCase().startsWith("es") ? "es" : "en";
+}
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Language>("en");
+  const [language, setLanguageState] = useState<Language>(detectInitialLanguage);
+
+  const setLanguage = (lang: Language) => {
+    localStorage.setItem("ari_language", lang);
+    setLanguageState(lang);
+  };
 
   const t = (key: string) => {
     return translations[language][key as keyof typeof translations["en"]] || key;
