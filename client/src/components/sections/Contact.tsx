@@ -106,7 +106,7 @@ export function Contact() {
               </div>
               <div className="h-1 bg-[#C82333]/60" />
               
-              <div className="p-10 flex flex-col justify-between items-center flex-1 bg-[#c8d7f7]">
+              <div className="p-10 flex flex-col justify-between items-center flex-1 bg-[#dcdee3]">
                 {isSuccess ? (
                   <motion.div
                     initial={{ opacity: 0, scale: 0.8 }}
