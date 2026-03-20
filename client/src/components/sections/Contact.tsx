@@ -80,6 +80,17 @@ export function Contact() {
       </div>
       <div className="bg-[#E8EDF3] py-12">
         <div className="container mx-auto px-6 max-w-7xl">
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center text-gray-600 mb-10 max-w-xl mx-auto text-[19px]"
+          >
+            {isEn
+              ? <>Feel free to ask! Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+              : <>¡No dude en preguntar! Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
+          </motion.p>
+
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
             
             <motion.div
