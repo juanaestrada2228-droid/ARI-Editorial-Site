@@ -87,8 +87,8 @@ export function Contact() {
             className="text-center text-gray-600 mb-10 max-w-xl mx-auto text-[19px]"
           >
             {isEn
-              ? <>Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
-              : <>Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
+              ? <>Let's find <span className="text-[#C82333] font-semibold">the best rate</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+              : <>Encontremos <span className="text-[#C82333] font-semibold">la mejor tarifa</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
           </motion.p>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">

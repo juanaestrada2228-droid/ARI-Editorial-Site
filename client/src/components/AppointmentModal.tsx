@@ -133,8 +133,8 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
             <>
               <p className="text-sm text-gray-600 mb-6 max-w-xs">
                 {isEn 
-                  ? <>Let's find <span className="text-[#C82333] font-semibold">the best choice</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
-                  : <>Encontremos <span className="text-[#C82333] font-semibold">la mejor opción</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
+                  ? <>Let's find <span className="text-[#C82333] font-semibold">the best rate</span> to keep you <span className="text-[#C82333] font-semibold">safe and secure</span>.</>
+                  : <>Encontremos <span className="text-[#C82333] font-semibold">la mejor tarifa</span> para mantenerlo <span className="text-[#C82333] font-semibold">seguro y protegido</span>.</>}
               </p>
 
               <form onSubmit={handleSubmit} className="space-y-4 w-full">
