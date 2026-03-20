@@ -54,11 +54,10 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
         }),
       });
 
-      setIsSuccess(true);
-      window.open("https://calendar.app.google/22sg9MK8UexEBpfL9", "_blank");
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      window.location.href = "https://calendar.app.google/22sg9MK8UexEBpfL9";
     } catch (error) {
       console.error("Error submitting form:", error);
-    } finally {
       setIsSubmitting(false);
     }
   };
@@ -201,7 +200,7 @@ export function AppointmentModal({ isOpen, onClose }: AppointmentModalProps) {
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">
                       <Loader2 className="w-5 h-5 animate-spin" />
-                      {isEn ? "Sending..." : "Enviando..."}
+                      {isEn ? "Saving... Opening Calendar" : "Guardando... Abriendo Calendario"}
                     </span>
                   ) : (
                     isEn ? "Schedule Call" : "Programar Llamada"
