@@ -55,7 +55,6 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-
       <section id="auto" className="py-20 scroll-mt-32 bg-[#e8f4fc]">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -112,7 +111,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       <section id="home" className="py-20 bg-white scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -170,8 +168,7 @@ export default function Services() {
           </div>
         </div>
       </section>
-
-      <section id="renters" className="py-20 bg-[#FECDD3] scroll-mt-32">
+      <section id="renters" className="py-20 scroll-mt-32 bg-[#0d1e3f]">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -224,7 +221,6 @@ export default function Services() {
           </motion.div>
         </div>
       </section>
-
       <Footer />
       <AppointmentModal isOpen={isModalOpen} onClose={closeModal} />
     </div>
