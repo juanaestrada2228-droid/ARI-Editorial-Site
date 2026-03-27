@@ -10,8 +10,8 @@ import founderImg from "@assets/generated_images/professional_portrait_of_insura
 import carrierLogos from "@assets/Untitled_(1920_x_800_px)_(4)_1772052921619.png";
 
 import Untitled__1920_x_800_px___5_ from "@assets/Untitled (1920 x 800 px) (5).png";
-import carrierLogosMobile from "@assets/Untitled__1920_x_800_px___6_-removebg-preview_1773844994278.png";
-import carrierLogosDesktop from "@assets/Untitled_(1920_x_800_px)_(5)_1773845002690.png";
+import carrierLogosMobile from "@assets/Untitled__1920_x_800_px___9_-removebg-preview_1774649841306.png";
+import carrierLogosDesktop from "@assets/Untitled__1920_x_800_px___8_-removebg-preview_1774649841305.png";
 
 import WhatsApp_Image_2026_02_27_at_4_51_17_PM from "@assets/WhatsApp Image 2026-02-27 at 4.51.17 PM.jpeg";
 
