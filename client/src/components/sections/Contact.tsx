@@ -275,7 +275,7 @@ export function Contact() {
                         </p>
                         <p className="mt-3">
                           <span className="font-bold text-[#1D428A]">
-                            {isEn ? "Active Business License (3423649)" : "Licencia Comercial Activa (3423649)"}
+                            {isEn ? "Life, Accident, Health & HMO (3423649)" : "Vida, Accidentes, Salud y HMO (3423649)"}
                           </span>{" "}
                           <span className="text-gray-700">
                             {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
