@@ -65,7 +65,7 @@ export function Testimonials() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="relative bg-[#E8F4FC] p-8 rounded-3xl shadow-sm hover:shadow-lg transition-all duration-300"
+              className="relative p-8 rounded-3xl shadow-sm hover:shadow-lg transition-all duration-300 bg-[#033651]"
             >
               {/* Quote icon top-left */}
               <Quote className="absolute top-6 left-6 w-6 h-6 text-[#C82333] opacity-60 rotate-180" />
