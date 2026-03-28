@@ -160,7 +160,7 @@ export default function About() {
                 transition={{ delay: 0.3 }}
                 className="flex flex-col items-center z-10 md:flex-1"
               >
-                <div className="w-24 h-24 md:w-28 md:h-28 rounded-full flex items-center justify-center shadow-lg border-4 border-white bg-[#4e1c19]">
+                <div className="w-24 h-24 md:w-28 md:h-28 rounded-full flex items-center justify-center shadow-lg border-4 border-white bg-[#a1a2a6]">
                   <CheckCircle2 className="w-10 h-10 text-[#C82333]" />
                 </div>
                 <h3 className="font-bold text-[#1D428A] text-lg mt-4">{isEn ? "Recommend Wisely" : "Recomendar Sabiamente"}</h3>
