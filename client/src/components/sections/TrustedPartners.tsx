@@ -9,7 +9,7 @@ export function TrustedPartners() {
 
   return (
     <section className="py-12 bg-[#f3f4f6]">
-      <div className="container mx-auto px-6 max-w-7xl">
+      <div className="container mx-auto px-6 max-w-7xl text-[#515354]">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
