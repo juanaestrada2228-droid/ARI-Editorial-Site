@@ -278,7 +278,7 @@ export function Contact() {
                             {isEn ? "Life, Accident, Health & HMO (3423649)" : "Vida, Accidentes, Salud y HMO (3423649)"}
                           </span>{" "}
                           <span className="text-gray-700">
-                            {isEn ? "backs every policy we provide." : "respalda cada póliza que proporcionamos."}
+                            {isEn ? "b" : "respalda cada póliza que proporcionamos."}
                           </span>
                         </p>
                       </div>
