@@ -85,7 +85,7 @@ export function Testimonials() {
                 </div>
 
                 {/* Quote Text */}
-                <p data-testid={`text-testimonial-${item.id}`} className="text-gray-700 text-base leading-relaxed mb-8 whitespace-pre-line">
+                <p data-testid={`text-testimonial-${item.id}`} className="text-base leading-relaxed mb-8 whitespace-pre-line text-[#ffffff]">
                   "{isEn ? item.textEn : item.textEs}"
                 </p>
 
