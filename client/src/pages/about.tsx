@@ -126,7 +126,7 @@ export default function About() {
                 transition={{ delay: 0.1 }}
                 className="flex flex-col items-center z-10 md:flex-1"
               >
-                <div className="w-24 h-24 md:w-28 md:h-28 rounded-full flex items-center justify-center shadow-lg border-4 border-white bg-[#133c21] text-[#9cf0b0]">
+                <div className="w-24 h-24 md:w-28 md:h-28 rounded-full flex items-center justify-center shadow-lg border-4 border-white text-[#9cf0b0] bg-[#c82333]">
                   <MessageSquare className="w-10 h-10 text-[#1D428A]" />
                 </div>
                 <h3 className="font-bold text-[#1D428A] text-lg mt-4">{isEn ? "Listen First" : "Escuchar Primero"}</h3>
