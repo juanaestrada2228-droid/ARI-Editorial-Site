@@ -91,7 +91,7 @@ export function Testimonials() {
 
                 {/* Author Footer */}
                 <div className="flex items-center gap-4 pt-4 border-t border-[#1D428A]/10">
-                  <div className="w-12 h-12 rounded-full bg-[#1D428A] flex items-center justify-center text-white font-bold text-sm">
+                  <div className="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-sm bg-[#0d1e3f]">
                     {item.initials}
                   </div>
                   <div>
