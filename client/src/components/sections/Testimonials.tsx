@@ -95,7 +95,7 @@ export function Testimonials() {
                     {item.initials}
                   </div>
                   <div>
-                    <div data-testid={`text-author-${item.id}`} className="font-bold text-[#1D428A]">{item.author}</div>
+                    <div data-testid={`text-author-${item.id}`} className="font-bold text-[#c82333]">{item.author}</div>
                     <div className="text-sm text-slate-500">{item.location}</div>
                   </div>
                 </div>
