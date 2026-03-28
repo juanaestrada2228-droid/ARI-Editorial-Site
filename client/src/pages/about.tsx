@@ -203,13 +203,13 @@ export default function About() {
               </div>
               
               <div className="bg-[#F8FAFC] p-10 md:p-16 flex items-center justify-center">
-                <blockquote className="text-center max-w-md">
+                <blockquote className="text-left md:text-center max-w-md w-full">
                   <p className="text-2xl md:text-3xl font-serif italic text-[#1D428A] leading-relaxed">
                     {isEn
                       ? "\u201CAt ARI Insurance Services, you\u2019re working directly with someone who takes your protection seriously.\u201D"
                       : "\u201CEn ARI Insurance Services, usted trabaja directamente con alguien que se toma su protecci\u00F3n en serio.\u201D"}
                   </p>
-                  <div className="mt-6 w-16 h-1 bg-[#C82333] mx-auto rounded-full" />
+                  <div className="mt-6 w-16 h-1 bg-[#C82333] md:mx-auto rounded-full" />
                   <p className="mt-4 text-sm font-semibold text-[#1D428A] uppercase tracking-wider">— Jorge Urrutia</p>
                 </blockquote>
               </div>
