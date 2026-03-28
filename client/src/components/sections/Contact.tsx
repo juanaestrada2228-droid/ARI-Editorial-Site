@@ -277,9 +277,6 @@ export function Contact() {
                           <span className="font-bold text-[#1D428A] block">
                             {isEn ? "Life, Accident, Health & HMO (3423649)" : "Vida, Accidentes, Salud y HMO (3423649)"}
                           </span>
-                          <span className="font-bold text-[#1D428A] block">
-                            {isEn ? "Personal Lines Prop and Cas (3302408)" : "Líneas Personales Prop y Cas (3302408)"}
-                          </span>
                         </p>
                       </div>
                     </div>
