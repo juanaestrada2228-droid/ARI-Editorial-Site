@@ -21,8 +21,8 @@ export function TrustedPartners() {
           </h2>
           <p className="font-sans text-lg max-w-2xl mx-auto mt-2 text-[#1D428A] font-normal">
             {isEn
-              ? "As an independent agency, we work with multiple top-rated insurance carriers to compare options and find the best rate for you."
-              : "Como agencia independiente, trabajamos con múltiples aseguradoras de primera categoría para comparar opciones y encontrar la mejor tarifa para usted."}
+              ? <>As an independent agency, we work with multiple top-rated insurance carriers to <span className="font-bold">compare options</span> and <span className="font-bold" style={{ textDecoration: "underline", textDecorationColor: "#C82333", textDecorationThickness: "3px", textUnderlineOffset: "3px" }}>find the best rate for you</span>.</>
+              : <>Como agencia independiente, trabajamos con múltiples aseguradoras de primera categoría para <span className="font-bold">comparar opciones</span> y <span className="font-bold" style={{ textDecoration: "underline", textDecorationColor: "#C82333", textDecorationThickness: "3px", textUnderlineOffset: "3px" }}>encontrar la mejor tarifa para usted</span>.</>}
           </p>
         </motion.div>
 
