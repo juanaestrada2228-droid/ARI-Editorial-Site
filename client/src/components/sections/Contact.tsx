@@ -274,11 +274,11 @@ export function Contact() {
                             : "ARI Insurance opera legalmente, cumple con las regulaciones de la industria y garantiza la confianza del consumidor."}
                         </p>
                         <p className="mt-3">
-                          <span className="font-bold text-[#1D428A]">
+                          <span className="font-bold text-[#1D428A] block">
                             {isEn ? "Life, Accident, Health & HMO (3423649)" : "Vida, Accidentes, Salud y HMO (3423649)"}
-                          </span>{" "}
-                          <span className="text-gray-700">
-                            {isEn ? "b" : "respalda cada póliza que proporcionamos."}
+                          </span>
+                          <span className="font-bold text-[#1D428A] block">
+                            {isEn ? "Personal Lines Prop and Cas (3302408)" : "Líneas Personales Prop y Cas (3302408)"}
                           </span>
                         </p>
                       </div>
