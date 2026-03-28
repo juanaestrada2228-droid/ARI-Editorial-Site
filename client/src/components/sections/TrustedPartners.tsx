@@ -19,7 +19,11 @@ export function TrustedPartners() {
           <h2 className="text-3xl md:text-4xl font-bold text-[#1D428A] mb-4">
             {isEn ? "Our Trusted Partners" : "Nuestros Socios de Confianza"}
           </h2>
-          <div className="w-20 h-1 bg-[#C82333] mx-auto rounded-full" />
+          <p className="text-[#1D428A] font-sans text-lg max-w-2xl mx-auto mt-2">
+            {isEn
+              ? "As an independent agency, we work with multiple top-rated insurance carriers to compare options and find the best rate for you."
+              : "Como agencia independiente, trabajamos con múltiples aseguradoras de primera categoría para comparar opciones y encontrar la mejor tarifa para usted."}
+          </p>
         </motion.div>
 
         <motion.div
@@ -41,17 +45,6 @@ export function TrustedPartners() {
           />
         </motion.div>
 
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.2 }}
-          className="text-center text-[#1D428A] font-sans text-lg max-w-2xl mx-auto mt-10"
-        >
-          {isEn
-            ? "As an independent agency, we work with multiple top-rated insurance carriers to compare options and find the best rate for you."
-            : "Como agencia independiente, trabajamos con múltiples aseguradoras de primera categoría para comparar opciones y encontrar la mejor tarifa para usted."}
-        </motion.p>
       </div>
     </section>
   );
