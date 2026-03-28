@@ -53,7 +53,7 @@ export default function About() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col gap-8 bg-[#e8f4fc]"
+            className="rounded-3xl shadow-xl p-8 md:p-12 flex flex-col gap-8 bg-[#dcdee3]"
           >
             <div className="flex flex-col md:flex-row items-center gap-8 text-[18px]">
               <div className="shrink-0 flex flex-col items-center">
