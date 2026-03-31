@@ -18,6 +18,24 @@ export function Navbar() {
   const { language, setLanguage, t } = useLanguage();
   const isEn = language === "en";
 
+  const handleMobileHashLink = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (href.includes('#')) {
+      e.preventDefault();
+      setIsOpen(false);
+      const hash = href.split('#')[1];
+      setTimeout(() => {
+        const el = document.getElementById(hash);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth' });
+        } else if (href.startsWith('/#') && window.location.pathname !== '/') {
+          window.location.href = href;
+        }
+      }, 320);
+    } else {
+      setIsOpen(false);
+    }
+  };
+
   const navLinks = [
     { name: t("nav_home"), href: "/" },
     { name: t("nav_about"), href: "/about" },
@@ -143,7 +161,7 @@ export function Navbar() {
                         <a
                           href={link.href}
                           className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
-                          onClick={() => setIsOpen(false)}
+                          onClick={(e) => handleMobileHashLink(e, link.href)}
                         >
                           {link.name}
                         </a>
@@ -153,7 +171,7 @@ export function Navbar() {
                               key={i}
                               href={dropLink.href}
                               className="text-sm font-medium text-[#1D428A]/80 hover:text-[#C82333] transition-colors"
-                              onClick={() => setIsOpen(false)}
+                              onClick={(e) => handleMobileHashLink(e, dropLink.href)}
                             >
                               {dropLink.name}
                             </a>
@@ -165,7 +183,7 @@ export function Navbar() {
                         key={link.name}
                         href={link.href}
                         className="text-lg font-bold text-[#1D428A] uppercase tracking-wider hover:text-[#C82333] transition-colors"
-                        onClick={() => setIsOpen(false)}
+                        onClick={(e) => handleMobileHashLink(e, link.href)}
                       >
                         {link.name}
                       </a>
