@@ -10,6 +10,7 @@ import homeImg from "@assets/6_1773929107408.png";
 const categories = [
   {
     id: "life",
+    href: "/life-insurance",
     titleEn: "Life Insurance",
     titleEs: "Seguro de Vida",
     descEn: "Protect your loved ones' future with comprehensive life coverage.",
@@ -18,6 +19,7 @@ const categories = [
   },
   {
     id: "auto",
+    href: "/services#auto-card",
     titleEn: "Auto Insurance",
     titleEs: "Seguro de Auto",
     descEn: "Drive with confidence knowing you're fully covered on the road.",
@@ -26,6 +28,7 @@ const categories = [
   },
   {
     id: "home",
+    href: "/services#home-card",
     titleEn: "Home Insurance",
     titleEs: "Seguro de Hogar",
     descEn: "Protect your sanctuary with coverage designed for modern living.",
@@ -34,6 +37,7 @@ const categories = [
   },
   {
     id: "renters",
+    href: "/services#renters-card",
     titleEn: "Renters Insurance",
     titleEs: "Seguro de Inquilinos",
     descEn: "Safeguard your belongings and lifestyle in your leased space.",
@@ -68,7 +72,7 @@ export function ProductGrid() {
           {categories.map((category, index) => (
             <div key={category.id} id={`${category.id}-insurance`}>
             <Link
-              href={`/services#${category.id}`}
+              href={category.href}
             >
               <motion.div
                 data-testid={`card-product-${category.id}`}

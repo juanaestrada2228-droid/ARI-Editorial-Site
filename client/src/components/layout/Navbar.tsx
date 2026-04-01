@@ -22,14 +22,21 @@ export function Navbar() {
     if (href.includes('#')) {
       e.preventDefault();
       setIsOpen(false);
-      const hash = href.split('#')[1];
+      const [path, hash] = href.split('#');
       setTimeout(() => {
-        const el = document.getElementById(hash);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        } else if (href.startsWith('/#') && window.location.pathname !== '/') {
-          window.location.href = href;
+        const isSamePage =
+          path === '' ||
+          path === '/' ||
+          window.location.pathname === path ||
+          (path === '' && window.location.pathname === '/');
+        if (isSamePage) {
+          const el = document.getElementById(hash);
+          if (el) {
+            el.scrollIntoView({ behavior: 'smooth' });
+            return;
+          }
         }
+        window.location.href = href;
       }, 320);
     } else {
       setIsOpen(false);
@@ -45,10 +52,10 @@ export function Navbar() {
   ];
 
   const serviceDropdownLinks = [
-    { name: isEn ? "Auto Insurance" : "Seguro de Auto", href: "/#auto-insurance" },
-    { name: isEn ? "Home Insurance" : "Seguro de Hogar", href: "/#home-insurance" },
-    { name: isEn ? "Renters Insurance" : "Seguro para Inquilinos", href: "/#renters-insurance" },
-    { name: isEn ? "Life Insurance" : "Seguro de Vida", href: "/#life-insurance" },
+    { name: isEn ? "Auto Insurance" : "Seguro de Auto", href: "/services#auto-card" },
+    { name: isEn ? "Home Insurance" : "Seguro de Hogar", href: "/services#home-card" },
+    { name: isEn ? "Renters Insurance" : "Seguro para Inquilinos", href: "/services#renters-card" },
+    { name: isEn ? "Life Insurance" : "Seguro de Vida", href: "/life-insurance" },
   ];
 
   return (

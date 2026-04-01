@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/lib/LanguageContext";
 import { Button } from "@/components/ui/button";
@@ -18,6 +18,16 @@ export default function Services() {
 
   const openModal = () => setIsModalOpen(true);
   const closeModal = () => setIsModalOpen(false);
+
+  useEffect(() => {
+    const hash = window.location.hash.replace("#", "");
+    if (hash) {
+      const el = document.getElementById(hash);
+      if (el) {
+        setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 400);
+      }
+    }
+  }, []);
 
   return (
     <div className="min-h-screen bg-white">
@@ -42,20 +52,20 @@ export default function Services() {
               <a href="/life-insurance" data-testid="button-nav-life" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
                 {isEn ? "Life" : "Vida"}
               </a>
-              <a href="/services#home" data-testid="button-nav-home" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+              <a href="#home-card" data-testid="button-nav-home" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
                 {isEn ? "Home" : "Hogar"}
               </a>
-              <a href="/services#auto" data-testid="button-nav-auto" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+              <a href="#auto-card" data-testid="button-nav-auto" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
                 {isEn ? "Auto" : "Auto"}
               </a>
-              <a href="/services#renters" data-testid="button-nav-renters" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
+              <a href="#renters-card" data-testid="button-nav-renters" className="h-12 md:h-14 flex items-center justify-center bg-[#C82333] hover:bg-[#a91d2a] text-white font-bold rounded-full text-sm md:text-base transition-all hover:scale-105 shadow-lg shadow-black/20">
                 {isEn ? "Renters" : "Inquilinos"}
               </a>
             </div>
           </motion.div>
         </div>
       </section>
-      <section id="auto" className="py-20 scroll-mt-32 bg-[#dcdee3]">
+      <section id="auto-card" className="py-20 scroll-mt-32 bg-[#dcdee3]">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -111,7 +121,7 @@ export default function Services() {
           </div>
         </div>
       </section>
-      <section id="home" className="py-20 bg-white scroll-mt-32">
+      <section id="home-card" className="py-20 bg-white scroll-mt-32">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -168,7 +178,7 @@ export default function Services() {
           </div>
         </div>
       </section>
-      <section id="renters" className="py-20 scroll-mt-32 bg-[#0d1e3f]">
+      <section id="renters-card" className="py-20 scroll-mt-32 bg-[#0d1e3f]">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
