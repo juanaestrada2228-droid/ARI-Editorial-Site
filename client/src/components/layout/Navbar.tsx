@@ -45,10 +45,10 @@ export function Navbar() {
   ];
 
   const serviceDropdownLinks = [
-    { name: isEn ? "Auto Insurance" : "Seguro de Auto", href: "/services#auto" },
-    { name: isEn ? "Home Insurance" : "Seguro de Hogar", href: "/services#home" },
-    { name: isEn ? "Renters Insurance" : "Seguro para Inquilinos", href: "/services#renters" },
-    { name: isEn ? "Life Insurance" : "Seguro de Vida", href: "/life-insurance" },
+    { name: isEn ? "Auto Insurance" : "Seguro de Auto", href: "/#auto-insurance" },
+    { name: isEn ? "Home Insurance" : "Seguro de Hogar", href: "/#home-insurance" },
+    { name: isEn ? "Renters Insurance" : "Seguro para Inquilinos", href: "/#renters-insurance" },
+    { name: isEn ? "Life Insurance" : "Seguro de Vida", href: "/#life-insurance" },
   ];
 
   return (

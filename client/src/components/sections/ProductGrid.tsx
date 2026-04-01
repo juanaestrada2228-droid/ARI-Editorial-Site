@@ -66,17 +66,9 @@ export function ProductGrid() {
         {/* Product Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {categories.map((category, index) => (
+            <div key={category.id} id={`${category.id}-insurance`}>
             <Link
-              key={category.id}
               href={`/services#${category.id}`}
-              onClick={() => {
-                setTimeout(() => {
-                  const element = document.getElementById(category.id);
-                  if (element) {
-                    element.scrollIntoView({ behavior: 'smooth' });
-                  }
-                }, 100);
-              }}
             >
               <motion.div
                 data-testid={`card-product-${category.id}`}
@@ -113,6 +105,7 @@ export function ProductGrid() {
                 </div>
               </motion.div>
             </Link>
+            </div>
           ))}
         </div>
       </div>
