@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "IaYFFxSMVBPhuk4OSEVTP"
+uri = "file://project.tar.gz"
+type = "unspecified"
+title = "ARI Insurance Services — Source Code (project.tar.gz)"
